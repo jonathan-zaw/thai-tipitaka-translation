@@ -62,3 +62,7 @@ These and everything under `data/output/` are listed in `.gitignore`. Check each
 ## Live model calls
 
 Nothing in this repository calls a model on its own. A live run needs live mode, an explicit authorisation flag and an explicit page selection; a page range, a whole-book request or an empty selection is refused. An API key in `.env` is not authorisation.
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The data in `data/bilara/` and the source corpora keep their own upstream licences.
