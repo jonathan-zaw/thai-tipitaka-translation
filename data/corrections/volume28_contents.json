@@ -1,0 +1,106 @@
+{
+ "note": "Reviewed settings for Volume 28's contents pages 37 and 38, whose text layer lost or lumped the page numbers.",
+ "title_endings": [
+  "กัณฑ์",
+  "ปัญหา",
+  "ธรรม",
+  "ยาล",
+  "วัณณนา"
+ ],
+ "subtitle_starts": [
+  "ตอน",
+  "พรรณนา"
+ ],
+ "thai_fixes": [
+  {
+   "pdf_page": 37,
+   "old": "มณิกัณฑ์ ๔๐๐",
+   "new": "มณิกัณฑ์",
+   "basis": "page image: ๔๐๐ is the page number of the row, printed beside the title; it is put in page_numbers"
+  },
+  {
+   "pdf_page": 37,
+   "old": "ธรรมสำหรับ ผู้อยู่ในราชสำนัก",
+   "new": "ว่าด้วยธรรมสำหรับผู้อยู่ในราชสำนัก",
+   "basis": "the subtitle line of the row; read as one"
+  },
+  {
+   "pdf_page": 37,
+   "old": "จันทกุมารชาดก\n",
+   "new": "๗. จันทกุมารชาดก\n",
+   "basis": "the scan put the list numbers 7 to 10 at the end of the page; they stand before their titles in the page image"
+  },
+  {
+   "pdf_page": 37,
+   "old": "มหานารทกัสสปชาดก\n",
+   "new": "๘. มหานารทกัสสปชาดก\n",
+   "basis": "the scan put the list numbers 7 to 10 at the end of the page; they stand before their titles in the page image"
+  },
+  {
+   "pdf_page": 37,
+   "old": "วิธุรชาดก\n",
+   "new": "๙. วิธุรชาดก\n",
+   "basis": "the scan put the list numbers 7 to 10 at the end of the page; they stand before their titles in the page image"
+  },
+  {
+   "pdf_page": 37,
+   "old": "เวสสันดรชาดก\n",
+   "new": "๑๐. เวสสันดรชาดก\n",
+   "basis": "the scan put the list numbers 7 to 10 at the end of the page; they stand before their titles in the page image"
+  },
+  {
+   "pdf_page": 37,
+   "old": "\n๔๔๗\n๗\n๘\n๙\n๑๐.",
+   "new": "",
+   "basis": "the list numbers 7 to 10 and a page number the scan left at the end of the page; all are read from the page image (page_numbers)"
+  }
+ ],
+ "page_numbers": [
+  {
+   "pdf_page": 37,
+   "numbers": [
+    "335",
+    "363",
+    "391",
+    "391",
+    "400",
+    "406",
+    "410",
+    "411",
+    "414",
+    "421",
+    "426",
+    "431",
+    "447"
+   ],
+   "basis": "page image: the text layer printed the page numbers out of order and put 400 beside its title"
+  },
+  {
+   "pdf_page": 38,
+   "numbers": [
+    "447",
+    "449",
+    "460",
+    "477",
+    "484",
+    "492",
+    "497",
+    "507",
+    "522",
+    "534",
+    "540",
+    "549",
+    "554",
+    "633",
+    "635"
+   ],
+   "basis": "page image: the text layer printed the first page numbers together before their titles"
+  }
+ ],
+ "entries_as_heads": [
+  38
+ ],
+ "scripture_pages": [
+  392
+ ]
+}

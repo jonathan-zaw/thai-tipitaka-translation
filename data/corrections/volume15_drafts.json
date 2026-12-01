@@ -1,0 +1,237 @@
+{
+  "note": "Reviewed corrections to Volume 15 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 72,
+      "old": "Position (บท) in this context",
+      "new": "Position (pada) in this context",
+      "defect": "A Thai word left in a footnote",
+      "thai_evidence": "๑ บท ในที่นี้หมายถึงอารมณ์หรืออิริยาบถ",
+      "basis": "บท is the Thai spelling of the Pali pada, position"
+    },
+    {
+      "pdf_page": 124,
+      "old": "need (ประโยชน์) means a task (กิจ)",
+      "new": "need means a task",
+      "defect": "Thai words left in a footnote",
+      "thai_evidence": "๑ ประโยชน์ ในที่นี้หมายถึงกิจ",
+      "basis": "the Thai glosses are the words ประโยชน์ (need) and กิจ (task) that the English already translates"
+    },
+    {
+      "pdf_page": 33,
+      "old": "4. Mahaddhanasutta",
+      "new": "8. Mahaddhanasutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "the number before the sutta name in the contents, out of sequence",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 8. Mahaddhanasutta; the vagga runs 7, 8, 9"
+    },
+    {
+      "pdf_page": 40,
+      "old": "7. Uttarasutta",
+      "new": "9. Uttarasutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "the number before the sutta name in the contents, out of sequence",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 9. Uttarasutta; the vagga runs 8, 9, 10"
+    },
+    {
+      "pdf_page": 41,
+      "old": "7. Susimasutta",
+      "new": "9. Susimasutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "the number before the sutta name in the contents, out of sequence",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 9. Susimasutta; the vagga runs 8, 9, 10"
+    },
+    {
+      "pdf_page": 41,
+      "old": "1. Jarāmaraṇasutta",
+      "new": "3. Jarāmaraṇasutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "the number before the sutta name in the contents, out of sequence",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 3. Jarāmaraṇasutta; the vagga runs 1, 2, 3"
+    },
+    {
+      "pdf_page": 115,
+      "old": "59\n5. Ādittavagga\n3. Annasutta",
+      "new": "59\n3. Annasutta",
+      "defect": "A vagga title repeated from the running header",
+      "thai_evidence": "The page body starts with ๓. อันนสูตร; ๕. อาทิตตวรรค appears only in the running header",
+      "basis": "invented line"
+    },
+    {
+      "pdf_page": 410,
+      "old": "355\nSutta Piṭaka",
+      "new": "354\nSutta Piṭaka",
+      "defect": "A page number misread by the scan",
+      "thai_evidence": "The text layer reads ๓๕๕; the page image prints ๓๕๔",
+      "basis": "the page between 353 and the next sutta; page numbers rise by one"
+    },
+    {
+      "pdf_page": 75,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๒กามอันมีอยู่ตามกาล หมายถึงกามคุณ ๕ คือ รูป เสียง กลิ่น รส และโผฏฐัพพะ ที่เป็นทิพย์และเป็น",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 90,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "ผูกพันสัตว์ไว้คือกาม ได้แก่ รูป เสียง กลิ่น รส โผฏฐัพพะ",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 115,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๔ เครื่องลาด ๕ ประการ หมายถึงกามคุณทั้ง ๕ คือ รูป เสียง กลิ่น รส โผฏฐัพพะ (สํ.ส.อ. ๑/๔๔/๘๒)",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 200,
+      "old": "tangibles are pleasing to one person, those tangibles are not pleasing to another person. With whatever tangibles someone is pleased, having their desires completely fulfilled, other tangibles besides those—even if superior or more exquisite—they do not desire. Those tangibles are superior tangibles for them; those tangibles are foremost tangibles",
+      "new": "tangible objects are pleasing to one person, those tangible objects are not pleasing to another person. With whatever tangible objects someone is pleased, having their desires completely fulfilled, other tangible objects besides those—even if superior or more exquisite—they do not desire. Those tangible objects are superior tangible objects for them; those tangible objects are foremost tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "บางพระองค์ตรัสอย่างนี้ว่า ‘กลิ่นเป็นยอดแห่งกามทั้งหลาย’",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 251,
+      "old": "sounds, smells",
+      "new": "sounds, odors",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "รูป เสียง กลิ่น รส โผฏฐัพพะ",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 254,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "กายเป็นของท่าน โผฏฐัพพะเป็นของท่าน อายตนะคือวิญญาณอันเกิดจาก",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 256,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๑ อุปธิ ในที่นี้หมายถึงกามคุณ ๕ คือ รูป เสียง กลิ่น รส และโผฏฐัพพะ (สํ.ส.อ. ๑/๑๕๖/๑๗๓)",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 277,
+      "old": "sounds, smells, tastes,\nand tactile objects",
+      "new": "sounds, odors, tastes,\nand tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "มาร รูป เสียง กลิ่น รส",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 285,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๒ อาลัย ในที่นี้หมายถึงกามคุณ ๕ (คือ รูป เสียง กลิ่น รส โผฏฐัพพะ) (สํ.ส.อ. ๑/๑๗๒/๑๙๕)",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 291,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป” ก็แลท่าน",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 321,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว๒ ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 324,
+      "old": "no further work for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "“ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 326,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่ในปัจจุบัน รู้ชัดว่า “ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 338,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "จรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 361,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คือ รูป เสียง กลิ่น รส และโผฏฐัพพะ",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 388,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "สัตบุรุษทั้งหลายรู้ทั่วถึงรูป เสียง กลิ่น รส",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 31,
+      "old": "of Scripture Names\n[21]\n1. Devatāsaṃyutta\n",
+      "new": "of Scripture Names\n[27]\n1. Devatāsaṃyutta\n",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๑]",
+      "basis": "the paragraph numbers run 26, [27], 28; the number printed in the scan layer (21) is a misread"
+    },
+    {
+      "pdf_page": 388,
+      "old": "mproper Attention\n\n[631]\nAt one time, a cer",
+      "new": "mproper Attention\n\n[231]\nAt one time, a cer",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๓๑] สมัยหนึ่ง ภิกษุรูปหนึ่งอยู่ ณ ราวป่าแห่งหนึ่ง แคว้นโกศล สมัยนั้น",
+      "basis": "the paragraph numbers run 230, [231], 232; the number printed in the scan layer (631) is a misread"
+    },
+    {
+      "pdf_page": 216,
+      "old": "aṭhamasaṅgāma Sutta\n4. Dutiyasaṅgāma Sutt",
+      "new": "aṭhamasaṅgāma Sutta\n5. Dutiyasaṅgāma Sutt",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๓. โกสล",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 256,
+      "old": "1. Sakalika Sutta\n4. Paṭirūpa Sutta\n4",
+      "new": "3. Sakalika Sutta\n4. Paṭirūpa Sutta\n5",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๔. มาร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 446,
+      "old": "tta\n4. Daḷiddasutta\n4. Rāmaṇeyyakasutta\n6",
+      "new": "tta\n4. Daḷiddasutta\n5. Rāmaṇeyyakasutta\n6",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๑๑. สักก",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    }
+  ]
+}

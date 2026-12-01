@@ -1,0 +1,104 @@
+{
+ "note": "Reviewed settings for Volume 25's contents. The Khuddakapāṭha opens on page 159, which the classifier took for front matter.",
+ "scripture_pages": [
+  159,
+  160,
+  161,
+  162
+ ],
+ "thai_fixes": [
+  {
+   "pdf_page": 136,
+   "old": "\n๒๔.\n๕. โสณเถรวรรค\nหมวดว่าด้วยพระโสณเถระ\n๒๕(ท\n",
+   "new": "\n๒๕๑\n๕. โสณเถรวรรค\n๒๕๓\nหมวดว่าด้วยพระโสณเถระ\n",
+   "basis": "page image: sutta 10 is on 251, the Soṇathera chapter on 253; the scan misread both numbers and printed the chapter's after its subtitle"
+  },
+  {
+   "pdf_page": 136,
+   "old": "\n๒๕0)\n",
+   "new": "\n๒๕๓\n",
+   "basis": "page image: ๑. ปิตตรสูตร is on 253"
+  },
+  {
+   "pdf_page": 136,
+   "old": "\n๒๔๙\n",
+   "new": "\n๒๕๙\n",
+   "basis": "page image: ๔. กุมารกสูตร is on 259"
+  },
+  {
+   "pdf_page": 136,
+   "old": "\n๒๖0\n",
+   "new": "\n๒๖๐\n",
+   "basis": "page image: ๕. อุโปสถสูตร is on 260"
+  },
+  {
+   "pdf_page": 136,
+   "old": "\n๒๖๙\n",
+   "new": "\n๒๖๘\n",
+   "basis": "page image: ๖. โสณสูตร is on 268"
+  },
+  {
+   "pdf_page": 156,
+   "old": "\nวาด้วยพระสารีบุตร",
+   "new": "\nว่าด้วยพระสารีบุตร",
+   "basis": "the scan dropped the tone mark"
+  },
+  {
+   "pdf_page": 156,
+   "old": "\nวัตถุกถา\n๗๓๕\nพราหมณ์พาวรีส่งศิษย์ทูลถามปัญหา\n๗๓๕\n",
+   "new": "\nวัตถุกถา\n๗๓๕\nเรื่องพราหมณ์พาวรีส่งศิษย์ทูลถามปัญหา\n",
+   "basis": "the scan repeats the page number on the subtitle row; only the first is the entry's"
+  }
+ ],
+ "number_fixes": [
+  {
+   "pdf_page": 107,
+   "thai_title": "๔. ปติปูชิกาวัตถุ",
+   "ocr": "92",
+   "correct": "42",
+   "basis": "page image"
+  },
+  {
+   "pdf_page": 107,
+   "thai_title": "๕. มัจฉริโกสิยเสฏฐิวัตถุ",
+   "ocr": "92",
+   "correct": "42",
+   "basis": "page image"
+  },
+  {
+   "pdf_page": 117,
+   "thai_title": "๕. อนภิรติภิกขุวัตถุ ๙",
+   "ocr": "1",
+   "correct": "91",
+   "basis": "page image"
+  },
+  {
+   "pdf_page": 121,
+   "thai_title": "๙. ปัญจอุปาสกวัตถุ",
+   "ocr": "100",
+   "correct": "110",
+   "basis": "page image"
+  },
+  {
+   "pdf_page": 141,
+   "thai_title": "๒. โกธปริญญาสูตร",
+   "ocr": "156",
+   "correct": "356",
+   "basis": "page image"
+  },
+  {
+   "pdf_page": 143,
+   "thai_title": "๕. มุสาวาทสูตร",
+   "ocr": "367",
+   "correct": "369",
+   "basis": "page image"
+  },
+  {
+   "pdf_page": 147,
+   "thai_title": "๗. โสเจยยสูตร",
+   "ocr": "922",
+   "correct": "422",
+   "basis": "page image"
+  }
+ ]
+}

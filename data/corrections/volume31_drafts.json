@@ -1,0 +1,885 @@
+{
+  "note": "Reviewed corrections to Volume 31 drafts. Each old text occurs once on its page. Pages 129, 258 and 301 were flagged for an ellipsis, but the Thai prints it too.",
+  "corrections": [
+    {
+      "pdf_page": 55,
+      "old": "1.8 Ādīnavญาṇaniddesa",
+      "new": "1.8 Ādīnavañāṇaniddesa",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 55,
+      "old": "Ādīnavญาṇaniddesa explains the 8th outline of the discourse on knowledge that was raised as an inquiry, with details as follows:",
+      "new": "Ādīnavañāṇaniddesa explains the 8th outline of the discourse on knowledge that was raised as an inquiry, with details as follows:",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 68,
+      "old": "(See the groups of dhammas to be directly known in the first Sutamayญาณ, part 2, set 5, group 3)",
+      "new": "(See the groups of dhammas to be directly known in the first Sutamayañāṇa, part 2, set 5, group 3)",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 68,
+      "old": "(See the groups of dhammas to be directly known in the first Sutamayญาณ, part 2, set 5, groups 3-4)",
+      "new": "(See the groups of dhammas to be directly known in the first Sutamayañāṇa, part 2, set 5, groups 3-4)",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 140,
+      "old": "Next, he brings the 201 dhammas (the groups of dhammas to be directly known in the first sutamayญาณ, part 2, set 1, groups 2–12) to classify by means of 2 dhammas: contemplating impermanence breathing in, and contemplating impermanence breathing out, in pairs, such as:",
+      "new": "Next, he brings the 201 dhammas (the groups of dhammas to be directly known in the first sutamayañāṇa, part 2, set 1, groups 2–12) to classify by means of 2 dhammas: contemplating impermanence breathing in, and contemplating impermanence breathing out, in pairs, such as:",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 245,
+      "old": "The question, “Is enlightenment only this much?” he answers by taking the 54 dhammas (the group of dhammas that should be directly known in the first Sutamayญาณ, Part 2, Set 6) to classify the meaning of enlightenment: “It is not only this much. At the moment of the supramundane path, enlightenment is seeing, termed right view; enlightenment is thinking, termed right intention; and so on enlightenment termed dhammas that culminate in the deathless, that is, Nibbāna, because of having the ultimate state as their culmination.”",
+      "new": "The question, “Is enlightenment only this much?” he answers by taking the 54 dhammas (the group of dhammas that should be directly known in the first Sutamayañāṇa, Part 2, Set 6) to classify the meaning of enlightenment: “It is not only this much. At the moment of the supramundane path, enlightenment is seeing, termed right view; enlightenment is thinking, termed right intention; and so on enlightenment termed dhammas that culminate in the deathless, that is, Nibbāna, because of having the ultimate state as their culmination.”",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 280,
+      "old": "9. Chabbuddh云计算ธรรมวาร",
+      "new": "9. Chabbuddhadhammavāra",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 954,
+      "old": "3. Phra Mahā Somsส่วน Paṭibhāṇo, P.Th.9, B.Buddh., Editor",
+      "new": "3. Phra Mahā Somsuan Paṭibhāṇo, P.Th.9, B.Buddh., Editor",
+      "defect": "Thai letters or stray characters left in a Pali word",
+      "thai_evidence": "the Thai prints the word in Thai script (ญาณ = ñāṇa; ฉพุทธธัมมวาร = Chabbuddhadhammavāra; สมส่วน = Somsuan)",
+      "basis": "transliteration of the Thai spelling"
+    },
+    {
+      "pdf_page": 270,
+      "old": "Showing the 5 Groups of Knowledge\n8. Explanation of Knowledge of Danger",
+      "new": "8. Explanation of Knowledge of Danger",
+      "defect": "The subtitle of the last entry was printed first (text-layer order)",
+      "thai_evidence": "the scanned page prints the last entry's subtitle at the bottom, after ๒๐-๒๔. ญาณปัญจกนิทเทส, and numbers the entries ๑๓ and ๒๐-๒๔",
+      "basis": "page image order"
+    },
+    {
+      "pdf_page": 270,
+      "old": "11. Explanation of Knowledge of Deliverance",
+      "new": "13. Explanation of Knowledge of Deliverance",
+      "defect": "Entry number 13 read as 11 (scan)",
+      "thai_evidence": "the scanned page prints the last entry's subtitle at the bottom, after ๒๐-๒๔. ญาณปัญจกนิทเทส, and numbers the entries ๑๓ and ๒๐-๒๔",
+      "basis": "page image shows ๑๓; the entries run 12, 13, 14"
+    },
+    {
+      "pdf_page": 270,
+      "old": "20–64. Explanation of the Pentads of Knowledge",
+      "new": "20–24. Explanation of the Pentads of Knowledge\nShowing the 5 Groups of Knowledge",
+      "defect": "Entry range 20–24 read as 20–64, and the subtitle placed first",
+      "thai_evidence": "the scanned page prints the last entry's subtitle at the bottom, after ๒๐-๒๔. ญาณปัญจกนิทเทส, and numbers the entries ๑๓ and ๒๐-๒๔",
+      "basis": "page image; the five pentads are entries 20 to 24"
+    },
+    {
+      "pdf_page": 862,
+      "old": "4. Viveकakathā 1. Maggaṅganiddesa",
+      "new": "4. Vivekakathā 1. Maggaṅganiddesa",
+      "defect": "A Devanagari letter inside a Pali title",
+      "thai_evidence": "๔. วิเวกกถา ๑. มัคคังคนิทเทส",
+      "basis": "the Thai title is Vivekakathā"
+    },
+    {
+      "pdf_page": 104,
+      "old": "[177]",
+      "new": "[100]",
+      "defect": "Folio misread",
+      "thai_evidence": "page image: the folio is [๑๐๐] (the text layer reads it as [๑ๆๆ])",
+      "basis": "pages 103 and 105 carry folios 99 and 101"
+    },
+    {
+      "pdf_page": 361,
+      "old": "79\n1.\n3. A practitioner sees the passing away",
+      "new": "79\n3. A practitioner sees the passing away",
+      "defect": "A stray list number 1. before item 3",
+      "thai_evidence": "the page begins with item ๓. (items ๑ and ๒ are on the previous page)",
+      "basis": "page image"
+    },
+    {
+      "pdf_page": 99,
+      "old": "Aspect 89: The Blessed Ones, having attained enlightenment, contemplate and see that “as for us, we have crossed over, but the beings of the world have not yet crossed over; we are liberated, but...; we are trained, but...; we are calmed, but...; we are relieved, but...; we are completely extinguished, but the beings of the world are not yet completely extinguished; we, having crossed over, will also enable the beings of the world to cross over; we, being liberated, will also enable the beings of the world to be liberated; we, having been trained, will also train the beings of the world; we, being calmed, will also enable the beings of the world to be calmed; we, being relieved, will also enable the beings of the world to be relieved; we, being completely extinguished, will also enable the beings of the world to be completely extinguished,” and so extend great compassion to the multitude of beings.",
+      "new": "Aspect 89: The Blessed Ones, having attained enlightenment, contemplate and see that “as for me, I have crossed over, but the beings of the world have not yet crossed over; I am liberated, but...; I am trained, but...; I am calmed, but...; I am relieved, but...; I am completely extinguished, but the beings of the world are not yet completely extinguished; I, having crossed over, will also enable the beings of the world to cross over; I, being liberated, will also enable the beings of the world to be liberated; I, having been trained, will also train the beings of the world; I, being calmed, will also enable the beings of the world to be calmed; I, being relieved, will also enable the beings of the world to be relieved; I, being completely extinguished, will also enable the beings of the world to be completely extinguished,” and so extend great compassion to the multitude of beings.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 110,
+      "old": "The view thus: “This is indeed our self, and in this self there is such form,” is called regarding form in the self. Just like a flower that has fragrance, a person would speak of that flower thus: “This is the flower, this is the fragrance; the flower is one thing, the fragrance is another thing, but this fragrance is present in this flower,” this is called regarding fragrance in that flower.\nThe fourth mode: the question, “How does an ordinary person regard the self in form?”\nHe answered similarly to the second mode, differing only in the first part, that is:\nA certain person in this world regards feeling as self, regards perception... regards volitional formations... regards consciousness as self. He holds the view thus: “This is indeed our self, but this self of ours is present in such form,” is called regarding the self in form. Just like a jewel placed in a bottle, a person would speak of that jewel thus: “This is the jewel, this is the bottle; the jewel is one thing, the bottle is another thing, but this jewel is present in this bottle,” this is called regarding the jewel in that bottle.",
+      "new": "The view thus: “This is indeed my self, and in this self there is such form,” is called regarding form in the self. Just like a flower that has fragrance, a person would speak of that flower thus: “This is the flower, this is the fragrance; the flower is one thing, the fragrance is another thing, but this fragrance is present in this flower,” this is called regarding fragrance in that flower.\nThe fourth mode: the question, “How does an ordinary person regard the self in form?”\nHe answered similarly to the second mode, differing only in the first part, that is:\nA certain person in this world regards feeling as self, regards perception... regards volitional formations... regards consciousness as self. He holds the view thus: “This is indeed my self, but this self of mine is present in such form,” is called regarding the self in form. Just like a jewel placed in a bottle, a person would speak of that jewel thus: “This is the jewel, this is the bottle; the jewel is one thing, the bottle is another thing, but this jewel is present in this bottle,” this is called regarding the jewel in that bottle.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 207,
+      "old": "1. If our mindfulness enlightenment factor exists like this, our mindfulness enlightenment factor is called immeasurable, is called well and evenly aroused by us. When we are wandering, we clearly know the abiding mindfulness enlightenment factor that “it is abiding.” If our mindfulness enlightenment factor falls away, we clearly know that “our mindfulness enlightenment factor falls away because of this condition.”\n2. If our dhammavicaya enlightenment factor exists like this...\n3. If our viriya enlightenment factor exists like this...\n4. If our pīti enlightenment factor exists like this...\n5. If our passaddhi enlightenment factor exists like this...\n6. If our samādhi enlightenment factor exists like this...\n7. If our upekkhā enlightenment factor exists like this...\n(Saṃ.Ma. 19/185/64)\nExposition 2\n3.2 Suttantaniddesa\nThe Suttantaniddesa explains the discourse in uddesa 2 of the Bojjhaṅgakathā by way of question and answer, with details as follows:\nTo the question, “How does the enlightenment factor in the statement, ‘If our mindfulness enlightenment factor exists like this,’ exist?”, the answer is that as long as cessation is manifest, so long does the enlightenment factor in the statement, “If our mindfulness enlightenment factor exists like this,” exist. Just as when an oil lamp is burning, as long as the flame exists, so long does the light exist; as long as the light exists, so long does the flame exist.\nTo the question, “How does the enlightenment factor in the statement, ‘Our mindfulness enlightenment factor is called immeasurable like this,’ exist?”, the answer is that defilements, namely all defilements that obsess the mind, and formations that produce rebirth in new existence are measurable. Cessation is called immeasurable because its nature is unshakeable, because its nature is an unconditioned state. As long as cessation is manifest, so long does the enlightenment factor in the statement, “Our mindfulness enlightenment factor is called immeasurable like this,” exist.\nTo the question, “How does the enlightenment factor in the statement, ‘Our mindfulness enlightenment factor is called well and evenly aroused by us like this,’ exist?”, the answer is that defilements, namely defilements that obsess",
+      "new": "1. If my mindfulness enlightenment factor exists like this, my mindfulness enlightenment factor is called immeasurable, is called well and evenly aroused by me. When I am wandering, I clearly know the abiding mindfulness enlightenment factor that “it is abiding.” If my mindfulness enlightenment factor falls away, I clearly know that “my mindfulness enlightenment factor falls away because of this condition.”\n2. If my dhammavicaya enlightenment factor exists like this...\n3. If my viriya enlightenment factor exists like this...\n4. If my pīti enlightenment factor exists like this...\n5. If my passaddhi enlightenment factor exists like this...\n6. If my samādhi enlightenment factor exists like this...\n7. If my upekkhā enlightenment factor exists like this...\n(Saṃ.Ma. 19/185/64)\nExposition 2\n3.2 Suttantaniddesa\nThe Suttantaniddesa explains the discourse in uddesa 2 of the Bojjhaṅgakathā by way of question and answer, with details as follows:\nTo the question, “How does the enlightenment factor in the statement, ‘If my mindfulness enlightenment factor exists like this,’ exist?”, the answer is that as long as cessation is manifest, so long does the enlightenment factor in the statement, “If my mindfulness enlightenment factor exists like this,” exist. Just as when an oil lamp is burning, as long as the flame exists, so long does the light exist; as long as the light exists, so long does the flame exist.\nTo the question, “How does the enlightenment factor in the statement, ‘My mindfulness enlightenment factor is called immeasurable like this,’ exist?”, the answer is that defilements, namely all defilements that obsess the mind, and formations that produce rebirth in new existence are measurable. Cessation is called immeasurable because its nature is unshakeable, because its nature is an unconditioned state. As long as cessation is manifest, so long does the enlightenment factor in the statement, “My mindfulness enlightenment factor is called immeasurable like this,” exist.\nTo the question, “How does the enlightenment factor in the statement, ‘My mindfulness enlightenment factor is called well and evenly aroused by me like this,’ exist?”, the answer is that defilements, namely defilements that obsess",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 208,
+      "old": "As for the question, \"When we are walking about, we clearly know the mindfulness enlightenment factor that is maintained: 'It is maintained.' If our mindfulness enlightenment factor moves, we clearly know: 'Our mindfulness enlightenment factor moves because of this condition.' How is this? By how many aspects is the mindfulness enlightenment factor maintained? By how many aspects does the mindfulness enlightenment factor move?\" He answered that the mindfulness enlightenment factor is maintained by eight aspects, and the mindfulness enlightenment factor moves by eight aspects.",
+      "new": "As for the question, \"When I am walking about, I clearly know the mindfulness enlightenment factor that is maintained: 'It is maintained.' If my mindfulness enlightenment factor moves, I clearly know: 'My mindfulness enlightenment factor moves because of this condition.' How is this? By how many aspects is the mindfulness enlightenment factor maintained? By how many aspects does the mindfulness enlightenment factor move?\" He answered that the mindfulness enlightenment factor is maintained by eight aspects, and the mindfulness enlightenment factor moves by eight aspects.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 215,
+      "old": "1. Vision arose, knowledge arose, wisdom arose, true knowledge arose, light arose in dhammas never heard by us before that “This is the noble truth of suffering.”\n2. Vision arose ... “This noble truth of suffering should be fully understood.”\n3. Vision arose ... “This noble truth of suffering has been fully understood by us.”\n4. Vision arose ... “This is the noble truth of the origin of suffering.”\n5. Vision arose ... “This noble truth of the origin of suffering should be fully understood.”\n6. Vision arose ... “This noble truth of the origin of suffering has been fully understood by us.”\n7. Vision arose ... “This is the noble truth of the cessation of suffering.”\n8. Vision arose ... “This noble truth of the cessation of suffering should be fully understood.”\n9. Vision arose ... “This noble truth of the cessation of suffering has been fully understood by us.”",
+      "new": "1. Vision arose, knowledge arose, wisdom arose, true knowledge arose, light arose in dhammas never heard by me before that “This is the noble truth of suffering.”\n2. Vision arose ... “This noble truth of suffering should be fully understood.”\n3. Vision arose ... “This noble truth of suffering has been fully understood by me.”\n4. Vision arose ... “This is the noble truth of the origin of suffering.”\n5. Vision arose ... “This noble truth of the origin of suffering should be fully understood.”\n6. Vision arose ... “This noble truth of the origin of suffering has been fully understood by me.”\n7. Vision arose ... “This is the noble truth of the cessation of suffering.”\n8. Vision arose ... “This noble truth of the cessation of suffering should be fully understood.”\n9. Vision arose ... “This noble truth of the cessation of suffering has been fully understood by me.”",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 216,
+      "old": "12. The eye arose ... \"This noble truth of the path leading to the cessation of suffering has been fully understood by us.\"\n(Vin.Mv. 4/13/13; Saṃ.Ma. 19/1,081/367)\n\nExposition\n\nThe venerable one took each summary statement and explained it in sequence by way of question and answer, totaling twelve summary statements. Each summary statement has the same form, differing only in the dhammic components, for example:\nThe first summary statement explains knowledge of truth regarding the noble truth of suffering, divided into two parts as follows:\nPart 1 is the portion of the summary statement, namely:\nThe eye arose, knowledge arose, wisdom arose, higher knowledge arose, light arose in us regarding dhammas not heard before: \"This is the noble truth of suffering.\"",
+      "new": "12. The eye arose ... \"This noble truth of the path leading to the cessation of suffering has been fully understood by me.\"\n(Vin.Mv. 4/13/13; Saṃ.Ma. 19/1,081/367)\n\nExposition\n\nThe venerable one took each summary statement and explained it in sequence by way of question and answer, totaling twelve summary statements. Each summary statement has the same form, differing only in the dhammic components, for example:\nThe first summary statement explains knowledge of truth regarding the noble truth of suffering, divided into two parts as follows:\nPart 1 is the portion of the summary statement, namely:\nThe eye arose, knowledge arose, wisdom arose, higher knowledge arose, light arose in me regarding dhammas not heard before: \"This is the noble truth of suffering.\"",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 294,
+      "old": "The eye faculty (the faculty that is the eye sensitivity) should be directly known. The ear faculty (the faculty that is the ear sensitivity) ... the nose faculty (the faculty that is the nose sensitivity) ... the tongue faculty (the faculty that is the tongue sensitivity) ... the body faculty (the faculty that is the body sensitivity) ... the mind faculty (the faculty that is the mind) ... the life faculty (the faculty that is life) ... the female faculty (the faculty that is femininity) ... the male faculty (the faculty that is masculinity) ... the pleasure faculty (the faculty that is bodily pleasant feeling) ... the pain faculty (the faculty that is bodily painful feeling) ... the joy faculty (the faculty that is mental pleasant feeling) ... the mental pain faculty (the faculty that is mental painful feeling) ... the equanimity faculty (the faculty that is equanimity feeling) ... the faith faculty (the faculty that is faith) ... the energy faculty (the faculty that is energy) ... the mindfulness faculty (the faculty that is mindfulness) ... the concentration faculty (the faculty that is concentration) ... the wisdom faculty (the faculty that is wisdom) ... the faculty of one who resolves, \"I shall know what is not yet known\" (the faculty of one practicing with the aim, \"We shall know the true Dhamma that has not yet been known\") ... the faculty of final knowledge (the faculty that is wisdom knowing thoroughly) ... the faculty of one who has final knowledge (the faculty of one who has thoroughly known) should be directly known.",
+      "new": "The eye faculty (the faculty that is the eye sensitivity) should be directly known. The ear faculty (the faculty that is the ear sensitivity) ... the nose faculty (the faculty that is the nose sensitivity) ... the tongue faculty (the faculty that is the tongue sensitivity) ... the body faculty (the faculty that is the body sensitivity) ... the mind faculty (the faculty that is the mind) ... the life faculty (the faculty that is life) ... the female faculty (the faculty that is femininity) ... the male faculty (the faculty that is masculinity) ... the pleasure faculty (the faculty that is bodily pleasant feeling) ... the pain faculty (the faculty that is bodily painful feeling) ... the joy faculty (the faculty that is mental pleasant feeling) ... the mental pain faculty (the faculty that is mental painful feeling) ... the equanimity faculty (the faculty that is equanimity feeling) ... the faith faculty (the faculty that is faith) ... the energy faculty (the faculty that is energy) ... the mindfulness faculty (the faculty that is mindfulness) ... the concentration faculty (the faculty that is concentration) ... the wisdom faculty (the faculty that is wisdom) ... the faculty of one who resolves, \"I shall know what is not yet known\" (the faculty of one practicing with the aim, \"I shall know the true Dhamma that has not yet been known\") ... the faculty of final knowledge (the faculty that is wisdom knowing thoroughly) ... the faculty of one who has final knowledge (the faculty of one who has thoroughly known) should be directly known.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 335,
+      "old": "1. sorrow, lamentation, pain, mental pain, and despair not come to us.’ This cannot be attained according to one’s desire. This is called: not getting what one desires is suffering.",
+      "new": "1. sorrow, lamentation, pain, mental pain, and despair not come to me.’ This cannot be attained according to one’s desire. This is called: not getting what one desires is suffering.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 445,
+      "old": "He, with his mind thus trained, purified, and cleansed, directs and inclines his mind toward the knowledge of recollecting past lives. He recollected his many past lives, that is, 1 life, 2 lives, 3 lives, 4 lives, 5 lives, 10 lives, 20 lives, 30 lives, 40 lives, 50 lives, 100 lives, 1,000 lives, 100,000 lives, through many cycles of cosmic contraction, through many cycles of cosmic expansion, through many cycles of cosmic contraction and expansion, that: “In that life, we had such a name, had such a clan, had such a class, had such food, experienced pleasure and pain, and had such a lifespan; passing away from that life, he arose in this life. He recollected his many past lives together with their general characteristics and biographies thus.”",
+      "new": "He, with his mind thus trained, purified, and cleansed, directs and inclines his mind toward the knowledge of recollecting past lives. He recollected his many past lives, that is, 1 life, 2 lives, 3 lives, 4 lives, 5 lives, 10 lives, 20 lives, 30 lives, 40 lives, 50 lives, 100 lives, 1,000 lives, 100,000 lives, through many cycles of cosmic contraction, through many cycles of cosmic expansion, through many cycles of cosmic contraction and expansion, that: “In that life, I had such a name, had such a clan, had such a class, had such food, experienced pleasure and pain, and had such a lifespan; passing away from that life, he arose in this life. He recollected his many past lives together with their general characteristics and biographies thus.”",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 461,
+      "old": "“The world is restless, not at peace,” and so on, “The dwelling world is pierced by many arrows, and there is no one other than us who can pull out the arrows of that dwelling world,” and so on, “The dwelling world is shrouded in darkness, that is, ignorance, trapped in a cage of defilements, and there is no one other than us who can expound the Dhamma to bring light to that dwelling world,” and so on.",
+      "new": "“The world is restless, not at peace,” and so on, “The dwelling world is pierced by many arrows, and there is no one other than me who can pull out the arrows of that dwelling world,” and so on, “The dwelling world is shrouded in darkness, that is, ignorance, trapped in a cage of defilements, and there is no one other than me who can expound the Dhamma to bring light to that dwelling world,” and so on.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 462,
+      "old": "“The world of beings is fallen under the sway of ignorance, shrouded in darkness, wrapped in ignorance, tangled like a ball of string, knotted into a lump, matted like rushes and reeds, unable to escape the round of rebirth: the plane of misery, a bad destination, and perdition,” and so on. “The world of beings is smeared thick with the baneful poison that is ignorance, flawed by defilement,” and so on. “The world of beings is a thicket with lust, irritation, and delusion; there is no one else other than us who can clear the thicket for that world of beings,” and so on.\n\n“The world of beings is heaped over by the mass of craving,” and so on. “The world of beings is covered by the net of craving,” and so on. “The world of beings is swept away by the current of craving,” and so on. “The world of beings is caught fast by the snare of craving,” and so on. “The world of beings is diffused through the underlying tendency of craving,” and so on. “The world of beings is troubled with the trouble caused by craving,” and so on. “The world of beings is inflamed with the fever caused by craving,” and so on.\n\n“The world of beings is heaped over by the mass of views,” and so on. “The world of beings is covered by the net that is views,” and so on. “The world of beings is swept away by the current of views,” and so on. “The world of beings is caught fast by the snare that is views,” and so on. “The world of beings is diffused through the underlying tendency of views,” and so on. “The world of beings is troubled with the trouble caused by views,” and so on. “The world of beings is inflamed with the fever caused by views,” and so on.\n\n“The world of beings is pursued by birth,” and so on. “The world of beings is overtaken by aging,” and so on. “The world of beings is overwhelmed by illness,” and so on. “The world of beings is struck down by death,” and so on. “The world of beings is fallen into a mass of suffering,” and so on.\n\n“The world of beings is ensnared by craving,” and so on. “The world of beings is enclosed by the wall that is aging,” and so on. “The world of beings is trapped in the snare of Death,” and so on. “The world of beings is bound with many bonds, namely, the bonds of lust, irritation, delusion, conceit, view, defilement, and misconduct; there is no one else other than us who can untie the bonds for that world of beings,” and so on. “The world of beings travels on a very narrow path; there is no one else other than us who can point out the path of light for that world of beings,” and so on. “The world of beings is entangled in many anxieties; there is no one else other than us who can sever the anxieties for that world of beings,” and so on. “The world of beings has fallen into a great abyss; there is no one else other than us who can pull that world of beings up",
+      "new": "“The world of beings is fallen under the sway of ignorance, shrouded in darkness, wrapped in ignorance, tangled like a ball of string, knotted into a lump, matted like rushes and reeds, unable to escape the round of rebirth: the plane of misery, a bad destination, and perdition,” and so on. “The world of beings is smeared thick with the baneful poison that is ignorance, flawed by defilement,” and so on. “The world of beings is a thicket with lust, irritation, and delusion; there is no one else other than me who can clear the thicket for that world of beings,” and so on.\n\n“The world of beings is heaped over by the mass of craving,” and so on. “The world of beings is covered by the net of craving,” and so on. “The world of beings is swept away by the current of craving,” and so on. “The world of beings is caught fast by the snare of craving,” and so on. “The world of beings is diffused through the underlying tendency of craving,” and so on. “The world of beings is troubled with the trouble caused by craving,” and so on. “The world of beings is inflamed with the fever caused by craving,” and so on.\n\n“The world of beings is heaped over by the mass of views,” and so on. “The world of beings is covered by the net that is views,” and so on. “The world of beings is swept away by the current of views,” and so on. “The world of beings is caught fast by the snare that is views,” and so on. “The world of beings is diffused through the underlying tendency of views,” and so on. “The world of beings is troubled with the trouble caused by views,” and so on. “The world of beings is inflamed with the fever caused by views,” and so on.\n\n“The world of beings is pursued by birth,” and so on. “The world of beings is overtaken by aging,” and so on. “The world of beings is overwhelmed by illness,” and so on. “The world of beings is struck down by death,” and so on. “The world of beings is fallen into a mass of suffering,” and so on.\n\n“The world of beings is ensnared by craving,” and so on. “The world of beings is enclosed by the wall that is aging,” and so on. “The world of beings is trapped in the snare of Death,” and so on. “The world of beings is bound with many bonds, namely, the bonds of lust, irritation, delusion, conceit, view, defilement, and misconduct; there is no one else other than me who can untie the bonds for that world of beings,” and so on. “The world of beings travels on a very narrow path; there is no one else other than me who can point out the path of light for that world of beings,” and so on. “The world of beings is entangled in many anxieties; there is no one else other than me who can sever the anxieties for that world of beings,” and so on. “The world of beings has fallen into a great abyss; there is no one else other than me who can pull that world of beings up",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 464,
+      "old": "The Blessed Ones, having attained awakening, consider: “As for us, we have crossed over, but beings in the world have not yet crossed over. We are freed, but beings in the world are not yet freed. We are tamed, but beings in the world are not yet tamed. We are calmed, but beings in the world are not yet calmed. We are reassured, but beings in the world are not yet reassured. We are completely quenched, but beings in the world are not yet completely quenched. Having crossed over, we will also enable beings in the world to cross over. Being freed, we will also enable beings in the world to be freed. Being tamed, we will also tame beings in the world. Being calmed, we will also enable beings in the world to be calmed. Being reassured, we will also reassure beings in the world. Being completely quenched, we will also enable beings in the world to be completely quenched,” and so extend great compassion to beings.",
+      "new": "The Blessed Ones, having attained awakening, consider: “As for me, I have crossed over, but beings in the world have not yet crossed over. I am freed, but beings in the world are not yet freed. I am tamed, but beings in the world are not yet tamed. I am calmed, but beings in the world are not yet calmed. I am reassured, but beings in the world are not yet reassured. I am completely quenched, but beings in the world are not yet completely quenched. Having crossed over, I will also enable beings in the world to cross over. Being freed, I will also enable beings in the world to be freed. Being tamed, I will also tame beings in the world. Being calmed, I will also enable beings in the world to be calmed. Being reassured, I will also reassure beings in the world. Being completely quenched, I will also enable beings in the world to be completely quenched,” and so extend great compassion to beings.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 484,
+      "old": "Here, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is our self, and in this self there is form like this.” This is called regarding form in self. A flower has a fragrance. A man might speak of that flower like this: “This is the flower, this is the fragrance. The flower is one thing, and the fragrance is another thing. But this fragrance exists in this flower.” Just as this is called regarding the fragrance in that flower, in the same way, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is our self, and in this self there is form like this.” This is called regarding form in self. View is adherence. View is not the basis, and the basis is not view, and so on. This is self-view having form as its basis; it is the 3rd mode. Self-view is wrong view, it is corrupt view, and so on. These are fetters, but not views. An ordinary person regards form in self in this way. (3)\nHow does an ordinary person regard self in form?\nHere, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is our self, but this self of ours exists in this form.” This is called regarding self in form. As for a gem placed in a bottle, a man might speak of that gem like this: “This is the gem, this is the bottle. The gem is one thing, and the bottle is another thing. But this gem exists in this bottle.” Just as this is called regarding the gem in the bottle, in the same way, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is our self, but this self of ours exists in this form.” This is called regarding self in form. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and this basis are self-view having form as its basis; it is the 4th mode. Self-view is wrong view, it is corrupt view, and so on. These are fetters, but not views. An ordinary person regards self in form in this way. (4)",
+      "new": "Here, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is my self, and in this self there is form like this.” This is called regarding form in self. A flower has a fragrance. A man might speak of that flower like this: “This is the flower, this is the fragrance. The flower is one thing, and the fragrance is another thing. But this fragrance exists in this flower.” Just as this is called regarding the fragrance in that flower, in the same way, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is my self, and in this self there is form like this.” This is called regarding form in self. View is adherence. View is not the basis, and the basis is not view, and so on. This is self-view having form as its basis; it is the 3rd mode. Self-view is wrong view, it is corrupt view, and so on. These are fetters, but not views. An ordinary person regards form in self in this way. (3)\nHow does an ordinary person regard self in form?\nHere, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is my self, but this self of mine exists in this form.” This is called regarding self in form. As for a gem placed in a bottle, a man might speak of that gem like this: “This is the gem, this is the bottle. The gem is one thing, and the bottle is another thing. But this gem exists in this bottle.” Just as this is called regarding the gem in the bottle, in the same way, a certain person in this world regards feeling ... perception ... volitional formations ... regards consciousness as self. He has such a view: “This is my self, but this self of mine exists in this form.” This is called regarding self in form. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and this basis are self-view having form as its basis; it is the 4th mode. Self-view is wrong view, it is corrupt view, and so on. These are fetters, but not views. An ordinary person regards self in form in this way. (4)",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 486,
+      "old": "That is, a certain person in this world regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is our self, and in this self there is this feeling.” This is called regarding feeling in self. Just as a flower has fragrance, and a person might speak of that flower thus: “This is the flower, this is the fragrance. The flower is one thing, the fragrance is another, but this fragrance is in this flower,” which is called regarding fragrance in the flower, even so, a certain person in this world likewise regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is our self, and in this self there is this feeling.” This is called regarding feeling in self. View is adherence. View is not the basis; the basis is not view, and so on. This is self-view with feeling as its basis, being the third aspect. Self-view is wrong view, is corruption of view, and so on. These are fetters, but not views. In this way an ordinary person regards feeling in self. (3-7)\n\nHow is an ordinary person regarding self in feeling?\nThat is, a certain person in this world regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is our self, but this self of ours is in this feeling.” This is called regarding self in feeling, and so on, which is called regarding a gem in a bottle, even so, a certain person in this world likewise regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is our self, but this self of ours is in this feeling.” This is called regarding self in feeling. View is adherence. View is not the basis; the basis is not view. View is one thing, the basis is another. This view and basis are self-view with feeling as its basis, being the fourth aspect. Self-view is wrong view, is corruption of view, and so on. These are fetters, but not views. In this way an ordinary person regards self in feeling. (4-8)",
+      "new": "That is, a certain person in this world regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is my self, and in this self there is this feeling.” This is called regarding feeling in self. Just as a flower has fragrance, and a person might speak of that flower thus: “This is the flower, this is the fragrance. The flower is one thing, the fragrance is another, but this fragrance is in this flower,” which is called regarding fragrance in the flower, even so, a certain person in this world likewise regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is my self, and in this self there is this feeling.” This is called regarding feeling in self. View is adherence. View is not the basis; the basis is not view, and so on. This is self-view with feeling as its basis, being the third aspect. Self-view is wrong view, is corruption of view, and so on. These are fetters, but not views. In this way an ordinary person regards feeling in self. (3-7)\n\nHow is an ordinary person regarding self in feeling?\nThat is, a certain person in this world regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is my self, but this self of mine is in this feeling.” This is called regarding self in feeling, and so on, which is called regarding a gem in a bottle, even so, a certain person in this world likewise regards perception ... volitional formations ... consciousness ... regards form as self. He holds such a view: “This is my self, but this self of mine is in this feeling.” This is called regarding self in feeling. View is adherence. View is not the basis; the basis is not view. View is one thing, the basis is another. This view and basis are self-view with feeling as its basis, being the fourth aspect. Self-view is wrong view, is corruption of view, and so on. These are fetters, but not views. In this way an ordinary person regards self in feeling. (4-8)",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 488,
+      "old": "That is: a certain person in this world regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is our self, and in this self there is this perception.” This is called regarding perception in self. Just as a flower has fragrance, and a person might speak of that flower thus: “This is the flower, this is the fragrance; the flower is one thing, the fragrance is another; but this fragrance is in this flower,” this is called regarding the fragrance in the flower; in the same way, a certain person in this world also regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is our self, and in this self there is this perception.” This is called regarding perception in self. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another. This view and basis are view of self having perception as basis, as the 3rd mode. View of self is wrong view, and so on. These are fetters, but not views. Thus an ordinary person regards perception in self. (3-11)\n\nHow does an ordinary person regard self in perception?\nThat is: a certain person in this world regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is our self, but this self of ours is in this perception.” This is called regarding self in perception. Just as a gem placed in a bottle, and a person might speak of that gem thus: “This is the gem, this is the bottle; the gem is one thing, the bottle is another; but this gem is in this bottle,” this is called regarding the gem in the bottle; in the same way, a certain person in this world also regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is our self, but this self of ours is in this perception.” This is called regarding self in perception. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another. This view and basis are view of self having perception as basis, as the 4th mode. View of self is wrong view, and so on. These are fetters, but not views. Thus an ordinary person regards self in perception. (4-12)",
+      "new": "That is: a certain person in this world regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is my self, and in this self there is this perception.” This is called regarding perception in self. Just as a flower has fragrance, and a person might speak of that flower thus: “This is the flower, this is the fragrance; the flower is one thing, the fragrance is another; but this fragrance is in this flower,” this is called regarding the fragrance in the flower; in the same way, a certain person in this world also regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is my self, and in this self there is this perception.” This is called regarding perception in self. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another. This view and basis are view of self having perception as basis, as the 3rd mode. View of self is wrong view, and so on. These are fetters, but not views. Thus an ordinary person regards perception in self. (3-11)\n\nHow does an ordinary person regard self in perception?\nThat is: a certain person in this world regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is my self, but this self of mine is in this perception.” This is called regarding self in perception. Just as a gem placed in a bottle, and a person might speak of that gem thus: “This is the gem, this is the bottle; the gem is one thing, the bottle is another; but this gem is in this bottle,” this is called regarding the gem in the bottle; in the same way, a certain person in this world also regards formations ... consciousness ... material form ... regards feeling as self. He has such a view: “This is my self, but this self of mine is in this perception.” This is called regarding self in perception. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another. This view and basis are view of self having perception as basis, as the 4th mode. View of self is wrong view, and so on. These are fetters, but not views. Thus an ordinary person regards self in perception. (4-12)",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 490,
+      "old": "That is, a certain person in this world regards consciousness, form, feeling, perception as self. He holds such a view as this: “This is our self, and in this self there are these formations.” This is called regarding formations as in self. Just as a flower has scent, and a man might speak of that flower thus: “This is the flower, this is the scent; the flower is one thing, the scent is another thing, but this scent exists in this flower,” which is called regarding scent as in the flower; in the same way, a certain person in this world regards consciousness, form, feeling, perception as self. He holds such a view as this: “This is our self, and in this self there are these formations.” This is called regarding formations as in self. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and basis are view of self having formations as basis; it is the 3rd mode. View of self is wrong view and so on. These are fetters, but they are not views. Thus an ordinary person regards formations as in self. (3-15)\n\nHow does an ordinary person regard self as in formations?\nThat is, a certain person in this world regards consciousness ... form ... feeling ... perception as self. He holds such a view as this: “This is our self, but this self of ours exists in this formation.” This is called regarding self as in formations. Just as when a gem is placed in a bottle, a man might speak of that gem thus: “This is the gem, this is the bottle; the gem is one thing, the bottle is another thing, but this gem exists in this bottle,” which is called regarding the gem as in the bottle; in the same way, a certain person in this world regards consciousness, form, feeling, perception as self. He holds such a view as this: “This is our self, but this self of ours exists in these formations.” This is called regarding self as in formations. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and basis are view of self having formations as basis; it is the 4th mode. View of self is wrong view and so on. These are fetters, but they are not views. Thus an ordinary person regards self as in formations. (4-16)",
+      "new": "That is, a certain person in this world regards consciousness, form, feeling, perception as self. He holds such a view as this: “This is my self, and in this self there are these formations.” This is called regarding formations as in self. Just as a flower has scent, and a man might speak of that flower thus: “This is the flower, this is the scent; the flower is one thing, the scent is another thing, but this scent exists in this flower,” which is called regarding scent as in the flower; in the same way, a certain person in this world regards consciousness, form, feeling, perception as self. He holds such a view as this: “This is my self, and in this self there are these formations.” This is called regarding formations as in self. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and basis are view of self having formations as basis; it is the 3rd mode. View of self is wrong view and so on. These are fetters, but they are not views. Thus an ordinary person regards formations as in self. (3-15)\n\nHow does an ordinary person regard self as in formations?\nThat is, a certain person in this world regards consciousness ... form ... feeling ... perception as self. He holds such a view as this: “This is my self, but this self of mine exists in this formation.” This is called regarding self as in formations. Just as when a gem is placed in a bottle, a man might speak of that gem thus: “This is the gem, this is the bottle; the gem is one thing, the bottle is another thing, but this gem exists in this bottle,” which is called regarding the gem as in the bottle; in the same way, a certain person in this world regards consciousness, form, feeling, perception as self. He holds such a view as this: “This is my self, but this self of mine exists in these formations.” This is called regarding self as in formations. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and basis are view of self having formations as basis; it is the 4th mode. View of self is wrong view and so on. These are fetters, but they are not views. Thus an ordinary person regards self as in formations. (4-16)",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 492,
+      "old": "That is, a certain person in this world regards material form ... feeling ... perception ... volitional formations as self. He holds such a view: “This is our self, and in this self there is such consciousness.” This is called regarding consciousness in self. Just as a flower has a fragrance, and a man might speak of that flower: “This is the flower, this is the fragrance; the flower is one thing, the fragrance is another thing, but this fragrance is in this flower,” this is called regarding the fragrance in the flower; in the same way, a certain person in this world regards material form, feeling, perception, volitional formations as self. He holds such a view: “This is our self, and in this self there is this consciousness.” This is called regarding consciousness in self. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and this basis are the self-view having consciousness as its basis, being the third mode. Self-view is wrong view and so on. These are fetters, but not views. In this way an ordinary person regards consciousness in self. (3-19)\n\nHow does an ordinary person regard self in consciousness?\nThat is, a certain person in this world regards material form ... feeling ... perception ... volitional formations as self. He holds such a view: “This is our self, but this self of ours is in this consciousness.” This is called regarding self in consciousness. Just as with a gem placed in a bottle, a man might speak of that gem in this way: “This is the gem, this is the bottle; the gem is one thing, the bottle is another thing, but this gem is in this bottle,” this is called regarding the gem in the bottle; in the same way, a certain person in this world regards material form, feeling, perception, volitional formations as self. He holds such a view: “This is our self, but this self of ours is in this consciousness.” This is called regarding self in consciousness. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and this basis are the self-view having consciousness as its basis, being the fourth mode and so on. Self-view is wrong view. These are fetters, but not views. In this way an ordinary person regards self in consciousness.",
+      "new": "That is, a certain person in this world regards material form ... feeling ... perception ... volitional formations as self. He holds such a view: “This is my self, and in this self there is such consciousness.” This is called regarding consciousness in self. Just as a flower has a fragrance, and a man might speak of that flower: “This is the flower, this is the fragrance; the flower is one thing, the fragrance is another thing, but this fragrance is in this flower,” this is called regarding the fragrance in the flower; in the same way, a certain person in this world regards material form, feeling, perception, volitional formations as self. He holds such a view: “This is my self, and in this self there is this consciousness.” This is called regarding consciousness in self. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and this basis are the self-view having consciousness as its basis, being the third mode. Self-view is wrong view and so on. These are fetters, but not views. In this way an ordinary person regards consciousness in self. (3-19)\n\nHow does an ordinary person regard self in consciousness?\nThat is, a certain person in this world regards material form ... feeling ... perception ... volitional formations as self. He holds such a view: “This is my self, but this self of mine is in this consciousness.” This is called regarding self in consciousness. Just as with a gem placed in a bottle, a man might speak of that gem in this way: “This is the gem, this is the bottle; the gem is one thing, the bottle is another thing, but this gem is in this bottle,” this is called regarding the gem in the bottle; in the same way, a certain person in this world regards material form, feeling, perception, volitional formations as self. He holds such a view: “This is my self, but this self of mine is in this consciousness.” This is called regarding self in consciousness. View is adherence. View is not the basis, and the basis is not view. View is one thing, and the basis is another thing. This view and this basis are the self-view having consciousness as its basis, being the fourth mode and so on. Self-view is wrong view. These are fetters, but not views. In this way an ordinary person regards self in consciousness.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 509,
+      "old": "That is: devas and human beings who like existence, delight in existence, rejoice in existence, the minds of those devas and human beings overshoot, are not confident, do not settle, do not incline toward the Dhamma that we teach for the cessation of existence. Bhikkhus, one group of devas and human beings remains stuck in this way.",
+      "new": "That is: devas and human beings who like existence, delight in existence, rejoice in existence, the minds of those devas and human beings overshoot, are not confident, do not settle, do not incline toward the Dhamma that I teach for the cessation of existence. Bhikkhus, one group of devas and human beings remains stuck in this way.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 512,
+      "old": "Holding that “that is our self”—what view is it? How many views is it? Which extreme do those views adhere to?\nHolding that “that is ours” is a view regarding the past. It is 18 views. Those views adhere to the aggregates of the past.\nHolding that “we are that” is a view regarding the future. It is 44 views. Those views adhere to the aggregates of the future.\nHolding that “that is our self” is a view regarding self with 20 bases, is the view that there is a self with 20 bases. The 62 views have the view that there is a self as their chief. Those views adhere to the aggregates of the past and the aggregates of the future.",
+      "new": "Holding that “that is my self”—what view is it? How many views is it? Which extreme do those views adhere to?\nHolding that “that is mine” is a view regarding the past. It is 18 views. Those views adhere to the aggregates of the past.\nHolding that “I am that” is a view regarding the future. It is 44 views. Those views adhere to the aggregates of the future.\nHolding that “that is my self” is a view regarding self with 20 bases, is the view that there is a self with 20 bases. The 62 views have the view that there is a self as their chief. Those views adhere to the aggregates of the past and the aggregates of the future.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 555,
+      "old": "How does a bhikkhu train, thinking: “We fully know the mental formation, breathing in,” train, thinking: “We fully know the mental formation, breathing out”?",
+      "new": "How does a bhikkhu train, thinking: “I fully know the mental formation, breathing in,” train, thinking: “I fully know the mental formation, breathing out”?",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 696,
+      "old": "Venerable ones, whoever it may be, whether a bhikkhu or a bhikkhunī, realizes arahantship in our presence through all four of these paths or any one path among these four paths.”",
+      "new": "Venerable ones, whoever it may be, whether a bhikkhu or a bhikkhunī, realizes arahantship in my presence through all four of these paths or any one path among these four paths.”",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 773,
+      "old": "The eye arose, and so on, light arose in us regarding dhammas never heard before: “This is the contemplation of phenomena in phenomena”; and so on; light arose in us regarding dhammas never heard before: “This contemplation of phenomena in phenomena should be developed”; and so on; light arose in us regarding dhammas never heard before: “This contemplation of phenomena in phenomena has been developed by us.”\n\nThe eye arose, and so on, light arose in us regarding dhammas never heard before: “This is the contemplation of the body in the body”; and so on; light arose in us regarding dhammas never heard before: “This contemplation of the body in the body should be developed”; and so on; light arose in us regarding dhammas never heard before: “This contemplation of the body in the body has been developed by us.”",
+      "new": "The eye arose, and so on, light arose in me regarding dhammas never heard before: “This is the contemplation of phenomena in phenomena”; and so on; light arose in me regarding dhammas never heard before: “This contemplation of phenomena in phenomena should be developed”; and so on; light arose in me regarding dhammas never heard before: “This contemplation of phenomena in phenomena has been developed by me.”\n\nThe eye arose, and so on, light arose in me regarding dhammas never heard before: “This is the contemplation of the body in the body”; and so on; light arose in me regarding dhammas never heard before: “This contemplation of the body in the body should be developed”; and so on; light arose in me regarding dhammas never heard before: “This contemplation of the body in the body has been developed by me.”",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 774,
+      "old": "The eye arose and so on light arose for us regarding dhammas never heard before: “This is contemplation of feeling in feelings”; and so on light arose for us regarding dhammas never heard before: “This is contemplation of mind in the mind”; and so on light arose for us regarding dhammas never heard before: “This is contemplation of dhammas in dhammas”; and so on light arose for us regarding dhammas never heard before: “This contemplation of dhammas in dhammas should be developed”; the eye arose and so on light arose for us regarding dhammas never heard before: “This contemplation of dhammas in dhammas has been developed by us”; and so on",
+      "new": "The eye arose and so on light arose for me regarding dhammas never heard before: “This is contemplation of feeling in feelings”; and so on light arose for me regarding dhammas never heard before: “This is contemplation of mind in the mind”; and so on light arose for me regarding dhammas never heard before: “This is contemplation of dhammas in dhammas”; and so on light arose for me regarding dhammas never heard before: “This contemplation of dhammas in dhammas should be developed”; the eye arose and so on light arose for me regarding dhammas never heard before: “This contemplation of dhammas in dhammas has been developed by me”; and so on",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 780,
+      "old": "cognized, realized, directly experienced with wisdom. There is no state of being a mass of aggregates that we have not known, not seen, not cognized, not realized, not directly experienced with wisdom.” In the state of being a mass of aggregates, there are 25 dhammas, 25 meanings, 50 linguistic expressions, 100 knowledges.\nThe eye arose, and so on, light arose that “the state of maintaining the elements,” and so on.\nThe eye arose, and so on, light arose that “the state of being a source of the sense bases,” and so on.\nThe eye arose, and so on, light arose that “the state of being conditioned by factors of conditioned dhammas,” and so on.\nThe eye arose, and so on, light arose that “the state of being unconditioned by factors of the unconditioned dhamma we have known, seen, cognized, realized, directly experienced with wisdom. There is no state of being unconditioned by factors of the unconditioned dhamma that we have not known, not seen, not cognized, not realized, not directly experienced with wisdom.” In the state of being unconditioned by factors of the unconditioned dhamma, there are 25 dhammas, 25 meanings, 50 linguistic expressions, 100 knowledges.\nIn the state of being a mass of aggregates, in the state of maintaining the elements, in the state of being a source of the sense bases, in the state of being conditioned by factors of conditioned dhammas, in the state of being unconditioned by factors of the unconditioned dhamma, there are 125 dhammas, 125 meanings, 250 linguistic expressions, 500 knowledges.\n\n7. Saccavāra\nSection on Truth\n\n[36]\nThe eye arose, knowledge arose, wisdom arose, higher knowledge arose, light arose that “the state of being difficult to endure of suffering we have known, seen, cognized, realized, directly experienced with wisdom. There is no state of being difficult to endure of suffering that we have not known, not seen, not cognized, not realized, not directly experienced with wisdom.” In the state of being difficult to endure of suffering, there are 25 dhammas, 25 meanings, 50 linguistic expressions, 100 knowledges.",
+      "new": "cognized, realized, directly experienced with wisdom. There is no state of being a mass of aggregates that I have not known, not seen, not cognized, not realized, not directly experienced with wisdom.” In the state of being a mass of aggregates, there are 25 dhammas, 25 meanings, 50 linguistic expressions, 100 knowledges.\nThe eye arose, and so on, light arose that “the state of maintaining the elements,” and so on.\nThe eye arose, and so on, light arose that “the state of being a source of the sense bases,” and so on.\nThe eye arose, and so on, light arose that “the state of being conditioned by factors of conditioned dhammas,” and so on.\nThe eye arose, and so on, light arose that “the state of being unconditioned by factors of the unconditioned dhamma I have known, seen, cognized, realized, directly experienced with wisdom. There is no state of being unconditioned by factors of the unconditioned dhamma that I have not known, not seen, not cognized, not realized, not directly experienced with wisdom.” In the state of being unconditioned by factors of the unconditioned dhamma, there are 25 dhammas, 25 meanings, 50 linguistic expressions, 100 knowledges.\nIn the state of being a mass of aggregates, in the state of maintaining the elements, in the state of being a source of the sense bases, in the state of being conditioned by factors of conditioned dhammas, in the state of being unconditioned by factors of the unconditioned dhamma, there are 125 dhammas, 125 meanings, 250 linguistic expressions, 500 knowledges.\n\n7. Saccavāra\nSection on Truth\n\n[36]\nThe eye arose, knowledge arose, wisdom arose, higher knowledge arose, light arose that “the state of being difficult to endure of suffering I have known, seen, cognized, realized, directly experienced with wisdom. There is no state of being difficult to endure of suffering that I have not known, not seen, not cognized, not realized, not directly experienced with wisdom.” In the state of being difficult to endure of suffering, there are 25 dhammas, 25 meanings, 50 linguistic expressions, 100 knowledges.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 781,
+      "old": "The eye arose, and so on, light arose that “The state of being the path of magga has been known, seen, recognized, realized, touched with wisdom by us; there is no state of being the path of magga that has not been known, not been seen, not been recognized, not been realized, not been touched with wisdom by us.” In the state of being the path of magga, there are 25 dhammas, there are 25 atthas, there are 50 niruttis, there are 100 ñāṇas.\nIn the 4 noble truths, there are 100 dhammas, there are 100 atthas, there are 200 niruttis, there are 400 ñāṇas.\n8. Paṭisambhidāvāra\nSection on Discrimination\n[37]\nThe eye arose, and so on, light arose that “The state of discrimination in attha has been known, seen, recognized, realized, touched with wisdom by us; there is no state of discrimination in attha that has not been known, not been seen, not been recognized, not been realized, not been touched with wisdom by us.” In the state of discrimination in attha of atthapaṭisambhidā, there are 25 dhammas, there are 25 atthas, there are 50 niruttis, there are 100 ñāṇas.\nThe eye arose, and so on, light arose that “The state of discrimination in dhamma of dhammapaṭisambhidā,” and so on.\nThe eye arose, and so on, light arose that “The state of discrimination in nirutti of niruttipaṭisambhidā,” and so on.\nThe eye arose, and so on, light arose that “The state of discrimination in paṭibhāna of paṭibhānapaṭisambhidā has been known, seen, recognized, realized, touched with wisdom by us; there is no state of discrimination in paṭibhāna of paṭibhānapaṭisambhidā that has not been known, not been seen, not been recognized, not been realized, not been touched with wisdom by us.” In the state of discrimination in paṭibhāna of paṭibhānapaṭisambhidā, there are 25 dhammas, there are 25 atthas, there are 50 niruttis, there are 100 ñāṇas.",
+      "new": "The eye arose, and so on, light arose that “The state of being the path of magga has been known, seen, recognized, realized, touched with wisdom by me; there is no state of being the path of magga that has not been known, not been seen, not been recognized, not been realized, not been touched with wisdom by me.” In the state of being the path of magga, there are 25 dhammas, there are 25 atthas, there are 50 niruttis, there are 100 ñāṇas.\nIn the 4 noble truths, there are 100 dhammas, there are 100 atthas, there are 200 niruttis, there are 400 ñāṇas.\n8. Paṭisambhidāvāra\nSection on Discrimination\n[37]\nThe eye arose, and so on, light arose that “The state of discrimination in attha has been known, seen, recognized, realized, touched with wisdom by me; there is no state of discrimination in attha that has not been known, not been seen, not been recognized, not been realized, not been touched with wisdom by me.” In the state of discrimination in attha of atthapaṭisambhidā, there are 25 dhammas, there are 25 atthas, there are 50 niruttis, there are 100 ñāṇas.\nThe eye arose, and so on, light arose that “The state of discrimination in dhamma of dhammapaṭisambhidā,” and so on.\nThe eye arose, and so on, light arose that “The state of discrimination in nirutti of niruttipaṭisambhidā,” and so on.\nThe eye arose, and so on, light arose that “The state of discrimination in paṭibhāna of paṭibhānapaṭisambhidā has been known, seen, recognized, realized, touched with wisdom by me; there is no state of discrimination in paṭibhāna of paṭibhānapaṭisambhidā that has not been known, not been seen, not been recognized, not been realized, not been touched with wisdom by me.” In the state of discrimination in paṭibhāna of paṭibhānapaṭisambhidā, there are 25 dhammas, there are 25 atthas, there are 50 niruttis, there are 100 ñāṇas.",
+      "defect": "A single speaker rendered as \"we/us/our\"",
+      "thai_evidence": "เรา with no plural marker on the page (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ...)",
+      "basis": "Thai เรา is singular here"
+    },
+    {
+      "pdf_page": 19,
+      "old": "4. Wisdom in discerning conditions is called knowledge of the stability of phenomena (knowledge in discerning the basis of phenomena).",
+      "new": "4. Wisdom in determining conditions is called knowledge of the stability of phenomena (knowledge in discerning the basis of phenomena).",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 42,
+      "old": "12. One abandons perception of form, perception of sensory impingement, and perception of diversity by means of the attainment of the base of the infinity of space.",
+      "new": "12. One abandons perception of form, perception of sensory impingement, and perception of diversity by means of the attainment of the base of infinite space.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 42,
+      "old": "13. One abandons perception of the base of the infinity of space by means of the attainment of the base of the infinity of consciousness.",
+      "new": "13. One abandons perception of the base of infinite space by means of the attainment of the base of infinite consciousness.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 42,
+      "old": "14. One abandons perception of the base of the infinity of consciousness by means of the attainment of the base of nothingness.",
+      "new": "14. One abandons perception of the base of infinite consciousness by means of the attainment of the base of nothingness.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 80,
+      "old": "Next, he showed 7 dhammas that are the names of the power of insight as the basis: contemplation of impermanence, contemplation of suffering, contemplation of not-self, contemplation of disenchantment, contemplation of dispassion, contemplation of cessation, contemplation of relinquishment, and then took 201 kinds of dhammas (the group of dhammas that should be directly known in the 1st knowledge of what is heard, section 2, set 1, groups 2–12)",
+      "new": "Next, he showed 7 dhammas that are the names of the power of insight as the basis: contemplation of impermanence, contemplation of suffering, contemplation of non-self, contemplation of disenchantment, contemplation of dispassion, contemplation of cessation, contemplation of relinquishment, and then took 201 kinds of dhammas (the group of dhammas that should be directly known in the 1st knowledge of what is heard, section 2, set 1, groups 2–12)",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 308,
+      "old": "Contemplation of impermanence should be directly known; contemplation of suffering ... contemplation of not-self ... contemplation of revulsion ... contemplation of dispassion ... contemplation of cessation ... contemplation of relinquishment ... contemplation of termination (contemplating termination) ... contemplation of fall (contemplating fall) ... contemplation of change (contemplating change) ... contemplation of the signless (contemplating the absence of a sign) ... contemplation of the undirected (contemplating the absence of an orientation) ... contemplation of voidness (contemplating voidness);",
+      "new": "Contemplation of impermanence should be directly known; contemplation of suffering ... contemplation of non-self ... contemplation of revulsion ... contemplation of dispassion ... contemplation of cessation ... contemplation of relinquishment ... contemplation of termination (contemplating termination) ... contemplation of fall (contemplating fall) ... contemplation of change (contemplating change) ... contemplation of the signless (contemplating the absence of a sign) ... contemplation of the undirected (contemplating the absence of an orientation) ... contemplation of voidness (contemplating voidness);",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 325,
+      "old": "When abandoning self-perception (perception that there is a self), states that arise by the power of contemplation of not-self do not overshoot each other ...",
+      "new": "When abandoning self-perception (perception that there is a self), states that arise by the power of contemplation of non-self do not overshoot each other ...",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 343,
+      "old": "it is called virtue because it has the meaning of restraining the hindrances with the first jhāna; it is called virtue because it has the meaning of non-transgression of the hindrances with the first jhāna; and so on applied thought and sustained thought with the second jhāna; and so on rapture with the third jhāna; and so on pleasure and pain with the fourth jhāna; and so on the perception of form, the perception of resistance, and the perception of diversity with the attainment of the base of the infinity of space; and so on the perception of the base of the infinity of space with the attainment of the base of the infinity of consciousness; and so on the perception of the base of the infinity of consciousness with the attainment of the base of nothingness; it is called virtue because it has the meaning of restraining the perception of the base of nothingness with the attainment of the base of neither-perception-nor-non-perception; it is called virtue because it has the meaning of non-transgression of the perception of the base of nothingness with the attainment of the base of neither-perception-nor-non-perception;",
+      "new": "it is called virtue because it has the meaning of restraining the hindrances with the first jhāna; it is called virtue because it has the meaning of non-transgression of the hindrances with the first jhāna; and so on applied thought and sustained thought with the second jhāna; and so on rapture with the third jhāna; and so on pleasure and pain with the fourth jhāna; and so on the perception of form, the perception of resistance, and the perception of diversity with the attainment of the base of infinite space; and so on the perception of the base of infinite space with the attainment of the base of infinite consciousness; and so on the perception of the base of infinite consciousness with the attainment of the base of nothingness; it is called virtue because it has the meaning of restraining the perception of the base of nothingness with the attainment of the base of neither-perception-nor-non-perception; it is called virtue because it has the meaning of non-transgression of the perception of the base of nothingness with the attainment of the base of neither-perception-nor-non-perception;",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 352,
+      "old": "How is wisdom in discerning conditions called knowledge of the stability of the Dhamma?",
+      "new": "How is wisdom in determining conditions called knowledge of the stability of the Dhamma?",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 352,
+      "old": "That is: wisdom in discerning conditions that “Ignorance is the basis¹ of arising, is the basis of occurrence, is the basis of the sign, is the basis of accumulating kamma, is the basis of conjoining, is the basis of entanglement, is the basis of origination, is the basis of cause, and is the basis of condition for volitional formations. Through these 9 aspects, ignorance is a condition, volitional formations arise because of the condition, and both of these dhammas also arise because of conditions” is called knowledge of the stability of the Dhamma.",
+      "new": "That is: wisdom in determining conditions that “Ignorance is the basis¹ of arising, is the basis of occurrence, is the basis of the sign, is the basis of accumulating kamma, is the basis of conjoining, is the basis of entanglement, is the basis of origination, is the basis of cause, and is the basis of condition for volitional formations. Through these 9 aspects, ignorance is a condition, volitional formations arise because of the condition, and both of these dhammas also arise because of conditions” is called knowledge of the stability of the Dhamma.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 352,
+      "old": "Wisdom in discerning conditions that “In past time also, in future time also, among ignorance and volitional formations, ignorance is the basis of arising, is the basis of occurrence, is the basis of the sign, is the basis of accumulating kamma, is the basis of conjoining, is the basis of entanglement, is the basis of origination, is the basis of cause, and is the basis of condition for volitional formations. Through these 9 aspects, ignorance is a condition, volitional formations arise because of the condition, and both of these dhammas also arise because of conditions” is called knowledge of the stability of the Dhamma.",
+      "new": "Wisdom in determining conditions that “In past time also, in future time also, among ignorance and volitional formations, ignorance is the basis of arising, is the basis of occurrence, is the basis of the sign, is the basis of accumulating kamma, is the basis of conjoining, is the basis of entanglement, is the basis of origination, is the basis of cause, and is the basis of condition for volitional formations. Through these 9 aspects, ignorance is a condition, volitional formations arise because of the condition, and both of these dhammas also arise because of conditions” is called knowledge of the stability of the Dhamma.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 352,
+      "old": "Wisdom in discerning conditions that “Volitional formations are the basis of arising and so on and are the basis of condition for consciousness and so on; consciousness is the basis of arising and so on and is the basis of condition for name-and-form and so on; name-and-form is the basis of arising and so on and is the basis of condition for the sixfold base and so on; the sixfold base is the basis of arising and so on and is the basis of condition for contact and so on; contact is the basis of arising and so on and is the basis of condition for feeling and so on; feeling is the basis of arising and so on and is the basis of condition for craving and so on; craving is the basis of arising and so on and is the basis of condition for clinging and so on; clinging is the basis of arising and so on and is the basis",
+      "new": "Wisdom in determining conditions that “Volitional formations are the basis of arising and so on and are the basis of condition for consciousness and so on; consciousness is the basis of arising and so on and is the basis of condition for name-and-form and so on; name-and-form is the basis of arising and so on and is the basis of condition for the sixfold base and so on; the sixfold base is the basis of arising and so on and is the basis of condition for contact and so on; contact is the basis of arising and so on and is the basis of condition for feeling and so on; feeling is the basis of arising and so on and is the basis of condition for craving and so on; craving is the basis of arising and so on and is the basis of condition for clinging and so on; clinging is the basis of arising and so on and is the basis",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 356,
+      "old": "Therefore, it was said: \"Wisdom in discerning conditions is knowledge of the stability of dhamma.\"",
+      "new": "Therefore, it was said: \"Wisdom in determining conditions is knowledge of the stability of dhamma.\"",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 401,
+      "old": "Thought for anattānupassanā (contemplation of not-self) that is mere inoperative indeterminate is called viññāṇacariyā; anattānupassanā is called ñāṇacariyā.",
+      "new": "Thought for anattānupassanā (contemplation of non-self) that is mere inoperative indeterminate is called viññāṇacariyā; anattānupassanā is called ñāṇacariyā.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 421,
+      "old": "Namely, the phrase \"predominance of seeing\" is explained: contemplation of impermanence is called the predominance of seeing; contemplation of suffering is called the predominance of seeing; contemplation of not-self is called the predominance of seeing; contemplation of impermanence in material form is called the predominance of seeing; contemplation of suffering in material form is called the predominance of seeing;",
+      "new": "Namely, the phrase \"predominance of seeing\" is explained: contemplation of impermanence is called the predominance of seeing; contemplation of suffering is called the predominance of seeing; contemplation of non-self is called the predominance of seeing; contemplation of impermanence in material form is called the predominance of seeing; contemplation of suffering in material form is called the predominance of seeing;",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 422,
+      "old": "contemplation of not-self in form is called predominance of vision. Contemplation of impermanence in feeling, and so on, in perception, and so on, in volitional formations, and so on, in consciousness, and so on, in the eye, and so on, contemplation of impermanence in aging and death is called predominance of vision. Contemplation of suffering in aging and death is called predominance of vision. Contemplation of not-self in aging and death is called predominance of vision.",
+      "new": "contemplation of non-self in form is called predominance of vision. Contemplation of impermanence in feeling, and so on, in perception, and so on, in volitional formations, and so on, in consciousness, and so on, in the eye, and so on, contemplation of impermanence in aging and death is called predominance of vision. Contemplation of suffering in aging and death is called predominance of vision. Contemplation of non-self in aging and death is called predominance of vision.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 424,
+      "old": "That is, contemplation of impermanence is called insight power. Contemplation of suffering is called insight power. Contemplation of not-self is called insight power. Contemplation of revulsion is called insight power. Contemplation of fading away is called insight power. Contemplation of cessation is called insight power. Contemplation of relinquishment is called insight power. Contemplation of impermanence in form is called insight power, and so on. Contemplation of relinquishment in form, and so on, in feeling, and so on, in perception, and so on, in volitional formations, and so on, in consciousness, and so on, in the eye, and so on, in aging and death, and so on. Contemplation of relinquishment in aging and death is called insight power.",
+      "new": "That is, contemplation of impermanence is called insight power. Contemplation of suffering is called insight power. Contemplation of non-self is called insight power. Contemplation of revulsion is called insight power. Contemplation of fading away is called insight power. Contemplation of cessation is called insight power. Contemplation of relinquishment is called insight power. Contemplation of impermanence in form is called insight power, and so on. Contemplation of relinquishment in form, and so on, in feeling, and so on, in perception, and so on, in volitional formations, and so on, in consciousness, and so on, in the eye, and so on, in aging and death, and so on. Contemplation of relinquishment in aging and death is called insight power.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 424,
+      "old": "That is, it is called insight power because of not being shaken because of the perception of permanence through contemplation of impermanence. It is called insight power because of not being shaken because of the perception of pleasure through contemplation of suffering. It is called insight power because of not being shaken because of the perception of self through contemplation of not-self. It is called insight power because of not being shaken because of delight through contemplation of revulsion. It is called insight power because of not being shaken because of lust through contemplation of fading away. It is called insight power because of not being shaken because of origination through contemplation of cessation. It is called insight power because of not being shaken because of grasping through contemplation of relinquishment. It is called insight power because of not being shaken, not wavering, and not swaying because of ignorance, because of defilements accompanied by ignorance, and because of the aggregates. This is called insight power.",
+      "new": "That is, it is called insight power because of not being shaken because of the perception of permanence through contemplation of impermanence. It is called insight power because of not being shaken because of the perception of pleasure through contemplation of suffering. It is called insight power because of not being shaken because of the perception of self through contemplation of non-self. It is called insight power because of not being shaken because of delight through contemplation of revulsion. It is called insight power because of not being shaken because of lust through contemplation of fading away. It is called insight power because of not being shaken because of origination through contemplation of cessation. It is called insight power because of not being shaken because of grasping through contemplation of relinquishment. It is called insight power because of not being shaken, not wavering, and not swaying because of ignorance, because of defilements accompanied by ignorance, and because of the aggregates. This is called insight power.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 527,
+      "old": "What is the beginning of contemplation of not-self? and so on",
+      "new": "What is the beginning of contemplation of non-self? and so on",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 640,
+      "old": "That is, contemplation of impermanence is knowledge having supreme coolness of heart, liberated from distress, burning, and agitation because of permanence; for that reason, it is called liberation through cooling. Contemplation of suffering is knowledge having supreme coolness of heart, liberated from distress, burning, and agitation because of pleasure; for that reason, it is called liberation through cooling. Contemplation of not-self is knowledge having supreme coolness of heart, liberated from distress, burning, and agitation because of self",
+      "new": "That is, contemplation of impermanence is knowledge having supreme coolness of heart, liberated from distress, burning, and agitation because of permanence; for that reason, it is called liberation through cooling. Contemplation of suffering is knowledge having supreme coolness of heart, liberated from distress, burning, and agitation because of pleasure; for that reason, it is called liberation through cooling. Contemplation of non-self is knowledge having supreme coolness of heart, liberated from distress, burning, and agitation because of self",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 656,
+      "old": "Whosoever have developed, are developing, or will develop non-ill will, and so on, perception of light, and so on, non-distraction, and so on, definition of dhammas, and so on, knowledge, and so on, joy, and so on, the first jhāna, and so on, the second jhāna, and so on, the third jhāna, and so on, the fourth jhāna, and so on, the attainment of the base of the infinity of space, and so on, the attainment of the base of the infinity of consciousness, and so on, the attainment of the base of nothingness, and so on, the attainment of the base of neither-perception-nor-non-perception, and so on, contemplation of impermanence, and so on, contemplation of suffering, and so on, contemplation of not-self, and so on, contemplation of disenchantment, and so on, contemplation of dispassion, and so on, contemplation of cessation, and so on, contemplation of relinquishment, and so on, contemplation of destruction, and so on, contemplation of fall, and so on, contemplation of change, and so on, contemplation of the signless, and so on, contemplation of the wishless, and so on, contemplation of voidness, and so on, higher wisdom insight into dhammas, and so on, knowledge and vision of reality, and so on, contemplation of danger, and so on, contemplation of reflection, and so on, contemplation of turning away, and so on, the path of stream-entry, and so on, the path of once-returning, and so on, the path of non-returning; whosoever have developed, are developing, or will develop the path of arahantship",
+      "new": "Whosoever have developed, are developing, or will develop non-ill will, and so on, perception of light, and so on, non-distraction, and so on, definition of dhammas, and so on, knowledge, and so on, joy, and so on, the first jhāna, and so on, the second jhāna, and so on, the third jhāna, and so on, the fourth jhāna, and so on, the attainment of the base of infinite space, and so on, the attainment of the base of infinite consciousness, and so on, the attainment of the base of nothingness, and so on, the attainment of the base of neither-perception-nor-non-perception, and so on, contemplation of impermanence, and so on, contemplation of suffering, and so on, contemplation of non-self, and so on, contemplation of disenchantment, and so on, contemplation of dispassion, and so on, contemplation of cessation, and so on, contemplation of relinquishment, and so on, contemplation of destruction, and so on, contemplation of fall, and so on, contemplation of change, and so on, contemplation of the signless, and so on, contemplation of the wishless, and so on, contemplation of voidness, and so on, higher wisdom insight into dhammas, and so on, knowledge and vision of reality, and so on, contemplation of danger, and so on, contemplation of reflection, and so on, contemplation of turning away, and so on, the path of stream-entry, and so on, the path of once-returning, and so on, the path of non-returning; whosoever have developed, are developing, or will develop the path of arahantship",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 669,
+      "old": "Namely, the knowledge of contemplation of impermanence is delivered from the adherence that it is permanent, for that reason it is called the void deliverance; the knowledge of contemplation of suffering is delivered from the adherence that it is pleasure, for that reason it is called the void deliverance; the knowledge of contemplation of not-self is delivered from the adherence that it is self, for that reason it is called the void deliverance; the knowledge of contemplation of disenchantment is delivered from the adherence that it is delight, for that reason it is called the void deliverance; the knowledge of contemplation of dispassion is delivered from the adherence that it is lust, for that reason it is called the void deliverance; the knowledge of contemplation of cessation is delivered from the adherence that it is origination, for that reason",
+      "new": "Namely, the knowledge of contemplation of impermanence is delivered from the adherence that it is permanent, for that reason it is called the void deliverance; the knowledge of contemplation of suffering is delivered from the adherence that it is pleasure, for that reason it is called the void deliverance; the knowledge of contemplation of non-self is delivered from the adherence that it is self, for that reason it is called the void deliverance; the knowledge of contemplation of disenchantment is delivered from the adherence that it is delight, for that reason it is called the void deliverance; the knowledge of contemplation of dispassion is delivered from the adherence that it is lust, for that reason it is called the void deliverance; the knowledge of contemplation of cessation is delivered from the adherence that it is origination, for that reason",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 821,
+      "old": "Contemplation of not-self, developed and practiced much by an individual, brings great wisdom to fulfillment.",
+      "new": "Contemplation of non-self, developed and practiced much by an individual, brings great wisdom to fulfillment.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 888,
+      "old": "The words as unsubstantial refer to contemplation of not-self.",
+      "new": "The words as unsubstantial refer to contemplation of non-self.",
+      "defect": "Term rendered two ways in the volume",
+      "thai_evidence": "the same Thai term (อนัตตา / อากาสานัญจายตนะ / ปัญญาในการกำหนดปัจจัย) is rendered the other way on most pages",
+      "basis": "majority rendering of the volume"
+    },
+    {
+      "pdf_page": 293,
+      "old": "fresh food... gorge... bile",
+      "new": "fresh food... old food... bile",
+      "defect": "อาหารเก่า (old food) rendered \"gorge\"",
+      "thai_evidence": "อาหารใหม่ ... อาหารเก่า ... ดี",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 293,
+      "old": "Investigation of form (sustained thought about form)",
+      "new": "Sustained thought of form (thought about form)",
+      "defect": "วิจาร rendered \"investigation\" (it is \"sustained thought\" elsewhere)",
+      "thai_evidence": "รูปวิจาร (ความตรองเกี่ยวกับรูป)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 293,
+      "old": "Investigation of sound (sustained thought about sound)",
+      "new": "Sustained thought of sound (thought about sound)",
+      "defect": "วิจาร rendered \"investigation\" (it is \"sustained thought\" elsewhere)",
+      "thai_evidence": "รูปวิจาร (ความตรองเกี่ยวกับรูป)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 293,
+      "old": "Investigation of odor (sustained thought about odor)",
+      "new": "Sustained thought of odor (thought about odor)",
+      "defect": "วิจาร rendered \"investigation\" (it is \"sustained thought\" elsewhere)",
+      "thai_evidence": "รูปวิจาร (ความตรองเกี่ยวกับรูป)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 293,
+      "old": "Investigation of flavor (sustained thought about flavor)",
+      "new": "Sustained thought of flavor (thought about flavor)",
+      "defect": "วิจาร rendered \"investigation\" (it is \"sustained thought\" elsewhere)",
+      "thai_evidence": "รูปวิจาร (ความตรองเกี่ยวกับรูป)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 293,
+      "old": "Investigation of tactile object (sustained thought about tactile object)",
+      "new": "Sustained thought of tactile object (thought about tactile object)",
+      "defect": "วิจาร rendered \"investigation\" (it is \"sustained thought\" elsewhere)",
+      "thai_evidence": "รูปวิจาร (ความตรองเกี่ยวกับรูป)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 293,
+      "old": "Investigation of mental phenomena (sustained thought about mental phenomena)",
+      "new": "Sustained thought of mental phenomena (thought about mental phenomena)",
+      "defect": "วิจาร rendered \"investigation\" (it is \"sustained thought\" elsewhere)",
+      "thai_evidence": "รูปวิจาร (ความตรองเกี่ยวกับรูป)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 8,
+      "old": "avibhaktikaniddesa",
+      "new": "avibhattikaniddesa",
+      "defect": "Pali spelling",
+      "thai_evidence": "อวิภัตติกนิเทศ (avibhattika, without inflection)",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 735,
+      "old": "because of awakening to the state of consciousness, and so on",
+      "new": "because of awakening to the state of mind, and so on",
+      "defect": "จิตตะ (citta) in the list chanda, viriya, citta, vīmaṃsā is \"mind\"",
+      "thai_evidence": "สภาวะแห่งจิตตะ",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 632,
+      "old": "lust for formless existence",
+      "new": "lust for the formless",
+      "defect": "อรูปราคะ rendered with an added word",
+      "thai_evidence": "รูปราคะ อรูปราคะ",
+      "basis": "Thai text"
+    },
+    {
+      "pdf_page": 64,
+      "old": "odours\n4. Determines external flavours\n5. Determines external tangibles\n6. Determines external mind-objects",
+      "new": "odors\n4. Determines external flavours\n5. Determines external tangible objects\n6. Determines external mental phenomena",
+      "defect": "British spelling odour in an American-spelling book; Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the book spells odor. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 66,
+      "old": "sound, smell, taste, tangible object, and mental object",
+      "new": "sound, odor, taste, tangible object, and mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "ประการมาหมุนด้วยอารมณ์ ๖ คือ รูป เสียง กลิ่น รส โผฏฐัพพะ และธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books; odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 67,
+      "old": "tangibles, and so on (like the first round).\nSixth round:\nThought for the running on of lust toward pleasant mind-objects",
+      "new": "tangible objects, and so on (like the first round).\nSixth round:\nThought for the running on of lust toward pleasant mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ความคิดเพื่อความแล่นไปแห่งราคะในโผฏฐัพพะที่น่าพอใจ ฯลฯ (เหมือนรอบ",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 100,
+      "old": "odours, (4) the tongue and tastes, (5) the body and tangibles, (6) the mind and mind-objects",
+      "new": "odors, (4) the tongue and tastes, (5) the body and tangible objects, (6) the mind and mental phenomena",
+      "defect": "British spelling odour in an American-spelling book; Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the book spells odor. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 101,
+      "old": "sounds, smells, tastes, tangibles, and mind-objects.\nHere, an exposition dividing omniscient knowledge paired with unobstructed knowledge is presented as an example in 2 items as follows:\nReason 1: It is called omniscient knowledge because it knows all conditioned dhammas and unconditioned dhammas without remainder. It is called unobstructed knowledge because there is no obstruction to that knowledge.\nand so on\nReason 242: It is called omniscient knowledge because it knows form that has been seen, sound that has been heard, an object that has been sensed, a mind-object",
+      "new": "sounds, odors, tastes, tangible objects, and mental phenomena.\nHere, an exposition dividing omniscient knowledge paired with unobstructed knowledge is presented as an example in 2 items as follows:\nReason 1: It is called omniscient knowledge because it knows all conditioned dhammas and unconditioned dhammas without remainder. It is called unobstructed knowledge because there is no obstruction to that knowledge.\nand so on\nReason 242: It is called omniscient knowledge because it knows form that has been seen, sound that has been heard, an object that has been sensed, a mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "หมวดที่๑๑ มี๑ประการ คือ อารมณ์๖ ได้แก่ รูป เสียง กลิ่น รส",
+      "basis": "mental phenomena is the form chosen for the books; odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 291,
+      "old": "tactile objects and so on.\nThe mind should be directly known, mental phenomena should be directly known, mind-consciousness should be directly known, mind-contact should be directly known, pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling that arises with mind-contact as condition should be directly known.\nForm should be directly known, feeling should be directly known, perception should be directly known, volitional formations should be directly known, consciousness should be directly known.\nThe eye should be directly known, the ear ... the nose ... the tongue ... the body ... the mind ... forms ... sounds ... odors ... tastes ... tactile objects",
+      "new": "tangible objects and so on.\nThe mind should be directly known, mental phenomena should be directly known, mind-consciousness should be directly known, mind-contact should be directly known, pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling that arises with mind-contact as condition should be directly known.\nForm should be directly known, feeling should be directly known, perception should be directly known, volitional formations should be directly known, consciousness should be directly known.\nThe eye should be directly known, the ear ... the nose ... the tongue ... the body ... the mind ... forms ... sounds ... odors ... tastes ... tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "กาย ควรรู้ยิ่ง โผฏฐัพพะ (สัมผัสทางกาย) ฯลฯ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 292,
+      "old": "mental objects) should be directly known.\nVolition regarding forms (intention toward forms) should be directly known; volition regarding sounds (intention toward sounds) ... volition regarding odors (intention toward odors) ... volition regarding tastes (intention toward tastes) ... volition regarding tangible objects (intention toward tangible objects) ... volition regarding mental phenomena (intention toward mental objects) should be directly known.\nCraving for forms (desiring forms) should be directly known; craving for sounds (desiring sounds) ... craving for odors (desiring odors) ... craving for tastes (desiring tastes) ... craving for tangible objects (desiring tangible objects) ... craving for mental phenomena (desiring mental objects) should be directly known.\nApplied thought regarding forms (thinking about forms) should be directly known; applied thought regarding sounds (thinking about sounds) ... applied thought regarding odors (thinking about odors) ... applied thought regarding tastes (thinking about tastes) ... applied thought regarding tangible objects (thinking about tangible objects) ... applied thought regarding mental phenomena (thinking about mental objects",
+      "new": "mental phenomena) should be directly known.\nVolition regarding forms (intention toward forms) should be directly known; volition regarding sounds (intention toward sounds) ... volition regarding odors (intention toward odors) ... volition regarding tastes (intention toward tastes) ... volition regarding tangible objects (intention toward tangible objects) ... volition regarding mental phenomena (intention toward mental phenomena) should be directly known.\nCraving for forms (desiring forms) should be directly known; craving for sounds (desiring sounds) ... craving for odors (desiring odors) ... craving for tastes (desiring tastes) ... craving for tangible objects (desiring tangible objects) ... craving for mental phenomena (desiring mental phenomena) should be directly known.\nApplied thought regarding forms (thinking about forms) should be directly known; applied thought regarding sounds (thinking about sounds) ... applied thought regarding odors (thinking about odors) ... applied thought regarding tastes (thinking about tastes) ... applied thought regarding tangible objects (thinking about tangible objects) ... applied thought regarding mental phenomena (thinking about mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "(ความหมายรู้สัมผัสทางกาย) ... ธัมมสัญญา (ความหมายรู้ธรรมารมณ์) ควรรู้ยิ่ง",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 293,
+      "old": "tactile object (sustained thought about tactile object",
+      "new": "tangible object (sustained thought about tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพวิจาร (ความตรองเกี่ยวกับโผฏฐัพพะ) ... ธัมมวิจาร (ความตรองเกี่ยว",
+      "basis": "tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 294,
+      "old": "mental object) should be directly known.\nThe eye element (the element that is the eye sensitivity) should be directly known. The form element (the element that is form object) ... the eye-consciousness element (the element that is eye-consciousness) ... the ear element (the element that is the ear sensitivity) ... the sound element (the element that is sound object) ... the ear-consciousness element (the element that is ear-consciousness) ... the nose element (the element that is the nose sensitivity) ... the odor element (the element that is odor object) ... the nose-consciousness element (the element that is nose-consciousness) ... the tongue element (the element that is the tongue sensitivity) ... the taste element (the element that is taste object) ... the tongue-consciousness element (the element that is tongue-consciousness) ... the body element (the element that is the body sensitivity) ... the tangible element (the element that is tangible object) ... the body-consciousness element (the element that is body-consciousness) ... the mind element (the element that is the mind) ... the mental phenomenon element (the element that is mental object",
+      "new": "mental phenomenon) should be directly known.\nThe eye element (the element that is the eye sensitivity) should be directly known. The form element (the element that is form object) ... the eye-consciousness element (the element that is eye-consciousness) ... the ear element (the element that is the ear sensitivity) ... the sound element (the element that is sound object) ... the ear-consciousness element (the element that is ear-consciousness) ... the nose element (the element that is the nose sensitivity) ... the odor element (the element that is odor object) ... the nose-consciousness element (the element that is nose-consciousness) ... the tongue element (the element that is the tongue sensitivity) ... the taste element (the element that is taste object) ... the tongue-consciousness element (the element that is tongue-consciousness) ... the body element (the element that is the body sensitivity) ... the tangible element (the element that is tangible object) ... the body-consciousness element (the element that is body-consciousness) ... the mind element (the element that is the mind) ... the mental phenomenon element (the element that is mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์) ควรรู้ยิ่ง",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 311,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนควรกำหนดรู้ ธรรมารมณ์ ... มโนวิญญาณ ... มโนสัมผัส ... สุขเวทนา",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 317,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนควรละ ธรรมารมณ์ควรละ มโนวิญญาณควรละ มโนสัมผัสควรละ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 329,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนควรทำให้แจ้ง ธรรมารมณ์ควรทำให้แจ้ง มโนวิญญาณควรทำให้แจ้ง",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 333,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เป็นที่ปรารถนา ไม่เป็นที่รักใคร่ ไม่เป็นที่ชอบใจของเขาในโลกนี้ เช่น รูป เสียง กลิ่น",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 334,
+      "old": "tactile sensations",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพะ หรือจากบุคคลผู้ที่มุ่งประโยชน์ มุ่งความเกื้อกูล มุ่งความผาสุก มุ่งความ",
+      "basis": "the sense-object list reads tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 336,
+      "old": "Mind-object is endearing and agreeable in the world, and so on. Eye-consciousness is endearing and agreeable in the world, and so on. Mind-consciousness is endearing and agreeable in the world, and so on. Eye-contact is endearing and agreeable in the world, and so on. Mind-contact is endearing and agreeable in the world, and so on. Feeling born of eye-contact is endearing and agreeable in the world, and so on. Feeling born of mind-contact is endearing and agreeable in the world, and so on. Perception of form is endearing and agreeable in the world, and so on. Perception of mind-objects is endearing and agreeable in the world, and so on. Volition regarding form is endearing and agreeable in the world, and so on. Volition regarding mind-objects is endearing and agreeable in the world, and so on. Craving for form is endearing and agreeable in the world, and so on. Craving for mind-objects is endearing and agreeable in the world, and so on. Applied thought of form is endearing and agreeable in the world, and so on. Applied thought of mind-objects is endearing and agreeable in the world, and so on. Sustained thought of form is endearing and agreeable in the world, and so on. Sustained thought of mind-objects is endearing and agreeable in the world. When this craving arises, it arises at this sustained thought of mind-objects; when it settles, it settles at this sustained thought of mind-objects.\nThis is called the noble truth of the origin of suffering.\n\n[35]\nAmong those four noble truths, what is the noble truth of the cessation of suffering?\nIt is the remainderless fading away and cessation of that very craving, the giving up, the relinquishment, the release, the non-attachment to craving.\nAnd where is this craving abandoned when it is abandoned? Where does it cease when it ceases?\nWhatever is endearing and agreeable in the world, when this craving is abandoned, it is abandoned at this endearing and agreeable thing; when it ceases, it ceases at this endearing and agreeable thing.\nAnd what is endearing and agreeable in the world?\nThe eye is endearing and agreeable in the world. When this craving is abandoned, it is abandoned at that eye; when it ceases, it ceases at that eye. The ear is endearing and agreeable in the world, and so on. Sustained thought of mind-objects is endearing and agreeable in the world. When this craving is abandoned, it is abandoned at this sustained thought of mind-objects; when it ceases, it ceases at this sustained thought of mind-objects",
+      "new": "Mental phenomenon is endearing and agreeable in the world, and so on. Eye-consciousness is endearing and agreeable in the world, and so on. Mind-consciousness is endearing and agreeable in the world, and so on. Eye-contact is endearing and agreeable in the world, and so on. Mind-contact is endearing and agreeable in the world, and so on. Feeling born of eye-contact is endearing and agreeable in the world, and so on. Feeling born of mind-contact is endearing and agreeable in the world, and so on. Perception of form is endearing and agreeable in the world, and so on. Perception of mental phenomena is endearing and agreeable in the world, and so on. Volition regarding form is endearing and agreeable in the world, and so on. Volition regarding mental phenomena is endearing and agreeable in the world, and so on. Craving for form is endearing and agreeable in the world, and so on. Craving for mental phenomena is endearing and agreeable in the world, and so on. Applied thought of form is endearing and agreeable in the world, and so on. Applied thought of mental phenomena is endearing and agreeable in the world, and so on. Sustained thought of form is endearing and agreeable in the world, and so on. Sustained thought of mental phenomena is endearing and agreeable in the world. When this craving arises, it arises at this sustained thought of mental phenomena; when it settles, it settles at this sustained thought of mental phenomena.\nThis is called the noble truth of the origin of suffering.\n\n[35]\nAmong those four noble truths, what is the noble truth of the cessation of suffering?\nIt is the remainderless fading away and cessation of that very craving, the giving up, the relinquishment, the release, the non-attachment to craving.\nAnd where is this craving abandoned when it is abandoned? Where does it cease when it ceases?\nWhatever is endearing and agreeable in the world, when this craving is abandoned, it is abandoned at this endearing and agreeable thing; when it ceases, it ceases at this endearing and agreeable thing.\nAnd what is endearing and agreeable in the world?\nThe eye is endearing and agreeable in the world. When this craving is abandoned, it is abandoned at that eye; when it ceases, it ceases at that eye. The ear is endearing and agreeable in the world, and so on. Sustained thought of mental phenomena is endearing and agreeable in the world. When this craving is abandoned, it is abandoned at this sustained thought of mental phenomena; when it ceases, it ceases at this sustained thought of mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ที่รูปนี้สัททะเป็นปิยรูปสาตรูปในโลก ฯลฯ ธรรมารมณ์เป็นปิยรูปสาตรูปในโลก ฯลฯ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 347,
+      "old": "eatise on Knowledge 3. Explanation of Kno",
+      "new": "eatise on Knowledge 2. Explanation of Kno",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. ญาณกถา ๓. สมาธิภาวนามยญาณนิทเทส",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 361,
+      "old": "6",
+      "new": "2",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. ญาณกถา ๖. อุทยัพพยญาณนิทเทส",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 375,
+      "old": "ga]\n93\n1. Ñāṇakathā 9. Saṅkhārupekkhāñāṇa",
+      "new": "ga]\n93\n1. Ñāṇakathā 2. Saṅkhārupekkhāñāṇa",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. ญาณกถา ๙. สังขารุเปกขาญาณนิทเทส",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 395,
+      "old": "tangibles?\nThat is, they determine: “Tangibles arise because of ignorance,” and so on. In this way the practitioner determines external tangibles.\n\nHow does the practitioner determine external mental objects?\nThat is, they determine: “Mental objects arise because of ignorance”; they determine: “Mental objects arise because of craving”; they determine: “Mental objects arise because of kamma”; they determine: “Mental objects arise because of nutriment (depending on the physical basis of the heart)”; they determine: “Mental objects have arisen”; they determine: “Mental objects have assembled”; they determine: “Mental objects, having not been, arise; having been, they will not be.”\nThey determine mental objects in terms of their having an end, that is, they determine: “Mental objects are not lasting, not impermanent, of a nature to change”; they determine: “Mental objects are impermanent, conditioned by factors, arisen depending on conditions, of a nature to end, of a nature to decay, of a nature to fade away, of a nature to cease.”\nThey determine mental objects",
+      "new": "tangible objects?\nThat is, they determine: “Tangibles arise because of ignorance,” and so on. In this way the practitioner determines external tangible objects.\n\nHow does the practitioner determine external mental phenomena?\nThat is, they determine: “Mental phenomena arise because of ignorance”; they determine: “Mental phenomena arise because of craving”; they determine: “Mental phenomena arise because of kamma”; they determine: “Mental phenomena arise because of nutriment (depending on the physical basis of the heart)”; they determine: “Mental phenomena have arisen”; they determine: “Mental phenomena have assembled”; they determine: “Mental phenomena, having not been, arise; having been, they will not be.”\nThey determine mental phenomena in terms of their having an end, that is, they determine: “Mental phenomena are not lasting, not impermanent, of a nature to change”; they determine: “Mental phenomena are impermanent, conditioned by factors, arisen depending on conditions, of a nature to end, of a nature to decay, of a nature to fade away, of a nature to cease.”\nThey determine mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระโยคาวจรกำหนดโผฏฐัพพะที่เป็นภายนอก อย่างไร",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 396,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ย่อมละสมุทัยได้ เมื่อสละคืน ย่อมละอาทานะได้ พระโยคาวจรกำหนดธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 397,
+      "old": "mind-object that is merely functional and indeterminate is called consciousness behavior. The mind-consciousness element that is merely cognizing a mind-object is called consciousness behavior. The mind element that is resultant, which has adverted to the object, is called consciousness behavior because a mind-object has been cognized. The mind-consciousness element that is resultant is called consciousness behavior because it has adverted to the mind-object",
+      "new": "mental phenomenon that is merely functional and indeterminate is called consciousness behavior. The mind-consciousness element that is merely cognizing a mental phenomenon is called consciousness behavior. The mind element that is resultant, which has adverted to the object, is called consciousness behavior because a mental phenomenon has been cognized. The mind-consciousness element that is resultant is called consciousness behavior because it has adverted to the mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ความคิดเพื่อรู้แจ้งธรรมารมณ์อันเป็นเพียงกิริยาอัพยากฤต ชื่อว่าวิญญาณจริยา",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 399,
+      "old": "mental object, which is merely an indeterminate functional state, is called consciousness-behavior. The running on of lust is called ignorance-behavior.\nThought for the running on of irritation regarding a disagreeable mental object",
+      "new": "mental phenomenon, which is merely an indeterminate functional state, is called consciousness-behavior. The running on of lust is called ignorance-behavior.\nThought for the running on of irritation regarding a disagreeable mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพื่อแล่นไปแห่งราคะในธรรมารมณ์ที่น่าพอใจ อันเป็นเพียงกิริยาอัพยากฤต ชื่อว่า",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 472,
+      "old": "tactile object and so on view is holding firmly to craving for mental phenomena: “That is mine, I am that, that is my self.”\n\nView is holding firmly to applied thought of form: “That is mine, I am that, that is my self.” View is holding firmly to applied thought of sound and so on applied thought of odor and so on applied thought of taste and so on applied thought of tactile object and so on view is holding firmly to applied thought of mental phenomena: “That is mine, I am that, that is my self.”\n\nView is holding firmly to sustained thought of form: “That is mine, I am that, that is my self.” View is holding firmly to sustained thought of sound and so on sustained thought of odor and so on sustained thought of taste and so on sustained thought of tactile object",
+      "new": "tangible object and so on view is holding firmly to craving for mental phenomena: “That is mine, I am that, that is my self.”\n\nView is holding firmly to applied thought of form: “That is mine, I am that, that is my self.” View is holding firmly to applied thought of sound and so on applied thought of odor and so on applied thought of taste and so on applied thought of tangible object and so on view is holding firmly to applied thought of mental phenomena: “That is mine, I am that, that is my self.”\n\nView is holding firmly to sustained thought of form: “That is mine, I am that, that is my self.” View is holding firmly to sustained thought of sound and so on sustained thought of odor and so on sustained thought of taste and so on sustained thought of tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ฯลฯ โผฏฐัพพตัณหา ฯลฯ ทิฏฐิคือความยึดมั่นถือมั่นธัมมตัณหาว่า “นั่นของเรา",
+      "basis": "tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 476,
+      "old": "egates of the past)\n8. Aparantānudiṭṭhi (",
+      "new": "egates of the past)\n9. Aparantānudiṭṭhi (",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. อัสสาททิฏฐิ (ความเห็นที่เนื่องด้วยคุณ)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 480,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "อาศัยคันธะ ฯลฯ อาศัยรส ฯลฯ อาศัยโผฏฐัพพะ ฯลฯ อาศัยธรรมารมณ์ ฯลฯ",
+      "basis": "tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 505,
+      "old": "Mental objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ของเรา” ฯลฯ “ธรรมารมณ์ของเรา” ฯลฯ “จักขุวิญญาณของเรา” ฯลฯ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 546,
+      "old": "mind-object appearing is tranquility; the mind not being distracted is tranquility; the mind being concentrated is tranquility; the mind being purified is tranquility.\nThe word \"benefit\" is explained: the state of being faultless is a benefit; the state of being free from defilements is a benefit; the state of being purified is a benefit; the noble state is a benefit.\nThe word \"cognizes\" is explained: he cognizes the state in which the mind-object",
+      "new": "mental phenomenon appearing is tranquility; the mind not being distracted is tranquility; the mind being concentrated is tranquility; the mind being purified is tranquility.\nThe word \"benefit\" is explained: the state of being faultless is a benefit; the state of being free from defilements is a benefit; the state of being purified is a benefit; the noble state is a benefit.\nThe word \"cognizes\" is explained: he cognizes the state in which the mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 808,
+      "old": "Mental objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์เป็นธรรมว่างจากอัตตาและจากสิ่งที่เนื่องด้วยอัตตา มโนวิญญาณเป็น",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 814,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นธรรมดา เสียง ฯลฯ กลิ่น ฯลฯ รส ฯลฯ โผฏฐัพพะ ฯลฯ ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 815,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ที่เป็นอายตนะภายในและธรรมารมณ์ที่เป็นอายตนะภายนอกทั้งสองนั้น เป็นธรรม",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 908,
+      "old": "Mental objects\n3/9, 21/29, 24/35, 29/47,\n46/525, 120/183, 123/189\nExternal mental objects",
+      "new": "Mental phenomena\n3/9, 21/29, 24/35, 29/47,\n46/525, 120/183, 123/189\nExternal mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 952,
+      "old": "ditor\n(Manū Sumano)\n4. Phra Sudhīvarābhar",
+      "new": "ditor\n(Manū Sumano)\n5. Phra Sudhīvarābhar",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. พระราชวรมุนี",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 293,
+      "old": "tactile object (thought about tactile object",
+      "new": "tangible object (thought about tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพวิจาร (ความตรองเกี่ยวกับโผฏฐัพพะ) ... ธัมมวิจาร (ความตรองเกี่ยว",
+      "basis": "tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 343,
+      "old": "transgression of ill will; it is called virtue because it has the meaning of restraining wrong view; it is called virtue because it has the meaning of non-transgression of wrong view.\n61\n\n1. Ñāṇakathā\n2. Sīlamayañāṇaniddesa",
+      "new": "vagga]\n61\n1. Ñāṇakathā 2. Sīlamayañāṇaniddesa\ntransgression of ill will; it is called virtue because it has the meaning of restraining wrong view; it is called virtue because it has the meaning of non-transgression of wrong view.",
+      "defect": "Header row listed after the first line",
+      "thai_evidence": "the Thai header row (วรรค], the title, the folio) stands at the top of the page",
+      "basis": "text-layer order: the header lines were listed after the first lines"
+    },
+    {
+      "pdf_page": 343,
+      "old": "it is called virtue because it has the meaning of restraining the defilements that stand together with views with the path of stream-entry; it is called virtue because it has the meaning of non-transgression of the defilements that stand together with views with the path of stream-entry; and so on coarse defilements with the path of once-returning; and so on defilements that are\nvagga]",
+      "new": "it is called virtue because it has the meaning of restraining the defilements that stand together with views with the path of stream-entry; it is called virtue because it has the meaning of non-transgression of the defilements that stand together with views with the path of stream-entry; and so on coarse defilements with the path of once-returning; and so on defilements that are",
+      "defect": "Corner fragment left at the end",
+      "thai_evidence": "the Thai header row (วรรค], the title, the folio) stands at the top of the page",
+      "basis": "text-layer order: the header lines were listed after the first lines"
+    },
+    {
+      "pdf_page": 661,
+      "old": "is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Why is it called development? Why is it called clear knowing?\nWhen a person attends to impermanence, abounding in tranquility, what liberation is predominant? How many liberations of development conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. It is called development in the sense of having a single taste. At the time of clear knowing, what liberation is predominant? How many liberations of clear knowing conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Why is it called development? Why is it called clear knowing?\nWhen one attends to not-self, abounding in knowledge, what liberation is predominant? How many liberations of development conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. It is called development in the sense of having a single taste. At the time of clear knowing, what liberation is predominant? How many liberations of clear knowing conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Why is it called development? Why is it called clear knowing?\n379\n5. Vimokkhakathā Niddesa",
+      "new": "vagga]\n379\n5. Vimokkhakathā Niddesa\nis a mutuality condition, is a dependence condition, is an association condition, has a single taste. Why is it called development? Why is it called clear knowing?\nWhen a person attends to impermanence, abounding in tranquility, what liberation is predominant? How many liberations of development conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. It is called development in the sense of having a single taste. At the time of clear knowing, what liberation is predominant? How many liberations of clear knowing conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Why is it called development? Why is it called clear knowing?\nWhen one attends to not-self, abounding in knowledge, what liberation is predominant? How many liberations of development conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. It is called development in the sense of having a single taste. At the time of clear knowing, what liberation is predominant? How many liberations of clear knowing conforming to that liberation are there? It is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Why is it called development? Why is it called clear knowing?",
+      "defect": "Header row listed after the first lines",
+      "thai_evidence": "the Thai header row (วรรค], the title, the folio) stands at the top of the page",
+      "basis": "text-layer order: the header lines were listed after the first lines"
+    },
+    {
+      "pdf_page": 661,
+      "old": "That is to say, when a person attends to impermanence, abounding in conviction, the signless liberation is predominant. The liberations of development conforming to that signless liberation are of two kinds: it is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Even at the time of clear knowing, the signless liberation is also predominant. The liberations of clear knowing conforming to that signless liberation are of two kinds: it is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition. It is called development in the sense of having a single taste. It is called clear knowing in the sense of seeing. Even a person clearly knowing in this way is also called one who develops; even one who develops is also called one who clearly knows.\nvagga]",
+      "new": "That is to say, when a person attends to impermanence, abounding in conviction, the signless liberation is predominant. The liberations of development conforming to that signless liberation are of two kinds: it is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition, has a single taste. Even at the time of clear knowing, the signless liberation is also predominant. The liberations of clear knowing conforming to that signless liberation are of two kinds: it is a conascence condition, is a mutuality condition, is a dependence condition, is an association condition. It is called development in the sense of having a single taste. It is called clear knowing in the sense of seeing. Even a person clearly knowing in this way is also called one who develops; even one who develops is also called one who clearly knows.",
+      "defect": "Corner fragment left at the end",
+      "thai_evidence": "the Thai header row (วรรค], the title, the folio) stands at the top of the page",
+      "basis": "text-layer order: the header lines were listed after the first lines"
+    }
+  ]
+}

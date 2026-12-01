@@ -1,0 +1,91 @@
+{
+  "note": "Reviewed readings of Volume 11 contents pages. The Thai text layer is an OCR of a scan. Each record was read against the page image of data/input/11.*.pdf.",
+  "number_fixes": [
+    {
+      "pdf_page": 65,
+      "thai_title": "เรื่องการประกาศทฤษฏีว่าด้วยต้นกำเนิดของโลก",
+      "ocr": "67",
+      "correct": "27",
+      "evidence": "The page image prints ๒๗; 16 before it and 35 after it."
+    },
+    {
+      "pdf_page": 67,
+      "thai_title": "แวดวงแพศย์",
+      "ocr": "94",
+      "correct": "98",
+      "evidence": "The page image prints ๙๘ between ๙๗ and ๙๙."
+    },
+    {
+      "pdf_page": 72,
+      "thai_title": "สังขาร ๓",
+      "ocr": "264",
+      "correct": "268",
+      "evidence": "The page image prints ๒๖๘ between ๒๖๘ and ๒๖๙."
+    },
+    {
+      "pdf_page": 73,
+      "thai_title": "สมาธิภาวนา ๔",
+      "ocr": "274",
+      "correct": "278",
+      "evidence": "The page image prints ๒๗๘ between ๒๗๘ and ๒๘๐."
+    },
+    {
+      "pdf_page": 76,
+      "thai_title": "หมวดตัณหา ๖",
+      "ocr": "314",
+      "correct": "318",
+      "evidence": "The page image prints ๓๑๘ between ๓๑๘ and ๓๑๙."
+    }
+  ],
+  "page_numbers": [
+    {
+      "pdf_page": 69,
+      "numbers": [
+        "172",
+        "174",
+        "176",
+        "177",
+        "179",
+        "180",
+        "182",
+        "184",
+        "186",
+        "187",
+        "189",
+        "191",
+        "193",
+        "194",
+        "196",
+        "200",
+        "200",
+        "201",
+        "202",
+        "202",
+        "203"
+      ],
+      "evidence": "The text layer has no number for items 14 and 21-22 and lists 179 after item 15-16. The page image prints one number per entry in this order."
+    }
+  ],
+  "group_numbers": [
+    {
+      "pdf_page": 52,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        1,
+        2
+      ],
+      "above": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "evidence": "The page image prints a centered number above each of the six rows or lists: 1, 2, 3, 4, then 1 and 2 above the headings อกุศลมูล ๓ and กุศลมูล ๓. The text layer lost the first 1 and the 4."
+    }
+  ]
+}

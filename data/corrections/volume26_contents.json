@@ -1,0 +1,29 @@
+{
+ "note": "Reviewed settings for Volume 26's contents: pages 93 to 99 are contents pages that the classifier took for front matter.",
+ "contents_pages": [
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99
+ ],
+ "thai_fixes": [
+  {
+   "pdf_page": 124,
+   "old": "[๑๒o]",
+   "new": "[๑๒๐]",
+   "basis": "the scan read ๐ as the letter o"
+  }
+ ],
+ "number_fixes": [
+  {
+   "pdf_page": 93,
+   "thai_title": "๖. โสณทินนาวิมาน",
+   "ocr": "34",
+   "correct": "38",
+   "basis": "page image: ๖. โสณทินนาวิมาน is on 38 (the scan read ๘ as ๔)"
+  }
+ ]
+}

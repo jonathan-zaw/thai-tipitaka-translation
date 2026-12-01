@@ -1,0 +1,1613 @@
+{
+  "note": "Reviewed corrections to Volume 30 drafts. Each old text occurs once on its page. Page 536 (blocked by the model as PROHIBITED_CONTENT, empty draft) was written by hand from the Thai in drafts/page_0536.json; no API retry.",
+  "corrections": [
+    {
+      "pdf_page": 85,
+      "old": "Pārāyanavagga: Section on Teachings Serving as Causes for Reaching the Far Shore",
+      "new": "Pārāyanavagga\nSection on Teachings Serving as Causes for Reaching the Far Shore",
+      "defect": "A group heading and its subtitle joined on one line",
+      "thai_evidence": "ปารายนวรรค / หมวดว่าด้วยธรรมเป็นเหตุให้ถึงฝั่ง are two lines",
+      "basis": "the Thai prints the heading and its subtitle on separate lines"
+    },
+    {
+      "pdf_page": 23,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "วัตถุกามคือ รูป เสียง กลิ่น รส โผฏฐัพพะ เป็นต้น ที่น่าพอใจ น่ายินดี กิเลสกาม คือ",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 28,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "ปรารถนา มุ่งหมาย มุ่งหวังการได้รูป เสียง กลิ่น รส โผฏฐัพพะ ... การได้อัตภาพ",
+      "basis": "odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 42,
+      "old": "tangibles, and craving for mind-objects",
+      "new": "tangible objects, and craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพตัณหา ธัมมตัณหา ด้วยปริญญา ๓ อย่าง คือ ญาตปริญญา ตีรณปริญญา",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 44,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๒. รูป เสียง กลิ่น รส โผฏฐัพพะ ธรรมารมณ์",
+      "basis": "odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 56,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ตัณหา สัททตัณหา คันธตัณหา รสตัณหา โผฏฐัพพตัณหาและธัมมตัณหาได้",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 59,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "น้อมใจไปในรูป เสียง กลิ่น รส โผฏฐัพพะ ตระกูล หมู่คณะ อาวาส ลาภ ยศ",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 60,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะ มโน ธรรมารมณ์ มโนวิญญาณ มโนสัมผัส ต้องแตกสลาย",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 76,
+      "old": "tangibles, and mind-objects, wanders alone like a rhinoceros horn.\n(The Paccekabuddha) desiring the destruction of craving,\nnot negligent, not foolish, learned, possessing mindfulness,\none who has discerned the Dhamma, assured, resolute,\nwanders alone like a rhinoceros horn.\nThe Venerable Sāriputta explained the meaning:\nThe words desiring the destruction of craving, not negligent are explained as:\nThe word craving refers to craving for forms, craving for sounds, craving for odors, craving for flavors, craving for tangibles",
+      "new": "tangible objects, and mental phenomena, wanders alone like a rhinoceros horn.\n(The Paccekabuddha) desiring the destruction of craving,\nnot negligent, not foolish, learned, possessing mindfulness,\none who has discerned the Dhamma, assured, resolute,\nwanders alone like a rhinoceros horn.\nThe Venerable Sāriputta explained the meaning:\nThe words desiring the destruction of craving, not negligent are explained as:\nThe word craving refers to craving for forms, craving for sounds, craving for odors, craving for flavors, craving for tangible objects",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เสียง กลิ่น รส โผฏฐัพพะ และธรรมารมณ์ จึงประพฤติอยู่ผู้เดียว เหมือนนอแรด",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 106,
+      "old": "90",
+      "new": "70",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๘] (ท่านปุณณกะทูลถาม ดังนี้)",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 142,
+      "old": "tangibles, hope for gains, hope for wealth, hope for children, hope for life, that which whispers, that which whispers repeatedly, that which whispers intensely, whispering, the act of whispering, the state of whispering, cupidity, the act of cupidity, the state of cupidity, that which makes one waver, the state of desiring only good sense-objects, lust in improper circumstances, greed beyond measure, fondness, the act of fondness, desire, yearning, longing, sensual craving, craving for existence, craving for non-existence, craving for form existence, craving for formless existence, craving for cessation ¹, craving for sights, craving for sounds, craving for odors, craving for tastes, craving for tangibles, craving for mind-objects",
+      "new": "tangible objects, hope for gains, hope for wealth, hope for children, hope for life, that which whispers, that which whispers repeatedly, that which whispers intensely, whispering, the act of whispering, the state of whispering, cupidity, the act of cupidity, the state of cupidity, that which makes one waver, the state of desiring only good sense-objects, lust in improper circumstances, greed beyond measure, fondness, the act of fondness, desire, yearning, longing, sensual craving, craving for existence, craving for non-existence, craving for form existence, craving for formless existence, craving for cessation ¹, craving for sights, craving for sounds, craving for odors, craving for tastes, craving for tangible objects, craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ความหวังในโผฏฐัพพะ ความหวังในลาภ ความหวังในทรัพย์ ความหวังในบุตร",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 145,
+      "old": "mind-objects. That is, craving for visible forms flows, that is, spreads out, pours out, proceeds by way of the eye; craving for sounds flows, that is, spreads out, pours out, proceeds by way of the ear; craving for odors flows, and so on, by way of the nose; craving for tastes flows, and so on, by way of the tongue; craving for tangible objects flows, and so on, by way of the body; craving for mind-objects",
+      "new": "mental phenomena. That is, craving for visible forms flows, that is, spreads out, pours out, proceeds by way of the eye; craving for sounds flows, that is, spreads out, pours out, proceeds by way of the ear; craving for odors flows, and so on, by way of the nose; craving for tastes flows, and so on, by way of the tongue; craving for tangible objects flows, and so on, by way of the body; craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กระแสจากใจ ย่อมไหลไป คือ ซ่านไป หลั่งไหล เป็นไปในธรรมารมณ์ คือ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 158,
+      "old": "sounds, smells",
+      "new": "sounds, odors",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "คือ รูป เสียง กลิ่น รส โผฏฐัพพะ ที่น่าพอใจ เครื่องปูลาด เครื่องนุ่งห่ม",
+      "basis": "odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 160,
+      "old": "mind-objects.\nIt is called mānasa because it has states associated with the mind, or mānasa is just the heart itself.\nIt is called hadaya because it is within.\nIt is called paṇḍara because it is luminous by nature.\nIt is called manāyatana because it is the dwelling place, the source, the meeting point, the birthplace of the mind.\nIt is called manindriya because it is supreme in cognizing mind-objects.\nIt is called viññāṇa because it cognizes various mind-objects",
+      "new": "mental phenomena.\nIt is called mānasa because it has states associated with the mind, or mānasa is just the heart itself.\nIt is called hadaya because it is within.\nIt is called paṇḍara because it is luminous by nature.\nIt is called manāyatana because it is the dwelling place, the source, the meeting point, the birthplace of the mind.\nIt is called manindriya because it is supreme in cognizing mental phenomena.\nIt is called viññāṇa because it cognizes various mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 161,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "จมูกและกลิ่น ลิ้นและรส กายและโผฏฐัพพะ ใจและธรรมารมณ์ ความกำหนัด",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 172,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เท่านี้ รูป เสียง กลิ่น รส โผฏฐัพพะ เครื่องปูลาด เครื่องนุ่งห่ม ทาสหญิงชาย",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 190,
+      "old": "of smells, the attainment of tastes, the attainment of tangibles",
+      "new": "of odors, the attainment of tastes, the attainment of tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "การได้กลิ่น การได้รส การได้โผฏฐัพพะ การได้บุตร การได้ภรรยา การได้ทรัพย์",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 192,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "การได้กลิ่น การได้รส การได้โผฏฐัพพะ การได้อัตภาพในตระกูลกษัตริย์มหาศาล",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 207,
+      "old": "tactile object with the body, and so on; having known a mental object",
+      "new": "tangible object with the body, and so on; having known a mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพะทางพระวรกายแล้ว ฯลฯ ทรงรู้ธรรมารมณ์ทางพระทัยแล้ว ก็ไม่ดีพระทัย",
+      "basis": "mental phenomena is the form chosen for the books; tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 208,
+      "old": "mind-object with the mind, he is not attached in mind, does not delight in an agreeable mind-object, and does not give rise to lust. He has his body steadied, has his mind steadied, is well established internally, and is well liberated. Having cognized that disagreeable mind-object with the mind, he is not displeased, not angry, not depressed, and bears no ill will. He has his body steadied, has his mind steadied, is well established internally, and is well liberated.\n\nThe Blessed One, having seen a form with the eye, has his body steadied, has his mind steadied in pleasing and displeasing forms, is well established internally, and is well liberated. Having heard a sound with the ear, and so on; having smelled an odor with the nose, and so on; having tasted a flavor with the tongue, and so on; having touched a tangible with the body, and so on; having cognized a mind-object with the mind, has his body steadied, has his mind steadied in pleasing and displeasing mind-objects, is well established internally, and is well liberated.\n\nThe Blessed One, having seen a form with the eye, is not lustful toward a form that invites lust, is not irritated toward a form that invites irritation, is not deluded toward a form that invites delusion, is not angry toward a form that invites anger, is not infatuated toward a form that invites infatuation, and is not defiled toward a form that invites defilement. Having heard a sound with the ear, and so on; having smelled an odor with the nose, and so on; having tasted a flavor with the tongue, and so on; having touched a tangible with the body, and so on; having cognized a mind-object with the mind, is not lustful toward a mind-object that invites lust, is not irritated toward a mind-object that invites irritation, is not deluded toward a mind-object that invites delusion, is not angry toward a mind-object that invites anger, is not infatuated toward a mind-object that invites infatuation, and is not defiled toward a mind-object that invites defilement.\n\nThe Blessed One, when seeing, merely sees; when hearing, merely hears; when cognizing odor, flavor, and tangible, merely cognizes; when directly knowing a mind-object, merely directly knows. He is not attached to a form he has seen, is not attached to a sound he has heard, is not attached to an odor, is not attached to a flavor, and is not attached to a contact he has cognized; he is not attached to a mind-object",
+      "new": "mental phenomenon with the mind, he is not attached in mind, does not delight in an agreeable mental phenomenon, and does not give rise to lust. He has his body steadied, has his mind steadied, is well established internally, and is well liberated. Having cognized that disagreeable mental phenomenon with the mind, he is not displeased, not angry, not depressed, and bears no ill will. He has his body steadied, has his mind steadied, is well established internally, and is well liberated.\n\nThe Blessed One, having seen a form with the eye, has his body steadied, has his mind steadied in pleasing and displeasing forms, is well established internally, and is well liberated. Having heard a sound with the ear, and so on; having smelled an odor with the nose, and so on; having tasted a flavor with the tongue, and so on; having touched a tangible with the body, and so on; having cognized a mental phenomenon with the mind, has his body steadied, has his mind steadied in pleasing and displeasing mental phenomena, is well established internally, and is well liberated.\n\nThe Blessed One, having seen a form with the eye, is not lustful toward a form that invites lust, is not irritated toward a form that invites irritation, is not deluded toward a form that invites delusion, is not angry toward a form that invites anger, is not infatuated toward a form that invites infatuation, and is not defiled toward a form that invites defilement. Having heard a sound with the ear, and so on; having smelled an odor with the nose, and so on; having tasted a flavor with the tongue, and so on; having touched a tangible with the body, and so on; having cognized a mental phenomenon with the mind, is not lustful toward a mental phenomenon that invites lust, is not irritated toward a mental phenomenon that invites irritation, is not deluded toward a mental phenomenon that invites delusion, is not angry toward a mental phenomenon that invites anger, is not infatuated toward a mental phenomenon that invites infatuation, and is not defiled toward a mental phenomenon that invites defilement.\n\nThe Blessed One, when seeing, merely sees; when hearing, merely hears; when cognizing odor, flavor, and tangible, merely cognizes; when directly knowing a mental phenomenon, merely directly knows. He is not attached to a form he has seen, is not attached to a sound he has heard, is not attached to an odor, is not attached to a flavor, and is not attached to a contact he has cognized; he is not attached to a mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ชิวหาแล้ว ฯลฯ ทรงถูกต้องโผฏฐัพพะทางพระวรกายแล้ว ฯลฯ ทรงรู้ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 224,
+      "old": "tangibles, families, groups, dwellings, gain, fame, praise, happiness, robes, almsfood, lodgings, medicines and provisions for the sick, the sensual realm, the form realm, the formless realm, sensual existence, form existence, formless existence, perception existence, non-perception existence, neither-perception-nor-non-perception existence, one-constituent existence, four-constituent existence, five-constituent existence, the past, the future, the present, seen forms, heard sounds, sensed odors, tastes, and tangibles, and cognizable mind-objects",
+      "new": "tangible objects, families, groups, dwellings, gain, fame, praise, happiness, robes, almsfood, lodgings, medicines and provisions for the sick, the sensual realm, the form realm, the formless realm, sensual existence, form existence, formless existence, perception existence, non-perception existence, neither-perception-nor-non-perception existence, one-constituent existence, four-constituent existence, five-constituent existence, the past, the future, the present, seen forms, heard sounds, sensed odors, tastes, and tangible objects, and cognizable mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "อีกนัยหนึ่ง ตัณหานั้นแผ่ไป ซ่านไป ขยายไปในรูป เสียง กลิ่น รส โผฏฐัพพะ",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 245,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพตัณหา และธัมมตัณหา",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 261,
+      "old": "mind-object and so on, family and so on, group and so on, dwelling and so on, gain and so on, fame and so on, praise and so on, pleasure and so on, robe and so on, almsfood and so on, lodging and so on, medicinal requisites for the sick and so on, the sensuous realm and so on, the form realm and so on, the formless realm and so on, sensuous existence and so on, form existence and so on, formless existence and so on, existence with perception and so on, existence without perception and so on, existence with neither perception nor non-perception and so on, one-constituent existence¹ and so on, four-constituent existence² and so on, five-constituent existence³ and so on, past and so on, future and so on, present and so on, forms seen, sounds heard, smells, tastes, tangible objects sensed, and mind-objects",
+      "new": "mental phenomenon and so on, family and so on, group and so on, dwelling and so on, gain and so on, fame and so on, praise and so on, pleasure and so on, robe and so on, almsfood and so on, lodging and so on, medicinal requisites for the sick and so on, the sensuous realm and so on, the form realm and so on, the formless realm and so on, sensuous existence and so on, form existence and so on, formless existence and so on, existence with perception and so on, existence without perception and so on, existence with neither perception nor non-perception and so on, one-constituent existence¹ and so on, four-constituent existence² and so on, five-constituent existence³ and so on, past and so on, future and so on, present and so on, forms seen, sounds heard, odors, tastes, tangible objects sensed, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "กลิ่น ฯลฯ รส ฯลฯ โผฏฐัพพะ ฯลฯ ธรรมารมณ์ ฯลฯ ตระกูล ฯลฯ คณะ",
+      "basis": "mental phenomena is the form chosen for the books; odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 267,
+      "old": "tangibles, craving for mind-objects",
+      "new": "tangible objects, craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รูปตัณหา สัททตัณหา คันธตัณหา รสตัณหา โผฏฐัพพตัณหา ธัมมตัณหา",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 302,
+      "old": "tangibles, craving for mind-objects.\nOn the 3 Full Understandings\nThe words having fully understood craving, the explanation is: having fully understood craving through the 3 full understandings, that is:\n1. Full understanding of the known (full understanding at the stage of knowing)\n2. Full understanding by investigation (full understanding at the stage of investigating)\n3. Full understanding by abandoning (full understanding at the stage of abandoning)\n\nWhat is full understanding of the known?\nThat is, the wise person fully understands craving, that is, knows and sees that “This is craving for forms, this is craving for sounds, this is craving for odors, this is craving for tastes, this is craving for tangibles",
+      "new": "tangible objects, craving for mind-objects.\nOn the 3 Full Understandings\nThe words having fully understood craving, the explanation is: having fully understood craving through the 3 full understandings, that is:\n1. Full understanding of the known (full understanding at the stage of knowing)\n2. Full understanding by investigation (full understanding at the stage of investigating)\n3. Full understanding by abandoning (full understanding at the stage of abandoning)\n\nWhat is full understanding of the known?\nThat is, the wise person fully understands craving, that is, knows and sees that “This is craving for forms, this is craving for sounds, this is craving for odors, this is craving for tastes, this is craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รูปตัณหา สัททตัณหา คันธตัณหา รสตัณหา โผฏฐัพพตัณหา ธัมมตัณหา",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 311,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 320,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คันธตัณหา รสตัณหา โผฏฐัพพตัณหา ธัมมตัณหา",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 321,
+      "old": "tangibles, and so on, families, and so on, groups, and so on, dwellings, and so on, gain, and so on, fame, and so on, praise, and so on, pleasure, and so on, robes, and so on, almsfood, and so on, lodgings, and medicines and requisites for the sick, and so on, the sensual-pleasure element, and so on, the form element, and so on, the formless element, and so on, sensual-pleasure existence, and so on, form existence, and so on, formless existence, and so on, perception existence, and so on, non-perception existence, and so on, neither-perception-nor-non-perception existence, and so on, one-constituent existence¹, and so on, four-constituent existence², and so on, five-constituent existence³, and so on, the past, and so on, the future, and so on, the present, and so on, forms seen, sounds heard, odors, tastes, and tangibles",
+      "new": "tangible objects, and so on, families, and so on, groups, and so on, dwellings, and so on, gain, and so on, fame, and so on, praise, and so on, pleasure, and so on, robes, and so on, almsfood, and so on, lodgings, and medicines and requisites for the sick, and so on, the sensual-pleasure element, and so on, the form element, and so on, the formless element, and so on, sensual-pleasure existence, and so on, form existence, and so on, formless existence, and so on, perception existence, and so on, non-perception existence, and so on, neither-perception-nor-non-perception existence, and so on, one-constituent existence¹, and so on, four-constituent existence², and so on, five-constituent existence³, and so on, the past, and so on, the future, and so on, the present, and so on, forms seen, sounds heard, odors, tastes, and tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "มุ่งหวังในรูป ฯลฯ เสียง ฯลฯ กลิ่น ฯลฯ รส ฯลฯ โผฏฐัพพะ ฯลฯ ตระกูล",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 324,
+      "old": "tangibles that are cognized, and mind-objects",
+      "new": "tangible objects that are cognized, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพะที่ได้รับรู้ และธรรมารมณ์ที่พึงรู้แจ้ง รวมความว่า บุคคลนั้นเป็นผู้ไม่มี",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 386,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ไปในเสียง น้อมใจไปในกลิ่น น้อมใจไปในรส น้อมใจไปในโผฏฐัพพะ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 400,
+      "old": "89",
+      "new": "87",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[ปารายน",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 402,
+      "old": "tangibles must break apart. The mind must break apart, mind-objects",
+      "new": "tangible objects must break apart. The mind must break apart, mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพะต้องแตกสลาย มโนต้องแตกสลาย ธรรมารมณ์ต้องแตกสลาย มโน-",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 411,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะว่าง ฯลฯ ใจว่าง ฯลฯ ธรรมารมณ์ว่าง ฯลฯ มโนวิญญาณว่าง ฯลฯ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 419,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เพราะรูป ฯลฯ เพราะเสียง ฯลฯ เพราะกลิ่น ฯลฯ เพราะรส ฯลฯ เพราะโผฏฐัพพะ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 424,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพตัณหา ธัมมตัณหา",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 448,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "๖ อาสตนะ ๑๒ ได้แก่อายตนะ ๑๐ รวมใจและธรรมารมณ์จึงเป็น ๑๒ (ขุ.จู.อ. ๑๐๔/๘๗)",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 464,
+      "old": "tangibles, craving for mind-objects",
+      "new": "tangible objects, craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คำว่า ตัณหา ได้แก่ รูปตัณหา สัททตัณหา คันธตัณหา รสตัณหา โผฏฐัพพ-",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 467,
+      "old": "tangibles, craving for mind-objects",
+      "new": "tangible objects, craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คำว่า ตัณหา ได้แก่ รูปตัณหา สัททตัณหา คันธตัณหา รสตัณหา โผฏฐัพพ-",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 492,
+      "old": "oneself with faith.\n6. When upholding the",
+      "new": "oneself with faith.\n2. When upholding the",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. เมื่อน้อมใจเชื่อ ชื่อว่าย่อมประพฤติด้วยศรัทธา",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 495,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รูป เสียง กลิ่น รส โผฏฐัพพะ เครื่องปูลาด เครื่องนุ่งห่ม ทาสหญิงชาย แพะ แกะ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 504,
+      "old": "tangibles, craving for mind-objects",
+      "new": "tangible objects, craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ในกลิ่น ความหวังในรส ความหวังในโผฏฐัพพะ ความหวังในลาภ ความหวังใน",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 505,
+      "old": "sounds, smells, tastes, tangibles, family, group, dwelling, gain, status, praise, happiness, robes, almsfood, lodgings, medicines and provisions for the sick, sensual element, form element, formless element, sensual existence, form existence, formless existence, percipient existence, non-percipient existence, neither-percipient-nor-non-percipient existence, one-aggregate existence, four-aggregate existence, five-aggregate existence, past, future, present, sights seen, sounds heard, smells, tastes",
+      "new": "sounds, odors, tastes, tangible objects, family, group, dwelling, gain, status, praise, happiness, robes, almsfood, lodgings, medicines and provisions for the sick, sensual element, form element, formless element, sensual existence, form existence, formless existence, percipient existence, non-percipient existence, neither-percipient-nor-non-percipient existence, one-aggregate existence, four-aggregate existence, five-aggregate existence, past, future, present, sights seen, sounds heard, odors, tastes",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "อีกนัยหนึ่ง ตัณหานั้น แผ่ไป ซ่านไป ขยายไปในรูป เสียง กลิ่น รส โผฏฐัพพะ",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 506,
+      "old": "tangibles that have been sensed, and mental phenomena to be cognized; therefore, it is called visattikā. In summary: just as a vast bamboo grove is entangled together,\nthe word children in the phrase so too, concern for children and wives is vast and entangles refers to four classes of children:\n1. One’s own born children\n2. Children born in one’s field\n3. Children given by others\n4. Children living under one’s care.\nA wife is called dāra.\nCraving is called concern, namely: lust, intense lust, and so on, covetousness, the unskillful root that is greed. In summary: so too, concern for children and wives is vast and entangles.\nThe words A person, being unentangled, like a bamboo shoot mean: a cluster of bamboo trees is called a bamboo grove; just as a tender shoot in a bamboo grove is not caught, not adhering, not bound, not entangled, emerging, throwing off, being able to sprout free;\nthe word entangled refers to two kinds of entanglement: (1) entanglement by the power of craving, (2) entanglement by the power of view, and so on; this is called entanglement by the power of craving, and so on; this is called entanglement by the power of view.\nThat Paccekabuddha has abandoned entanglement by the power of craving and discarded entanglement by the power of view; because he is one who has abandoned entanglement by the power of craving and discarded entanglement by the power of view, that Paccekabuddha therefore does not become entangled in forms, sounds, odors, flavors, tangibles, family ... group ... dwelling ... gain ... fame ... praise ... pleasure ... robe ... almsfood ... lodging ... medicines and requisites for the sick ... the sense realm ... the form realm ... the formless realm ... sense existence ... form existence ... formless existence ... perception existence ... non-perception existence ... neither-perception-nor-non-perception existence ... one-constituent existence ... four-constituent existence ... five-constituent existence ... the past, the future, the present ... in forms seen, sounds heard, odors, flavors, tangibles",
+      "new": "tangible objects that have been sensed, and mental phenomena to be cognized; therefore, it is called visattikā. In summary: just as a vast bamboo grove is entangled together,\nthe word children in the phrase so too, concern for children and wives is vast and entangles refers to four classes of children:\n1. One’s own born children\n2. Children born in one’s field\n3. Children given by others\n4. Children living under one’s care.\nA wife is called dāra.\nCraving is called concern, namely: lust, intense lust, and so on, covetousness, the unskillful root that is greed. In summary: so too, concern for children and wives is vast and entangles.\nThe words A person, being unentangled, like a bamboo shoot mean: a cluster of bamboo trees is called a bamboo grove; just as a tender shoot in a bamboo grove is not caught, not adhering, not bound, not entangled, emerging, throwing off, being able to sprout free;\nthe word entangled refers to two kinds of entanglement: (1) entanglement by the power of craving, (2) entanglement by the power of view, and so on; this is called entanglement by the power of craving, and so on; this is called entanglement by the power of view.\nThat Paccekabuddha has abandoned entanglement by the power of craving and discarded entanglement by the power of view; because he is one who has abandoned entanglement by the power of craving and discarded entanglement by the power of view, that Paccekabuddha therefore does not become entangled in forms, sounds, odors, flavors, tangible objects, family ... group ... dwelling ... gain ... fame ... praise ... pleasure ... robe ... almsfood ... lodging ... medicines and requisites for the sick ... the sense realm ... the form realm ... the formless realm ... sense existence ... form existence ... formless existence ... perception existence ... non-perception existence ... neither-perception-nor-non-perception existence ... one-constituent existence ... four-constituent existence ... five-constituent existence ... the past, the future, the present ... in forms seen, sounds heard, odors, flavors, tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพะที่รับรู้แล้ว และธรรมารมณ์ที่พึงรู้แจ้ง ฉะนั้น จึงชื่อว่าวิสัตติกา รวม",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 513,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "สังขารเหล่าไหนเป็นที่รัก รูป เสียง กลิ่น รส โผฏฐัพพะ อันน่าชอบใจ สังขาร",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 518,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพราะลิ้มรสทางลิ้น ฯลฯ เพราะได้รับสัมผัสทางกาย ฯลฯ เพราะรู้ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 531,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คำว่า ตัณหา ได้แก่ รูปตัณหา สัททตัณหา คันธตัณหา รสตัณหา โผฏฐัพพ-",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 534,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ล่อให้จิตพอใจ ให้ร่าเริง ให้รื่นเริง ด้วยรูปชนิดต่าง ๆ ฯลฯ โผฏฐัพพะชนิดต่าง ๆ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 540,
+      "old": "119",
+      "new": "139",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[ทุติย",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 553,
+      "old": "tangibles through the power of craving, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person is called one who is devoted to sensual pleasures.\n\nWhatever person obtains forms through the power of craving, obtains sounds, and so on, odors, and so on, tastes, and so on, tangibles through the power of craving, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person is called one who is devoted to sensual pleasures.\n\nWhatever person consumes forms through the power of craving, consumes sounds, and so on, odors, and so on, tastes, and so on, tangibles through the power of craving, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person also is called one who is devoted to sensual pleasures.\n\nJust as one who initiates a quarrel is called one who is devoted to quarreling, one who does work is called one who is devoted to work, one who roams the resort is called one who is devoted to the resort, one who has the habit of meditating is also called one who is devoted to jhāna,\n\nWhatever person seeks, searches for, pursues sensual pleasures, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person also is called one who is devoted to sensual pleasures. Whatever person seeks forms through the power of craving, and so on,\n\nwhatever person obtains forms through the power of craving, and so on, whatever person consumes forms through the power of craving, and so on, sounds, and so on, odors, and so on, tastes, and so on, tangibles",
+      "new": "tangible objects through the power of craving, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person is called one who is devoted to sensual pleasures.\n\nWhatever person obtains forms through the power of craving, obtains sounds, and so on, odors, and so on, tastes, and so on, tangible objects through the power of craving, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person is called one who is devoted to sensual pleasures.\n\nWhatever person consumes forms through the power of craving, consumes sounds, and so on, odors, and so on, tastes, and so on, tangible objects through the power of craving, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person also is called one who is devoted to sensual pleasures.\n\nJust as one who initiates a quarrel is called one who is devoted to quarreling, one who does work is called one who is devoted to work, one who roams the resort is called one who is devoted to the resort, one who has the habit of meditating is also called one who is devoted to jhāna,\n\nWhatever person seeks, searches for, pursues sensual pleasures, behaves in those strands of sensual pleasure, is abundant in those strands of sensual pleasure, is heavy with those strands of sensual pleasure, leans toward those strands of sensual pleasure, slants toward those strands of sensual pleasure, inclines toward those strands of sensual pleasure, directs the mind toward those strands of sensual pleasure, has those strands of sensual pleasure as foremost, that person also is called one who is devoted to sensual pleasures. Whatever person seeks forms through the power of craving, and so on,\n\nwhatever person obtains forms through the power of craving, and so on, whatever person consumes forms through the power of craving, and so on, sounds, and so on, odors, and so on, tastes, and so on, tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "แสวงหากลิ่น ฯลฯ รส ฯลฯ โผฏฐัพพะด้วยอำนาจตัณหา ประพฤติในกามคุณนั้น",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 569,
+      "old": "tangibles. Mental phenomena overcome the bhikkhu; the bhikkhu cannot overcome mental phenomena.\n\nThis bhikkhu is called one who is overcome, that is, overcome by forms, overcome by sounds, overcome by odors, overcome by flavors, overcome by tangibles",
+      "new": "tangible objects. Mental phenomena overcome the bhikkhu; the bhikkhu cannot overcome mental phenomena.\n\nThis bhikkhu is called one who is overcome, that is, overcome by forms, overcome by sounds, overcome by odors, overcome by flavors, overcome by tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รสครอบงำภิกษุได้ ภิกษุหาครอบงำรสได้ไม่ โผฏฐัพพะครอบงำภิกษุได้ ภิกษุหา",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 570,
+      "old": "mind-objects, is not repelled by undelightful mind-objects, remains with mindfulness directed to the body established, has an immeasurable mind, and truly knows liberation of mind and liberation by wisdom, which are the remainderless cessation of those bad, unskillful states that have arisen in him. This bhikkhu is called one not soaked with defilement in sights cognizable by the eye and so on, one not soaked with defilement in sounds cognizable by the ear and so on, one not soaked with defilement in mind-objects cognizable by the mind. Even if Māra approaches that bhikkhu living thus through the eye, Māra would gain no access, would gain no object. If Māra approaches that bhikkhu through the ear and so on, if Māra approaches that bhikkhu through the mind, Māra would gain no access, would gain no object.\n\nJust as if there were a gabled house, a gabled hall, or a hall with an overhanging roof, thickly plastered with clay, with wet coating; if a person approaches to set that house on fire with a burning grass torch from the east, the fire would gain no access, would gain no fuel; if a person approaches to set that house on fire with a burning grass torch from the west and so on, from the north and so on, from the south and so on, from below and so on, from above and so on, if a person approaches to set that house on fire with a burning grass torch from whatever direction, the fire would gain no access, would gain no fuel;\n\nin the same way, if Māra approaches that bhikkhu living thus through the eye, Māra would gain no access, would gain no object; if Māra approaches that bhikkhu through the ear and so on, if Māra approaches that bhikkhu through the mind, Māra would gain no access, would gain no object. A bhikkhu living thus overcomes sights, sights do not overcome the bhikkhu; the bhikkhu overcomes sounds, sounds do not overcome the bhikkhu and so on; the bhikkhu overcomes mind-objects, mind-objects do not overcome the bhikkhu.\n\nThis bhikkhu is called an overcomer, that is, he can overcome sights, can overcome sounds, can overcome smells, can overcome tastes, can overcome tangibles, can overcome mind-objects",
+      "new": "mental phenomena, is not repelled by undelightful mental phenomena, remains with mindfulness directed to the body established, has an immeasurable mind, and truly knows liberation of mind and liberation by wisdom, which are the remainderless cessation of those bad, unskillful states that have arisen in him. This bhikkhu is called one not soaked with defilement in sights cognizable by the eye and so on, one not soaked with defilement in sounds cognizable by the ear and so on, one not soaked with defilement in mental phenomena cognizable by the mind. Even if Māra approaches that bhikkhu living thus through the eye, Māra would gain no access, would gain no object. If Māra approaches that bhikkhu through the ear and so on, if Māra approaches that bhikkhu through the mind, Māra would gain no access, would gain no object.\n\nJust as if there were a gabled house, a gabled hall, or a hall with an overhanging roof, thickly plastered with clay, with wet coating; if a person approaches to set that house on fire with a burning grass torch from the east, the fire would gain no access, would gain no fuel; if a person approaches to set that house on fire with a burning grass torch from the west and so on, from the north and so on, from the south and so on, from below and so on, from above and so on, if a person approaches to set that house on fire with a burning grass torch from whatever direction, the fire would gain no access, would gain no fuel;\n\nin the same way, if Māra approaches that bhikkhu living thus through the eye, Māra would gain no access, would gain no object; if Māra approaches that bhikkhu through the ear and so on, if Māra approaches that bhikkhu through the mind, Māra would gain no access, would gain no object. A bhikkhu living thus overcomes sights, sights do not overcome the bhikkhu; the bhikkhu overcomes sounds, sounds do not overcome the bhikkhu and so on; the bhikkhu overcomes mental phenomena, mental phenomena do not overcome the bhikkhu.\n\nThis bhikkhu is called an overcomer, that is, he can overcome sights, can overcome sounds, can overcome smells, can overcome tastes, can overcome tangible objects, can overcome mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ใจแล้ว ไม่ยินดีในธรรมารมณ์อันน่ารัก ไม่ยินร้ายในธรรมารมณ์ที่ไม่น่ารัก เป็นผู้ตั้ง",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 577,
+      "old": "smells, tastes, and tangibles",
+      "new": "odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ก็ไม่อาศัยตา ไม่อาศัยหู ฯลฯ ไม่อาศัยรูปที่ได้เห็น เสียงที่ได้ยิน กลิ่น รส และ",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 587,
+      "old": "odours, tastes, tangibles cognized, and mind-objects known; that is, he does not grasp, does not bind, does not become entangled; he has departed, cast off, is freed, uninvolved, dwelling with a mind independent (of defilement), just so. In summary: like wind not caught in a net.\nThe words like a lotus not wetted by water are explained as follows:\nLotus means lotus.\nWater of a body of water means water.\nA lotus is not wetted, that is, is not soiled, is not adhered to by water; water does not wet, does not soil, does not adhere to a lotus, just so. Clinging is of two kinds: (1) clinging through the power of craving, (2) clinging through the power of view, and so on; this is called clinging through the power of craving, and so on; this is called clinging through the power of view.¹\nThat Paccekabuddha has abandoned clinging through the power of craving and cast off clinging through the power of view. Because he has abandoned clinging through the power of craving and cast off clinging through the power of view, that Paccekabuddha therefore does not adhere, does not become attached, does not adhere to sights, and so on, sounds, and so on, sights seen, sounds heard, odours, tastes, tangibles cognized, and mind-objects",
+      "new": "odors, tastes, tangible objects cognized, and mental phenomena known; that is, he does not grasp, does not bind, does not become entangled; he has departed, cast off, is freed, uninvolved, dwelling with a mind independent (of defilement), just so. In summary: like wind not caught in a net.\nThe words like a lotus not wetted by water are explained as follows:\nLotus means lotus.\nWater of a body of water means water.\nA lotus is not wetted, that is, is not soiled, is not adhered to by water; water does not wet, does not soil, does not adhere to a lotus, just so. Clinging is of two kinds: (1) clinging through the power of craving, (2) clinging through the power of view, and so on; this is called clinging through the power of craving, and so on; this is called clinging through the power of view.¹\nThat Paccekabuddha has abandoned clinging through the power of craving and cast off clinging through the power of view. Because he has abandoned clinging through the power of craving and cast off clinging through the power of view, that Paccekabuddha therefore does not adhere, does not become attached, does not adhere to sights, and so on, sounds, and so on, sights seen, sounds heard, odors, tastes, tangible objects cognized, and mental phenomena",
+      "defect": "British spelling odour in an American-spelling book; Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ในรูป เสียง ฯลฯ ในรูปที่ได้เห็น เสียงที่ได้ยิน กลิ่น รส โผฏฐัพพะที่ได้รับรู้",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the book spells odor. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 148,
+      "old": "with the cessation of birth, aging and death cease” can shut off, that is, cut off, so they do not flow, do not disperse, do not pour out, do not proceed.\n",
+      "new": "",
+      "defect": "A sentence from the end of the previous page repeated at the top",
+      "thai_evidence": "the Thai page starts with กระแสเหล่านั้นปัญญาของผู้รู้ ผู้เห็นอยู่ว่า",
+      "basis": "the line is the tail of page 147's sentence; this page's Thai does not begin with it"
+    },
+    {
+      "pdf_page": 148,
+      "old": "with the cessation of existence, birth ceases",
+      "new": "with the cessation of existence, birth ceases;\nwith the cessation of birth, aging and death cease” can shut off, that is, cut off, so they do not flow, do not disperse, do not pour out, do not proceed.",
+      "defect": "The last lines of the page left out",
+      "thai_evidence": "๒๔-๒๕: เพราะภพดับ ชาติจึงดับ / เพราะชาติดับ ชราและมรณะจึงดับ” ปิดกั้นได้ คือ ตัดขาดไป จึงไม่ไหลไป / ไม่ซ่านไป ไม่หลั่งไหล ไม่เป็นไป",
+      "basis": "the draft stopped after the cessation of existence; the same closing as the positive series above completes it"
+    },
+    {
+      "pdf_page": 476,
+      "old": "will reach the further shore (the opposite shore) of the realm of the snare of death",
+      "new": "will reach the further shore (the opposite shore) of the snare of death",
+      "defect": "\"of the realm of\" is not in the Thai",
+      "thai_evidence": "ฝั่งโน้น(ฝั่งตรงข้าม)แห่งบ่วงมัจจุราช",
+      "basis": "the Thai has the snare of death"
+    },
+    {
+      "pdf_page": 428,
+      "old": "each and every problem",
+      "new": "each and every question",
+      "defect": "ปัญหา rendered \"problem\" here and \"question\" on page 128",
+      "thai_evidence": "ปัญหา",
+      "basis": "the same Thai word is a question on page 128"
+    },
+    {
+      "pdf_page": 428,
+      "old": "profound problems",
+      "new": "profound questions",
+      "defect": "ปัญหา rendered \"problem\" here and \"question\" on page 128",
+      "thai_evidence": "ปัญหา",
+      "basis": "the same Thai word is a question on page 128"
+    },
+    {
+      "pdf_page": 428,
+      "old": "who seeks the great quality",
+      "new": "who seeks the great virtue",
+      "defect": "คุณอันยิ่งใหญ่ rendered \"quality\" here and \"virtue\" on pages 112 and 128",
+      "thai_evidence": "ผู้ทรงแสวงหาคุณอันยิ่งใหญ่",
+      "basis": "the project's rendering is great virtue"
+    },
+    {
+      "pdf_page": 12,
+      "old": "The words \"We speak of the restraint of streams\" mean: We speak of, that is, tell, show, lay down, establish, disclose, analyze, make clear, declare the obstruction, the hindrance, the restraint, the guarding, the protection of the streams. In summary: \"We speak of the restraint of streams.\"",
+      "new": "The words \"I speak of the restraint of streams\" mean: I speak of, that is, tell, show, lay down, establish, disclose, analyze, make clear, declare the obstruction, the hindrance, the restraint, the guarding, the protection of the streams. In summary: \"I speak of the restraint of streams.\"",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 20,
+      "old": "We call craving that which smears the world.",
+      "new": "I call craving that which smears the world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 20,
+      "old": "The words We call craving that which smears the world are explained: craving refers to lust, excessive lust, inclination toward sense objects, delight, enjoyment, lust through the power of enjoyment, excessive lust of the mind, and so on.",
+      "new": "The words I call craving that which smears the world are explained: craving refers to lust, excessive lust, inclination toward sense objects, delight, enjoyment, lust through the power of enjoyment, excessive lust of the mind, and so on.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 21,
+      "old": "The world is smeared, coated, obscured, defiled, mixed, caught, entangled, bound up by craving; therefore, we call craving that which smears the world.",
+      "new": "The world is smeared, coated, obscured, defiled, mixed, caught, entangled, bound up by craving; therefore, I call craving that which smears the world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 25,
+      "old": "We call a bhikkhu who knows both extremes",
+      "new": "I call a bhikkhu who knows both extremes",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 31,
+      "old": "The sage, one who is wise, possessing wisdom that breaks defilements, having crossed the flood of sensuality, the flood of existence, the flood of views, the flood of ignorance, having crossed birth, aging, sorrow, and lamentation, through heedfulness, abandons the holding that it is our self.",
+      "new": "The sage, one who is wise, possessing wisdom that breaks defilements, having crossed the flood of sensuality, the flood of existence, the flood of views, the flood of ignorance, having crossed birth, aging, sorrow, and lamentation, through heedfulness, abandons the holding that it is my self.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 31,
+      "old": "The words We shall speak the Dhamma realized by oneself mean: the Dhamma that the Buddha awakened to by himself, not by hearsay, not by tradition, not by citation of texts, not by logic, not by inference, not by reasoned contemplation, not because of agreeing with a considered theory.",
+      "new": "The words I shall speak the Dhamma realized by oneself mean: the Dhamma that the Buddha awakened to by himself, not by hearsay, not by tradition, not by citation of texts, not by logic, not by inference, not by reasoned contemplation, not because of agreeing with a considered theory.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 31,
+      "old": "A bhikkhu who is a trainee, habitually dwelling with heedfulness, acting with care, acting continuously, acting without stopping, not abandoning the task, fulfilling virtue completely, fulfilling concentration, wisdom, liberation, and the knowledge and vision of liberation completely, abandoning the holding that it is ours, wandering about, should certainly abandon birth, aging, sorrow, and lamentation which are suffering.",
+      "new": "A bhikkhu who is a trainee, habitually dwelling with heedfulness, acting with care, acting continuously, acting without stopping, not abandoning the task, fulfilling virtue completely, fulfilling concentration, wisdom, liberation, and the knowledge and vision of liberation completely, abandoning the holding that it is mine, wandering about, should certainly abandon birth, aging, sorrow, and lamentation which are suffering.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 33,
+      "old": "We are not able to release anyone",
+      "new": "I am not able to release anyone",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 34,
+      "old": "We shall declare that peace, directly known by ourselves,",
+      "new": "I shall declare that peace, directly known by myself,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 34,
+      "old": "in the Dhamma seen by us, to you.",
+      "new": "in the Dhamma seen by me, to you.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 36,
+      "old": "That brahmin had attained the attainment of the base of nothingness normally, but did not know the support, thinking: This attainment is our support. The Blessed One therefore told the brahmin the support and the higher way out, saying: Being mindful, enter the attainment of the base of nothingness; having emerged from the attainment, contemplate the mind and mental factors that arose in that attainment as impermanent, as suffering, as disease, as a boil, and so on, as having birth, aging, and death as their nature, as something that must be relinquished.",
+      "new": "That brahmin had attained the attainment of the base of nothingness normally, but did not know the support, thinking: This attainment is my support. The Blessed One therefore told the brahmin the support and the higher way out, saying: Being mindful, enter the attainment of the base of nothingness; having emerged from the attainment, contemplate the mind and mental factors that arose in that attainment as impermanent, as suffering, as disease, as a boil, and so on, as having birth, aging, and death as their nature, as something that must be relinquished.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 40,
+      "old": "We call those people who have eradicated Māra's army,",
+      "new": "I call those people who have eradicated Māra's army,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 42,
+      "old": "We do not say that all ascetics and brahmins",
+      "new": "I do not say that all ascetics and brahmins",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 42,
+      "old": "The words Whichever men... have fully understood craving, and are free from taints, we say that those men indeed are called those who have crossed over the flood of defilements, are explained as:",
+      "new": "The words Whichever men... have fully understood craving, and are free from taints, I say that those men indeed are called those who have crossed over the flood of defilements, are explained as:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 48,
+      "old": "The words \"We call that Nibbāna which has nothing,\" the explanation is: it has nothing, that is, lust, irritation, delusion, conceit, view, defilement, misconduct; it is without clinging, that is, craving.",
+      "new": "The words \"I call that Nibbāna which has nothing,\" the explanation is: it has nothing, that is, lust, irritation, delusion, conceit, view, defilement, misconduct; it is without clinging, that is, craving.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 54,
+      "old": "We will tell of emancipation through final knowledge,",
+      "new": "I will tell of emancipation through final knowledge,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 55,
+      "old": "Because of abandoning craving, we call it Nibbāna.",
+      "new": "Because of abandoning craving, I call it Nibbāna.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 60,
+      "old": "one’s power: namely, form, feeling, perception, formations, and consciousness are not within our power; ",
+      "new": "one’s power: namely, form, feeling, perception, formations, and consciousness are not within my power; ",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 71,
+      "old": "When affection exists, suffering exists for a person who conducts bodily misconduct, conducts verbal misconduct, conducts mental misconduct, and so on. He experiences suffering and mental pain with affection, with delight, with lust, and with infatuation by the power of delight as condition. After death, he enters the plane of misery, a bad destination, perdition, hell because of his own kamma. We, having closely seen, that is, seen, looked at, closely contemplated, considered the danger arisen from affection by the power of craving and affection by the power of views, therefore wander alone like a rhinoceros horn.",
+      "new": "When affection exists, suffering exists for a person who conducts bodily misconduct, conducts verbal misconduct, conducts mental misconduct, and so on. He experiences suffering and mental pain with affection, with delight, with lust, and with infatuation by the power of delight as condition. After death, he enters the plane of misery, a bad destination, perdition, hell because of his own kamma. I, having closely seen, that is, seen, looked at, closely contemplated, considered the danger arisen from affection by the power of craving and affection by the power of views, therefore wander alone like a rhinoceros horn.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 103,
+      "old": "We call craving the smearing of the world.",
+      "new": "I call craving the smearing of the world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 105,
+      "old": "we call that bhikkhu a Great Man;",
+      "new": "I call that bhikkhu a Great Man;",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 107,
+      "old": "We declare that those persons who engage in sacrificial offerings, being lustful and delighting in existence, cannot cross over birth and aging. (4)",
+      "new": "I declare that those persons who engage in sacrificial offerings, being lustful and delighting in existence, cannot cross over birth and aging. (4)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 107,
+      "old": "We declare that whoever has no agitation in any world, having clearly known this shore and that shore in the world, that person is peaceful, free from smoke, sorrowless, without hope, called one who has crossed over birth and aging. (6)",
+      "new": "I declare that whoever has no agitation in any world, having clearly known this shore and that shore in the world, that person is peaceful, free from smoke, sorrowless, without hope, called one who has crossed over birth and aging. (6)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 112,
+      "old": "which is realized by oneself in the Dhamma seen by us. (6)",
+      "new": "which is realized by oneself in the Dhamma seen by me. (6)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 115,
+      "old": "Nanda, the wise in this world do not call a person a sage because of what is seen, because of what is heard, and because of what is known. We call those persons who have defeated the army of Māra, who are without suffering, without longing, wandering about, sages. (2)",
+      "new": "Nanda, the wise in this world do not call a person a sage because of what is seen, because of what is heard, and because of what is known. I call those persons who have defeated the army of Māra, who are without suffering, without longing, wandering about, sages. (2)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 123,
+      "old": "We will tell of liberation through final knowledge, purified",
+      "new": "I will tell of liberation through final knowledge, purified",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 123,
+      "old": "Through the abandoning of craving, we call it Nibbāna. (5)",
+      "new": "Through the abandoning of craving, I call it Nibbāna. (5)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 123,
+      "old": "Let us hear those words of yours. (6)",
+      "new": "Let me hear those words of yours. (6)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 137,
+      "old": "We call craving the smearing of the world.",
+      "new": "I call craving the smearing of the world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 142,
+      "old": "The words We call yearning that which plasters the world over, the explanation is: craving is called yearning, namely: lust, severe lust, compliance with sense-objects, delight, enjoyment, lust through the power of enjoyment, severe lust of mind, yearning, infatuation, absorption, greed, fierce greed, adherence, sinking down, that which causes turmoil, that which deceives, that which brings about the birth of beings, that which brings about the simultaneous birth of beings, that which binds, that which has a net, that which permeates the mind, that which spreads out, that which is like a thread, that which extends, that which gathers together, that which is a companion, longing, craving that leads to existence, craving like a forest, craving like a thick forest, intimacy, affection, concern, attachment, hope, the act of hoping, the state of hoping, hope for sights, hope for sounds, hope for odors, hope for tastes, hope for tangible objects, hope for gains, hope for wealth, hope for children, hope for life, that which whispers, that which whispers repeatedly, that which whispers intensely, whispering, the act of whispering, the state of whispering, cupidity, the act of cupidity, the state of cupidity, that which makes one waver, the state of desiring only good sense-objects, lust in improper circumstances, greed beyond measure, fondness, the act of fondness, desire, yearning, longing, sensual craving, craving for existence, craving for non-existence, craving for form existence, craving for formless existence, craving for cessation ¹, craving for sights, craving for sounds, craving for odors, craving for tastes, craving for tangible objects, craving for mental phenomena, flood ², bond ³, tie ⁴, clinging ⁵, hindrance ⁶, hindrance, veil, shackle, defilement, underlying tendency ⁷, obsession (defilements that overwhelm the mind)",
+      "new": "The words I call yearning that which plasters the world over, the explanation is: craving is called yearning, namely: lust, severe lust, compliance with sense-objects, delight, enjoyment, lust through the power of enjoyment, severe lust of mind, yearning, infatuation, absorption, greed, fierce greed, adherence, sinking down, that which causes turmoil, that which deceives, that which brings about the birth of beings, that which brings about the simultaneous birth of beings, that which binds, that which has a net, that which permeates the mind, that which spreads out, that which is like a thread, that which extends, that which gathers together, that which is a companion, longing, craving that leads to existence, craving like a forest, craving like a thick forest, intimacy, affection, concern, attachment, hope, the act of hoping, the state of hoping, hope for sights, hope for sounds, hope for odors, hope for tastes, hope for tangible objects, hope for gains, hope for wealth, hope for children, hope for life, that which whispers, that which whispers repeatedly, that which whispers intensely, whispering, the act of whispering, the state of whispering, cupidity, the act of cupidity, the state of cupidity, that which makes one waver, the state of desiring only good sense-objects, lust in improper circumstances, greed beyond measure, fondness, the act of fondness, desire, yearning, longing, sensual craving, craving for existence, craving for non-existence, craving for form existence, craving for formless existence, craving for cessation ¹, craving for sights, craving for sounds, craving for odors, craving for tastes, craving for tangible objects, craving for mental phenomena, flood ², bond ³, tie ⁴, clinging ⁵, hindrance ⁶, hindrance, veil, shackle, defilement, underlying tendency ⁷, obsession (defilements that overwhelm the mind)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 143,
+      "old": "craving like a creeper, desire for various objects, the root of suffering, the cause of suffering, the origin of suffering, Māra's snare, Māra's hook, Māra's bait, Māra's realm, Māra's dwelling, Māra's resort, Māra's bond, craving like a river, craving like a net, craving like a chain, craving like an ocean, covetousness, the unskillful root that is greed—this is called desire. It is a smearing, that is, it attaches, binds, and causes defilement. The world is smeared, coated, tarnished, soiled, blended, fastened, entangled, and embroiled by this desire. We call, that is, tell, explain, formulate, determine, reveal, analyze, make easy, declare. In brief, we call desire that which smears the world.",
+      "new": "craving like a creeper, desire for various objects, the root of suffering, the cause of suffering, the origin of suffering, Māra's snare, Māra's hook, Māra's bait, Māra's realm, Māra's dwelling, Māra's resort, Māra's bond, craving like a river, craving like a net, craving like a chain, craving like an ocean, covetousness, the unskillful root that is greed—this is called desire. It is a smearing, that is, it attaches, binds, and causes defilement. The world is smeared, coated, tarnished, soiled, blended, fastened, entangled, and embroiled by this desire. I call, that is, tell, explain, formulate, determine, reveal, analyze, make easy, declare. In brief, I call desire that which smears the world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 144,
+      "old": "We call craving the coating of the world.",
+      "new": "I call craving the coating of the world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 146,
+      "old": "The words \"Whatever streams there are in the world\" are explained as: whatever those streams are that we answered, explained, told, showed, laid down, established, revealed, analyzed, made easy, and declared, namely: the stream of craving, the stream of views, the stream of defilements, the stream of misconduct, the stream of ignorance.",
+      "new": "The words \"Whatever streams there are in the world\" are explained as: whatever those streams are that I answered, explained, told, showed, laid down, established, revealed, analyzed, made easy, and declared, namely: the stream of craving, the stream of views, the stream of defilements, the stream of misconduct, the stream of ignorance.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 147,
+      "old": "The phrase we speak of the Dhamma that protects against the streams: the explanation is that we speak of, that is, tell, explain, formulate, determine, disclose, analyze, make easy, declare the barrier, the dam, the protection, the guarding, the shelter against the streams. In brief: we speak of the Dhamma that protects against the streams.",
+      "new": "The phrase I speak of the Dhamma that protects against the streams: the explanation is that I speak of, that is, tell, explain, formulate, determine, disclose, analyze, make easy, declare the barrier, the dam, the protection, the guarding, the shelter against the streams. In brief: I speak of the Dhamma that protects against the streams.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 154,
+      "old": "we will explain that question to you.",
+      "new": "I will explain that question to you.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 158,
+      "old": "In another way: sensualities that are past, future, present; sensualities that are internal, external, both internal and external; sensualities that are coarse, intermediate, subtle; sensualities belonging to beings in the plane of misery, belonging to human beings, belonging to celestial beings; sensualities that appear directly before one, that are self-created, that are not self-created, that are created by others; sensualities that have an owner, that do not have an owner, that are held as ours, that are not held as ours; all states of the sensual sphere, of the fine-material sphere, even of the immaterial sphere; sensualities that are the cause of the arising of craving, that are the objects of craving, which are called sensualities in the sense of being desirable, delightful, intoxicating, enchanting—these are called objective sensuality.",
+      "new": "In another way: sensualities that are past, future, present; sensualities that are internal, external, both internal and external; sensualities that are coarse, intermediate, subtle; sensualities belonging to beings in the plane of misery, belonging to human beings, belonging to celestial beings; sensualities that appear directly before one, that are self-created, that are not self-created, that are created by others; sensualities that have an owner, that do not have an owner, that are held as mine, that are not held as mine; all states of the sensual sphere, of the fine-material sphere, even of the immaterial sphere; sensualities that are the cause of the arising of craving, that are the objects of craving, which are called sensualities in the sense of being desirable, delightful, intoxicating, enchanting—these are called objective sensuality.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 171,
+      "old": "We call that bhikkhu a great man.",
+      "new": "I call that bhikkhu a great man.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 173,
+      "old": "The words we call that bhikkhu a great man mean: we call that bhikkhu, that is, speak of, understand, speak about, show, declare that bhikkhu to be a great man, that is, the foremost man, the most excellent man, the distinguished man, the principal man, the chief man, the highest man, the supreme man.",
+      "new": "The words I call that bhikkhu a great man mean: I call that bhikkhu, that is, speak of, understand, speak about, show, declare that bhikkhu to be a great man, that is, the foremost man, the most excellent man, the distinguished man, the principal man, the chief man, the highest man, the supreme man.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 173,
+      "old": "The Blessed One said: “Sāriputta, we call him ‘a great man’ because his mind is liberated. We do not call him ‘a great man’ because his mind is not yet liberated.",
+      "new": "The Blessed One said: “Sāriputta, I call him ‘a great man’ because his mind is liberated. I do not call him ‘a great man’ because his mind is not yet liberated.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 191,
+      "old": "That is, people delight in, that is, praise, extol, and commend: \"We give what is endearing, we give what is pleasing, we give what is exquisite, we give at the proper time, we give what is suitable, we give having selected, we give what is blameless, we give constantly, while giving, our mind is also confident.\" In this way people delight in the sacrifice.",
+      "new": "That is, people delight in, that is, praise, extol, and commend: \"I give what is endearing, I give what is pleasing, I give what is exquisite, I give at the proper time, I give what is suitable, I give having selected, I give what is blameless, I give constantly, while giving, my mind is also confident.\" In this way people delight in the sacrifice.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 197,
+      "old": "The words is one stilled in the phrase We say that ... that person is one stilled, free from smoke, without suffering, without longing, called one who has crossed beyond birth and aging. Explanation:",
+      "new": "The words is one stilled in the phrase I say that ... that person is one stilled, free from smoke, without suffering, without longing, called one who has crossed beyond birth and aging. Explanation:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 200,
+      "old": "The words we say: ... That person is peaceful, smokeless, without suffering, without expectation, called one who has crossed beyond birth and aging are explained: we say, that is, tell, explain,",
+      "new": "The words I say: ... That person is peaceful, smokeless, without suffering, without expectation, called one who has crossed beyond birth and aging are explained: I say, that is, tell, explain,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 222,
+      "old": "Whatever question we asked you,",
+      "new": "Whatever question I asked you,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 222,
+      "old": "the Blessed One has declared that question to us.",
+      "new": "the Blessed One has declared that question to me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 222,
+      "old": "among Dhammas that we have seen. (5)",
+      "new": "among Dhammas that I have seen. (5)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 222,
+      "old": "The words among Dhammas that we have seen in the words directly known by myself, among Dhammas that we have seen, the explanation is: among Dhammas that we have seen, that is, among Dhammas that have been known, among Dhammas that have been compared, among Dhammas that have been considered, among Dhammas that have been realized, among Dhammas that have been clarified; that is, among Dhammas that we have seen, that is, among Dhammas that have been known, among Dhammas that have been compared, among Dhammas that have been considered, among Dhammas that have been realized",
+      "new": "The words among Dhammas that I have seen in the words directly known by myself, among Dhammas that I have seen, the explanation is: among Dhammas that I have seen, that is, among Dhammas that have been known, among Dhammas that have been compared, among Dhammas that have been considered, among Dhammas that have been realized, among Dhammas that have been clarified; that is, among Dhammas that I have seen, that is, among Dhammas that have been known, among Dhammas that have been compared, among Dhammas that have been considered, among Dhammas that have been realized",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 223,
+      "old": "in the Dhamma made clear that \"all conditioned phenomena are impermanent\" and so on; that is, in the Dhamma that we have seen, namely, in the Dhamma that has been known, in the Dhamma that has been compared, in the Dhamma that has been examined, in the Dhamma that has been realized, in the Dhamma made clear that \"whatever is subject to origination, all that is subject to cessation.\" Thus: we will speak ... in the Dhamma that we have seen; in this way too.",
+      "new": "in the Dhamma made clear that \"all conditioned phenomena are impermanent\" and so on; that is, in the Dhamma that I have seen, namely, in the Dhamma that has been known, in the Dhamma that has been compared, in the Dhamma that has been examined, in the Dhamma that has been realized, in the Dhamma made clear that \"whatever is subject to origination, all that is subject to cessation.\" Thus: I will speak ... in the Dhamma that I have seen; in this way too.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 223,
+      "old": "Alternatively, we will speak of suffering in suffering that has been seen; we will speak of the origin in the origin that has been seen; we will speak of the path in the path that has been seen; we will speak of cessation in cessation that has been seen. Thus: we will speak ... in the Dhamma that we have seen; in this way too.",
+      "new": "Alternatively, I will speak of suffering in suffering that has been seen; I will speak of the origin in the origin that has been seen; I will speak of the path in the path that has been seen; I will speak of cessation in cessation that has been seen. Thus: I will speak ... in the Dhamma that I have seen; in this way too.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 223,
+      "old": "Alternatively, (we will speak of the Dhamma) that is visible here and now, timeless, inviting one to come and see, worthy of being brought into oneself, to be known by the wise for themselves, in the Dhamma that we have seen. Thus: we will speak ... in the Dhamma that we have seen; in this way too. Thus, in the Dhamma that we have seen.",
+      "new": "Alternatively, (I will speak of the Dhamma) that is visible here and now, timeless, inviting one to come and see, worthy of being brought into oneself, to be known by the wise for themselves, in the Dhamma that I have seen. Thus: I will speak ... in the Dhamma that I have seen; in this way too. Thus, in the Dhamma that I have seen.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 223,
+      "old": "The phrase that is personally directly known, the explanation is: we will speak of the Dhamma that is known by oneself, the Dhamma that is directly evident to oneself, not by the manner of believing another that this Dhamma is such and such, not by oral transmission, not by traditional succession, not by citing texts, not by logic, not by inference, not by reflection on reasons, not because of agreement with a pondered theory. Thus, that is personally directly known in the Dhamma that we have seen.",
+      "new": "The phrase that is personally directly known, the explanation is: I will speak of the Dhamma that is known by oneself, the Dhamma that is directly evident to oneself, not by the manner of believing another that this Dhamma is such and such, not by oral transmission, not by traditional succession, not by citing texts, not by logic, not by inference, not by reflection on reasons, not because of agreement with a pondered theory. Thus, that is personally directly known in the Dhamma that I have seen.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 225,
+      "old": "in the Dhamma seen by us.",
+      "new": "in the Dhamma seen by me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 229,
+      "old": "The words in these dhammas in the words you should dispel delight, grasping, and consciousness in these dhammas, should not dwell in existence, are explained as follows: in the dhammas that have been told, shown, laid down, established, opened up, analyzed, made easy, and proclaimed by us. Craving is spoken of as delight, that is, lust, excessive lust, and so on, covetousness, the unskillful root that is greed.¹",
+      "new": "The words in these dhammas in the words you should dispel delight, grasping, and consciousness in these dhammas, should not dwell in existence, are explained as follows: in the dhammas that have been told, shown, laid down, established, opened up, analyzed, made easy, and proclaimed by me. Craving is spoken of as delight, that is, lust, excessive lust, and so on, covetousness, the unskillful root that is greed.¹",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 231,
+      "old": "knowing clearly, having abandoned the grasping that it is ours,",
+      "new": "knowing clearly, having abandoned the grasping that it is mine,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 232,
+      "old": "that is, desire, effort, endeavor, diligence, non-regression, mindfulness and clear comprehension, ardency, strong energy, resolve, and continuous application with the thought: “By what means should we fulfill the unfulfilled aggregate of virtue, or by what means should we use wisdom to preserve the aggregate of virtue fulfilled in those particular matters?” this is called being diligent in skillful dhammas ... desire, effort, endeavor, diligence, non-regression, mindfulness and clear comprehension, ardency, strong energy, resolve, and continuous application with the thought: “By what means should we fulfill the aggregate of concentration and so on aggregate of wisdom and so on aggregate of liberation and so on aggregate of knowledge and vision of liberation that is not yet fulfilled, or by what means should we use wisdom to preserve the aggregate of knowledge and vision of liberation that is fulfilled in those particular matters?” this is called being diligent in skillful dhammas; desire, effort, endeavor, diligence, non-regression, mindfulness and clear comprehension, ardency, strong energy, resolve, and continuous application with the thought: “By what means should we fully understand the suffering that has not yet been fully understood, abandon the defilements that have not yet been abandoned, develop the path that has not yet been developed, or realize the cessation that has not yet been realized?” this is called being diligent in skillful dhammas. In summary: (a bhikkhu) living in this manner, mindful, is diligent.",
+      "new": "that is, desire, effort, endeavor, diligence, non-regression, mindfulness and clear comprehension, ardency, strong energy, resolve, and continuous application with the thought: “By what means should I fulfill the unfulfilled aggregate of virtue, or by what means should I use wisdom to preserve the aggregate of virtue fulfilled in those particular matters?” this is called being diligent in skillful dhammas ... desire, effort, endeavor, diligence, non-regression, mindfulness and clear comprehension, ardency, strong energy, resolve, and continuous application with the thought: “By what means should I fulfill the aggregate of concentration and so on aggregate of wisdom and so on aggregate of liberation and so on aggregate of knowledge and vision of liberation that is not yet fulfilled, or by what means should I use wisdom to preserve the aggregate of knowledge and vision of liberation that is fulfilled in those particular matters?” this is called being diligent in skillful dhammas; desire, effort, endeavor, diligence, non-regression, mindfulness and clear comprehension, ardency, strong energy, resolve, and continuous application with the thought: “By what means should I fully understand the suffering that has not yet been fully understood, abandon the defilements that have not yet been abandoned, develop the path that has not yet been developed, or realize the cessation that has not yet been realized?” this is called being diligent in skillful dhammas. In summary: (a bhikkhu) living in this manner, mindful, is diligent.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 251,
+      "old": "The words having heard the sound from this²: explanation: a person having heard, listened to, learned, borne in mind, comprehended our utterance, that is, words that are the guidance, the teaching, the instruction, the admonition, from this. In brief: a person having heard the sound from here.",
+      "new": "The words having heard the sound from this²: explanation: a person having heard, listened to, learned, borne in mind, comprehended my utterance, that is, words that are the guidance, the teaching, the instruction, the admonition, from this. In brief: a person having heard the sound from here.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 257,
+      "old": "The words I am not able to release are explained: we cannot loose, release, let go, set free, pull you up, that is, cause you to be pulled out, cause you to emerge from the dart of doubt. Thus, I am not able to release, in this way as well.",
+      "new": "The words I am not able to release are explained: I cannot loose, release, let go, set free, pull you up, that is, cause you to be pulled out, cause you to emerge from the dart of doubt. Thus, I am not able to release, in this way as well.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 257,
+      "old": "In another sense, we cannot, that is, are not able, do not endeavor, do not strive, do not make effort, do not make exertion, do not make striving, do not retain in memory, do not act with courage, that is, do not arouse liking—that is, do not cause it to arise, do not cause it to be generated, do not cause it to come into being—in order to teach the Dhamma (to release) a person who has no faith, has no liking, is lazy, has abandoned energy, and does not practice. Thus, I am not able to release, in this way as well.",
+      "new": "In another sense, I cannot, that is, are not able, do not endeavor, do not strive, do not make effort, do not make exertion, do not make striving, do not retain in memory, do not act with courage, that is, do not arouse liking—that is, do not cause it to arise, do not cause it to be generated, do not cause it to come into being—in order to teach the Dhamma (to release) a person who has no faith, has no liking, is lazy, has abandoned energy, and does not practice. Thus, I am not able to release, in this way as well.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 258,
+      "old": "By oneself evil is done, by oneself one is defiled. By not doing evil, by oneself one is purified. Purity and impurity are personal to oneself. One person cannot purify another.¹ In summary: We are not able to release, also in this way.",
+      "new": "By oneself evil is done, by oneself one is defiled. By not doing evil, by oneself one is purified. Purity and impurity are personal to oneself. One person cannot purify another.¹ In summary: I am not able to release, also in this way.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 258,
+      "old": "Just as the Blessed One said: “In the same way, brahmin, Nibbāna exists, the path leading to Nibbāna exists, and I (the Tathāgata), the guide, exist. Such being the case, some of my disciples, thus instructed, thus admonished by me, attain Nibbāna, which is absolute culmination; some do not attain it. In this matter, what can I do? The Tathāgata is only one who points out the path; the Buddha only shows the way. A person practicing by himself would be liberated, in this way.”² In summary: We are not able to release, also in this manner.",
+      "new": "Just as the Blessed One said: “In the same way, brahmin, Nibbāna exists, the path leading to Nibbāna exists, and I (the Tathāgata), the guide, exist. Such being the case, some of my disciples, thus instructed, thus admonished by me, attain Nibbāna, which is absolute culmination; some do not attain it. In this matter, what can I do? The Tathāgata is only one who points out the path; the Buddha only shows the way. A person practicing by himself would be liberated, in this way.”² In summary: I am not able to release, also in this manner.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 262,
+      "old": "known directly by oneself in the Dhamma seen by us. (6)",
+      "new": "known directly by oneself in the Dhamma seen by me. (6)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 262,
+      "old": "The words in the Dhamma seen by us in the words known directly by oneself in the Dhamma seen by us mean: in the Dhamma seen by us, that is, in the Dhamma known by us, in the Dhamma compared by us, in the Dhamma investigated by us, in the Dhamma realized by us, in the Dhamma made clear by us; namely, in the Dhamma seen by us, in the Dhamma known by us, in the Dhamma compared by us, in the Dhamma investigated by us, in the Dhamma realized by us",
+      "new": "The words in the Dhamma seen by me in the words known directly by oneself in the Dhamma seen by me mean: in the Dhamma seen by me, that is, in the Dhamma known by me, in the Dhamma compared by me, in the Dhamma investigated by me, in the Dhamma realized by me, in the Dhamma made clear by me; namely, in the Dhamma seen by me, in the Dhamma known by me, in the Dhamma compared by me, in the Dhamma investigated by me, in the Dhamma realized by me",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 263,
+      "old": "in the Dhamma that we have clarified: \"All conditioned phenomena are impermanent,\" and so on; that is, in the Dhamma that we have seen, in the Dhamma that we have known, in the Dhamma that we have compared, in the Dhamma that we have examined, in the Dhamma that we have realized, in the Dhamma that we have clarified: \"Whatever is subject to origination, all that is subject to cessation.\" Thus the Dhamma that we have seen, in this way as well.",
+      "new": "in the Dhamma that I have clarified: \"All conditioned phenomena are impermanent,\" and so on; that is, in the Dhamma that I have seen, in the Dhamma that I have known, in the Dhamma that I have compared, in the Dhamma that I have examined, in the Dhamma that I have realized, in the Dhamma that I have clarified: \"Whatever is subject to origination, all that is subject to cessation.\" Thus the Dhamma that I have seen, in this way as well.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 263,
+      "old": "In another way, we will speak of suffering in suffering that has been seen, will speak of origin in origin that has been seen, will speak of the path in the path that has been seen, will speak of cessation in cessation that has been seen. Thus the Dhamma that we have seen, in this way as well.",
+      "new": "In another way, I will speak of suffering in suffering that has been seen, will speak of origin in origin that has been seen, will speak of the path in the path that has been seen, will speak of cessation in cessation that has been seen. Thus the Dhamma that I have seen, in this way as well.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 263,
+      "old": "In another way, (we will speak of the Dhamma) directly visible, timeless, inviting one to come and see, worthy of being brought into oneself, to be experienced by the wise for themselves, in the Dhamma that we have seen. Thus the Dhamma that we have seen, in this way as well.",
+      "new": "In another way, (I will speak of the Dhamma) directly visible, timeless, inviting one to come and see, worthy of being brought into oneself, to be experienced by the wise for themselves, in the Dhamma that I have seen. Thus the Dhamma that I have seen, in this way as well.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 263,
+      "old": "The phrase known directly by oneself, the explanation: we will speak of the Dhamma known by oneself, the Dhamma directly evident to oneself, not through faith in others that this Dhamma is such and such; that is, not by oral transmission, not by lineage, not by citation of texts, not by logic, not by inference, not by reasoned contemplation, not by conformity with a considered theory. Thus known directly by oneself in the Dhamma that we have seen.",
+      "new": "The phrase known directly by oneself, the explanation: I will speak of the Dhamma known by oneself, the Dhamma directly evident to oneself, not through faith in others that this Dhamma is such and such; that is, not by oral transmission, not by lineage, not by citation of texts, not by logic, not by inference, not by reasoned contemplation, not by conformity with a considered theory. Thus known directly by oneself in the Dhamma that I have seen.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 264,
+      "old": "which is to be known directly by oneself in the Dhamma seen by us.",
+      "new": "which is to be known directly by oneself in the Dhamma seen by me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 272,
+      "old": "is our refuge.” The Blessed One therefore told that brahmin the refuge and the higher way out.",
+      "new": "is my refuge.” The Blessed One therefore told that brahmin the refuge and the higher way out.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 288,
+      "old": "We call those people who have vanquished the army of Māra,",
+      "new": "I call those people who have vanquished the army of Māra,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 289,
+      "old": "The phrase We call those who have dispelled the army of Māra, who are without suffering, without desire, wandering about, sages means: the army of Māra is called the army. Misconduct of body is called the army of Māra. Misconduct of speech is called the army of Māra. Misconduct of mind is called the army of Māra. Lust is called the army of Māra. Irritation is called the army of Māra. Delusion is called the army of Māra. Anger and so on hostility and so on denigration and so on domineering and so on envy and so on stinginess and so on deceit and so on fraud and so on stubbornness and so on rivalry and so on conceit and so on arrogance and so on intoxication and so on heedlessness and so on every kind of defilement and so on every avenue of misconduct and so on every type of agitation and so on every form of burning and so on every sort of distress and so on every variety of unskillful volitional formation is called the army of Māra. Just as the Blessed One stated:",
+      "new": "The phrase I call those who have dispelled the army of Māra, who are without suffering, without desire, wandering about, sages means: the army of Māra is called the army. Misconduct of body is called the army of Māra. Misconduct of speech is called the army of Māra. Misconduct of mind is called the army of Māra. Lust is called the army of Māra. Irritation is called the army of Māra. Delusion is called the army of Māra. Anger and so on hostility and so on denigration and so on domineering and so on envy and so on stinginess and so on deceit and so on fraud and so on stubbornness and so on rivalry and so on conceit and so on arrogance and so on intoxication and so on heedlessness and so on every kind of defilement and so on every avenue of misconduct and so on every type of agitation and so on every form of burning and so on every sort of distress and so on every variety of unskillful volitional formation is called the army of Māra. Just as the Blessed One stated:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Sensual defilement we call your first army.",
+      "new": "Sensual defilement I call your first army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Discontent we call your second army.",
+      "new": "Discontent I call your second army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Hunger and thirst we call your third army.",
+      "new": "Hunger and thirst I call your third army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Craving we call your fourth army.",
+      "new": "Craving I call your fourth army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Dullness and drowsiness we call your fifth army.",
+      "new": "Dullness and drowsiness I call your fifth army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Fear we call your sixth army.",
+      "new": "Fear I call your sixth army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Doubt we call your seventh army.",
+      "new": "Doubt I call your seventh army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Denigration and obstinacy we call your eighth army.",
+      "new": "Denigration and obstinacy I call your eighth army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "we call your ninth army.",
+      "new": "I call your ninth army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 290,
+      "old": "Extolling oneself and disparaging others we call your tenth army.",
+      "new": "Extolling oneself and disparaging others I call your tenth army.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 291,
+      "old": "The words \"We call those persons who have defeated Māra’s army, who are without suffering, without desire, wandering about, munis\": the explanation is that \"We call\" means we tell, show, designate, establish, reveal, analyze, make plain, declare that those persons who have defeated Māra’s army, are without suffering, and without desire, wandering about—that is, dwelling, moving, existing, maintaining life, proceeding, keeping life proceeding—those persons can thus be munis in the world. So it is said: \"We call those persons who have defeated Māra’s army, who are without suffering, without desire, wandering about, munis.\" For that reason, the Blessed One said:",
+      "new": "The words \"I call those persons who have defeated Māra’s army, who are without suffering, without desire, wandering about, munis\": the explanation is that \"I call\" means I tell, show, designate, establish, reveal, analyze, make plain, declare that those persons who have defeated Māra’s army, are without suffering, and without desire, wandering about—that is, dwelling, moving, existing, maintaining life, proceeding, keeping life proceeding—those persons can thus be munis in the world. So it is said: \"I call those persons who have defeated Māra’s army, who are without suffering, without desire, wandering about, munis.\" For that reason, the Blessed One said:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 295,
+      "old": "yet we say: they have not crossed beyond birth and aging. (4)",
+      "new": "yet I say: they have not crossed beyond birth and aging. (4)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 301,
+      "old": "we say that those persons indeed",
+      "new": "I say that those persons indeed",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 302,
+      "old": "The word craving in the words Whichever persons, having fully understood craving, are free from taints, we say that those persons indeed have crossed over the flood of defilements means craving for forms, craving for sounds, craving for odors, craving for tastes, craving for tangible objects, craving for mind-objects.",
+      "new": "The word craving in the words Whichever persons, having fully understood craving, are free from taints, I say that those persons indeed have crossed over the flood of defilements means craving for forms, craving for sounds, craving for odors, craving for tastes, craving for tangible objects, craving for mind-objects.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 303,
+      "old": "We do not say that all ascetics and brahmins",
+      "new": "I do not say that all ascetics and brahmins",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 307,
+      "old": "The words \"Those mortals who... having fully understood craving, are ones whose taints are destroyed, even I say that those mortals are called ones who have crossed the flood\" explain that those mortals who, having fully understood craving, are ones whose taints are destroyed, we say, that is, declare, that those mortals have crossed, that is, crossed over, crossed beyond, gone beyond, stepped beyond, surmounted the flood of sensuality, the flood of existence, the flood of view, the flood of ignorance, all the pathways of the round of rebirth. In summary: Those mortals who, having fully understood craving, are ones whose taints are destroyed, we say that those mortals indeed are called ones who have crossed the flood. Because of that, that brahmin addressed:",
+      "new": "The words \"Those mortals who... having fully understood craving, are ones whose taints are destroyed, even I say that those mortals are called ones who have crossed the flood\" explain that those mortals who, having fully understood craving, are ones whose taints are destroyed, I say, that is, declare, that those mortals have crossed, that is, crossed over, crossed beyond, gone beyond, stepped beyond, surmounted the flood of sensuality, the flood of existence, the flood of view, the flood of ignorance, all the pathways of the round of rebirth. In summary: Those mortals who, having fully understood craving, are ones whose taints are destroyed, I say that those mortals indeed are called ones who have crossed the flood. Because of that, that brahmin addressed:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 333,
+      "old": "We call Nibbāna, which has no impediment,",
+      "new": "I call Nibbāna, which has no impediment,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 334,
+      "old": "The words that Nibbāna, we call ...: explanation: craving is called vāna (the piercing dart), namely: lust, intense lust, and so on, covetousness, the unskillful root that is greed.",
+      "new": "The words that Nibbāna, I call ...: explanation: craving is called vāna (the piercing dart), namely: lust, intense lust, and so on, covetousness, the unskillful root that is greed.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 334,
+      "old": "The word call means: speak, that is, tell, show, declare, determine, reveal, analyze, make easy, announce; thus: that Nibbāna, we call ...",
+      "new": "The word call means: speak, that is, tell, show, declare, determine, reveal, analyze, make easy, announce; thus: that Nibbāna, I call ...",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 334,
+      "old": "We call that Nibbāna, which has no impediment,",
+      "new": "I call that Nibbāna, which has no impediment,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 361,
+      "old": "Lust we call dust;",
+      "new": "Lust I call dust;",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 361,
+      "old": "Irritation we call dust;",
+      "new": "Irritation I call dust;",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 361,
+      "old": "Delusion we call dust;",
+      "new": "Delusion I call dust;",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 364,
+      "old": "We will tell of the release of perception,",
+      "new": "I will tell of the release of perception,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 367,
+      "old": "In another way, flurry, mental distress, and mental agitation arise: “We have not fulfilled virtue completely.” Flurry, mental distress, and mental agitation arise: “We are not restrained in the 6 faculties; and so on, do not know moderation in eating; and so on, are not constantly devoted to wakefulness; and so on, are not constantly devoted to mindfulness and clear comprehension; and so on, do not cultivate the 4 establishments of mindfulness; and so on, do not cultivate the 4 right efforts; and so on, do not cultivate the 4 bases of psychic power; and so on, do not cultivate the 5 faculties; and so on, do not cultivate the 5 powers; and so on, do not cultivate the 7 factors of enlightenment; and so on, do not cultivate the noble eightfold path; and so on, do not fully understand suffering, do not abandon origin, do not cultivate the path, we have not realized cessation.”",
+      "new": "In another way, flurry, mental distress, and mental agitation arise: “I have not fulfilled virtue completely.” Flurry, mental distress, and mental agitation arise: “I am not restrained in the 6 faculties; and so on, do not know moderation in eating; and so on, are not constantly devoted to wakefulness; and so on, are not constantly devoted to mindfulness and clear comprehension; and so on, do not cultivate the 4 establishments of mindfulness; and so on, do not cultivate the 4 right efforts; and so on, do not cultivate the 4 bases of psychic power; and so on, do not cultivate the 5 faculties; and so on, do not cultivate the 5 powers; and so on, do not cultivate the 7 factors of enlightenment; and so on, do not cultivate the noble eightfold path; and so on, do not fully understand suffering, do not abandon origin, do not cultivate the path, I have not realized cessation.”",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 367,
+      "old": "We will proclaim the liberation through gnosis,",
+      "new": "I will proclaim the liberation through gnosis,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 369,
+      "old": "We shall declare the deliverance through final knowledge that is purified",
+      "new": "I shall declare the deliverance through final knowledge that is purified",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 370,
+      "old": "Because of giving up craving, we call it Nibbāna. (5)",
+      "new": "Because of giving up craving, I call it Nibbāna. (5)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 371,
+      "old": "The word craving in the phrase, because of abandoning craving we call it Nibbāna, refers to form craving, sound craving, odor craving, taste craving, tangible-object craving, and mental-phenomenon craving.",
+      "new": "The word craving in the phrase, because of abandoning craving I call it Nibbāna, refers to form craving, sound craving, odor craving, taste craving, tangible-object craving, and mental-phenomenon craving.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 371,
+      "old": "The phrase, because of abandoning craving we call it Nibbāna, is explained: because of abandoning, that is, because of entering into calm, because of casting off, because of completely settling craving, we therefore call, that is, say, speak, declare, show, explain that it is Nibbāna. In the phrase, because of abandoning craving we call it Nibbāna.",
+      "new": "The phrase, because of abandoning craving I call it Nibbāna, is explained: because of abandoning, that is, because of entering into calm, because of casting off, because of completely settling craving, I therefore call, that is, say, speak, declare, show, explain that it is Nibbāna. In the phrase, because of abandoning craving I call it Nibbāna.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 402,
+      "old": "The Blessed One said, “Bhikkhu, that which we call ‘the world’ is because it must break apart. And what must break apart? That is, the eye indeed must break apart, forms must break apart, eye-consciousness must break apart, eye-contact must break apart. Even pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling (neither painful nor pleasant) that arises with eye-contact as condition must break apart. The ear must break apart, sounds must break apart. The nose must break apart, odors must break apart. The tongue must break apart, tastes must break apart. The body must break apart, tangible objects must break apart. The mind must break apart, mental phenomena must break apart, mind-consciousness must break apart, mind-contact must break apart. Even pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling that arises with mind-contact as condition must break apart. Bhikkhu, that which we call ‘the world’ is because it must break apart; it is like this.”¹",
+      "new": "The Blessed One said, “Bhikkhu, that which I call ‘the world’ is because it must break apart. And what must break apart? That is, the eye indeed must break apart, forms must break apart, eye-consciousness must break apart, eye-contact must break apart. Even pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling (neither painful nor pleasant) that arises with eye-contact as condition must break apart. The ear must break apart, sounds must break apart. The nose must break apart, odors must break apart. The tongue must break apart, tastes must break apart. The body must break apart, tangible objects must break apart. The mind must break apart, mental phenomena must break apart, mind-consciousness must break apart, mind-contact must break apart. Even pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling that arises with mind-contact as condition must break apart. Bhikkhu, that which I call ‘the world’ is because it must break apart; it is like this.”¹",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 411,
+      "old": "Ānanda, because the world is empty of self or of what belongs to self, therefore we say ‘the world is empty.’ Ānanda, what is it that is empty of self or of what belongs to self? Ānanda, the eye is indeed empty of self or of what belongs to self. Sights are empty, and so on. Eye-consciousness is empty, and so on. Eye-contact is empty. Even the experiencing of an object as pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling (neither painful nor pleasant) that arises with eye-contact as condition is empty of self or what belongs to self. The ear is empty, and so on. Sounds are empty, and so on. The nose is empty, and so on. Odors are empty, and so on. The tongue is empty, and so on. Tastes are empty, and so on. The body is empty, and so on. Tangible objects are empty, and so on. The mind is empty, and so on. Mental phenomena are empty, and so on. Mind-consciousness is empty, and so on. Mind-contact is also empty. Even the experiencing of an object as pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling that arises with mind-contact as condition is empty of self or what belongs to self. Ānanda, because the world is empty of self or of what belongs to self, therefore we say “the world is empty.”¹ A person regards the world as empty in this way too.",
+      "new": "Ānanda, because the world is empty of self or of what belongs to self, therefore I say ‘the world is empty.’ Ānanda, what is it that is empty of self or of what belongs to self? Ānanda, the eye is indeed empty of self or of what belongs to self. Sights are empty, and so on. Eye-consciousness is empty, and so on. Eye-contact is empty. Even the experiencing of an object as pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling (neither painful nor pleasant) that arises with eye-contact as condition is empty of self or what belongs to self. The ear is empty, and so on. Sounds are empty, and so on. The nose is empty, and so on. Odors are empty, and so on. The tongue is empty, and so on. Tastes are empty, and so on. The body is empty, and so on. Tangible objects are empty, and so on. The mind is empty, and so on. Mental phenomena are empty, and so on. Mind-consciousness is empty, and so on. Mind-contact is also empty. Even the experiencing of an object as pleasant feeling, painful feeling, or neither-painful-nor-pleasant feeling that arises with mind-contact as condition is empty of self or what belongs to self. Ānanda, because the world is empty of self or of what belongs to self, therefore I say “the world is empty.”¹ A person regards the world as empty in this way too.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 413,
+      "old": "Even as the Blessed One said: Bhikkhus, just as wild deer roaming in minor forests and major forests walk, stand, sit down, lie down with confidence. For what reason is that? Because they do not meet with the deer hunter. In the same way, a bhikkhu, secluded from sensual desires and unskillful qualities, attains and dwells in the first jhāna, which has applied thought and sustained thought, and rapture and pleasure born of seclusion. We call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s vision without a trace.",
+      "new": "Even as the Blessed One said: Bhikkhus, just as wild deer roaming in minor forests and major forests walk, stand, sit down, lie down with confidence. For what reason is that? Because they do not meet with the deer hunter. In the same way, a bhikkhu, secluded from sensual desires and unskillful qualities, attains and dwells in the first jhāna, which has applied thought and sustained thought, and rapture and pleasure born of seclusion. I call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s vision without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 414,
+      "old": "Furthermore, with the stilling of applied thought and sustained thought, a bhikkhu enters and dwells in the second jhāna, which has internal confidence and unification of mind, without applied thought, without sustained thought, with rapture and happiness born of concentration and so on enters and dwells in the third jhāna and so on enters and dwells in the fourth jhāna. Bhikkhus, we call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s eye without a trace.",
+      "new": "Furthermore, with the stilling of applied thought and sustained thought, a bhikkhu enters and dwells in the second jhāna, which has internal confidence and unification of mind, without applied thought, without sustained thought, with rapture and happiness born of concentration and so on enters and dwells in the third jhāna and so on enters and dwells in the fourth jhāna. Bhikkhus, I call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s eye without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 414,
+      "old": "Bhikkhus, with the complete transcending of perceptions of form, with the cessation of perceptions of resistance, and through non-attention to perceptions of diversity in every way, a bhikkhu dwells having attained the base of boundless space, through the attention: “Space is boundless.” We call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s eye without a trace.",
+      "new": "Bhikkhus, with the complete transcending of perceptions of form, with the cessation of perceptions of resistance, and through non-attention to perceptions of diversity in every way, a bhikkhu dwells having attained the base of boundless space, through the attention: “Space is boundless.” I call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s eye without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 414,
+      "old": "Bhikkhus, transcending the base of neither-perception-nor-non-perception in every way, a bhikkhu dwells having attained the cessation of perception and feeling and so on. Through seeing with wisdom, his taints are utterly destroyed. Bhikkhus, we call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s eye without a trace, one who has crossed over craving known as the clinger in the world, who walks, stands, sits, and lies down with confidence. For what reason is that? Because he does not encounter the evil Māra.¹ The summary is that King Death therefore does not see him. For that reason, the Blessed One answered:",
+      "new": "Bhikkhus, transcending the base of neither-perception-nor-non-perception in every way, a bhikkhu dwells having attained the cessation of perception and feeling and so on. Through seeing with wisdom, his taints are utterly destroyed. Bhikkhus, I call this bhikkhu one who has blinded Māra, that is, one who cannot be seen by the evil Māra because he has destroyed Māra’s eye without a trace, one who has crossed over craving known as the clinger in the world, who walks, stands, sits, and lies down with confidence. For what reason is that? Because he does not encounter the evil Māra.¹ The summary is that King Death therefore does not see him. For that reason, the Blessed One answered:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "1. The conceit that: We are superior to them 2. The conceit that: We are equal to them",
+      "new": "1. The conceit that: I am superior to them 2. The conceit that: I am equal to them",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "3. The conceit that: We are inferior to them",
+      "new": "3. The conceit that: I am inferior to them",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "1. Conceit arises that we have obtained a pleasing form",
+      "new": "1. Conceit arises that I have obtained a pleasing form",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "2. Conceit that we have obtained a pleasing sound",
+      "new": "2. Conceit that I have obtained a pleasing sound",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "3. Conceit that we have obtained a pleasing odor",
+      "new": "3. Conceit that I have obtained a pleasing odor",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 494,
+      "old": "Whatever extent of objects made into a boundary, a territory, a portion, a division, is determined and grasped as ours according to the proportion of craving, one grasps as ours to that extent",
+      "new": "Whatever extent of objects made into a boundary, a territory, a portion, a division, is determined and grasped as mine according to the proportion of craving, one grasps as mine to that extent",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 500,
+      "old": "The words we, looking closely at the danger arising from affection, are explained as follows: we, looking closely, that is, seeing, beholding, contemplating, considering, seeing the danger arising from affection, that is, affection through the power of craving and affection through the power of view. In summary, we, looking closely at the danger arising from affection, wander alone like a rhinoceros horn. Because of that, that Paccekabuddha said:",
+      "new": "The words I, looking closely at the danger arising from affection, are explained as follows: I, looking closely, that is, seeing, beholding, contemplating, considering, seeing the danger arising from affection, that is, affection through the power of craving and affection through the power of view. In summary, I, looking closely at the danger arising from affection, wander alone like a rhinoceros horn. Because of that, that Paccekabuddha said:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 500,
+      "old": "We, looking closely at the danger arising from affection,",
+      "new": "I, looking closely at the danger arising from affection,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 507,
+      "old": "as the Blessed One stated: “Bhikkhus, it is like a forest deer wandering through small forests and large forests that walks, stands, lies down, and sleeps with confidence. For what reason is that? Because it has not encountered the deer hunter. In the same way, a bhikkhu, secluded from sensual pleasures and secluded from unskillful dhammas, enters and dwells in the first jhāna, which has applied thought and sustained thought, with rapture and happiness born of seclusion. We call this bhikkhu one who has blinded Māra, that is, one whom the evil-minded Māra cannot see, having destroyed Māra's eye (wisdom eye) without a trace.",
+      "new": "as the Blessed One stated: “Bhikkhus, it is like a forest deer wandering through small forests and large forests that walks, stands, lies down, and sleeps with confidence. For what reason is that? Because it has not encountered the deer hunter. In the same way, a bhikkhu, secluded from sensual pleasures and secluded from unskillful dhammas, enters and dwells in the first jhāna, which has applied thought and sustained thought, with rapture and happiness born of seclusion. I call this bhikkhu one who has blinded Māra, that is, one whom the evil-minded Māra cannot see, having destroyed Māra's eye (wisdom eye) without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 507,
+      "old": "Furthermore, with the stilling of applied thought and sustained thought, a bhikkhu enters and dwells in the second jhāna, which has internal confidence and singleness of mind, without applied thought, without sustained thought, with rapture and happiness born of concentration. We call this bhikkhu one who has blinded Māra, that is, one whom the evil-minded Māra cannot see, having destroyed Māra's eye without a trace.",
+      "new": "Furthermore, with the stilling of applied thought and sustained thought, a bhikkhu enters and dwells in the second jhāna, which has internal confidence and singleness of mind, without applied thought, without sustained thought, with rapture and happiness born of concentration. I call this bhikkhu one who has blinded Māra, that is, one whom the evil-minded Māra cannot see, having destroyed Māra's eye without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 508,
+      "old": "In another way, with the fading away of rapture, a bhikkhu has equanimity, mindfulness, and clear comprehension, and experiences bodily happiness, attaining and dwelling in the third jhāna, of which the noble ones say: “He has equanimity, is mindful, and dwells happily.” We call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace.",
+      "new": "In another way, with the fading away of rapture, a bhikkhu has equanimity, mindfulness, and clear comprehension, and experiences bodily happiness, attaining and dwelling in the third jhāna, of which the noble ones say: “He has equanimity, is mindful, and dwells happily.” I call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 508,
+      "old": "In another way, with the abandoning of pleasure and pain, and with the previous disappearance of joy and mental pain, a bhikkhu attains and dwells in the fourth jhāna, which has neither pain nor pleasure, and has purity of mindfulness due to equanimity. We call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace.",
+      "new": "In another way, with the abandoning of pleasure and pain, and with the previous disappearance of joy and mental pain, a bhikkhu attains and dwells in the fourth jhāna, which has neither pain nor pleasure, and has purity of mindfulness due to equanimity. I call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 508,
+      "old": "In another way, through transcending perceptions of form in every way, with the cessation of perceptions of resistance, not paying attention to perceptions of diversity, a bhikkhu attains and dwells in the base of infinite space jhāna, with the attention that “space is infinite.” We call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace.",
+      "new": "In another way, through transcending perceptions of form in every way, with the cessation of perceptions of resistance, not paying attention to perceptions of diversity, a bhikkhu attains and dwells in the base of infinite space jhāna, with the attention that “space is infinite.” I call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 508,
+      "old": "Bhikkhus, through transcending the base of neither-perception-nor-non-perception jhāna in every way, a bhikkhu attains and dwells in the cessation of perception and feeling, and so on; having seen with wisdom, his taints are completely eradicated. Bhikkhus, we call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace, one who has crossed over craving known as the entangler in the world; he walks, stands, sits with confidence,",
+      "new": "Bhikkhus, through transcending the base of neither-perception-nor-non-perception jhāna in every way, a bhikkhu attains and dwells in the cessation of perception and feeling, and so on; having seen with wisdom, his taints are completely eradicated. Bhikkhus, I call this bhikkhu one who has blinded Māra, that is, one whom the Evil Māra cannot see because he has destroyed Māra’s vision without a trace, one who has crossed over craving known as the entangler in the world; he walks, stands, sits with confidence,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 518,
+      "old": "That is, evil, unskillful qualities, accompanied by dispersed thoughts and conducive to fetters, arise for a bhikkhu in this Dhamma and Vinaya from seeing a sight with the eye. Those evil, unskillful qualities reside and disperse within that bhikkhu. Therefore, we call that bhikkhu one who has a resident pupil. Those evil, unskillful qualities surge up and overwhelm that bhikkhu. Therefore, we call that bhikkhu “one who has a teacher.”",
+      "new": "That is, evil, unskillful qualities, accompanied by dispersed thoughts and conducive to fetters, arise for a bhikkhu in this Dhamma and Vinaya from seeing a sight with the eye. Those evil, unskillful qualities reside and disperse within that bhikkhu. Therefore, I call that bhikkhu one who has a resident pupil. Those evil, unskillful qualities surge up and overwhelm that bhikkhu. Therefore, I call that bhikkhu “one who has a teacher.”",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 518,
+      "old": "In another way, evil, unskillful qualities, accompanied by dispersed thoughts and conducive to fetters, arise for a bhikkhu from hearing a sound with the ear, and so on, from smelling an odor with the nose, and so on, from tasting a flavor with the tongue, and so on, from receiving a tactile sensation with the body, and so on, from cognizing a mental phenomenon with the mind. Those evil, unskillful qualities reside and disperse within that bhikkhu. Therefore, we call that bhikkhu “one who has a resident pupil.” Those evil, unskillful qualities",
+      "new": "In another way, evil, unskillful qualities, accompanied by dispersed thoughts and conducive to fetters, arise for a bhikkhu from hearing a sound with the ear, and so on, from smelling an odor with the nose, and so on, from tasting a flavor with the tongue, and so on, from receiving a tactile sensation with the body, and so on, from cognizing a mental phenomenon with the mind. Those evil, unskillful qualities reside and disperse within that bhikkhu. Therefore, I call that bhikkhu “one who has a resident pupil.” Those evil, unskillful qualities",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 519,
+      "old": "overflows and overwhelms that bhikkhu.¹ Therefore, we call that bhikkhu ‘one who has a teacher.’ A bhikkhu who has a pupil, who has a teacher, lives in suffering, not at ease. Thus, that which is called danger, because it is an unskillful mental quality residing in one's individual existence, is like this.",
+      "new": "overflows and overwhelms that bhikkhu.¹ Therefore, I call that bhikkhu ‘one who has a teacher.’ A bhikkhu who has a pupil, who has a teacher, lives in suffering, not at ease. Thus, that which is called danger, because it is an unskillful mental quality residing in one's individual existence, is like this.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 528,
+      "old": "The word Truly in the statement Truly, we praise the attainment of companions is a statement with a single implication, is a statement without doubt, is a statement without perplexity, is a statement that is not of two implications, is a statement that is not of two kinds, is a precise statement, is a statement without fault, is a statement without mistake. The word Truly is a definitely established statement.",
+      "new": "The word Truly in the statement Truly, I praise the attainment of companions is a statement with a single implication, is a statement without doubt, is a statement without perplexity, is a statement that is not of two implications, is a statement that is not of two kinds, is a precise statement, is a statement without fault, is a statement without mistake. The word Truly is a definitely established statement.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 528,
+      "old": "The words Truly, we praise the attainment of companions are explained: we praise, that is, applaud, extol, laud the virtues of the attainment of companions. Thus it is said: Truly, we praise the attainment of companions.",
+      "new": "The words Truly, I praise the attainment of companions are explained: I praise, that is, applaud, extol, laud the virtues of the attainment of companions. Thus it is said: Truly, I praise the attainment of companions.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 530,
+      "old": "Indeed, we praise the achievement of companionship.",
+      "new": "Indeed, I praise the achievement of companionship.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 531,
+      "old": "or connection with a companion might occur to us.",
+      "new": "or connection with a companion might occur to me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 531,
+      "old": "We, contemplating this danger in the future,",
+      "new": "I, contemplating this danger in the future,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 531,
+      "old": "The words In this manner ... with a companion might occur to us, the explanation is: There is craving as a companion, and there is an individual as a companion.",
+      "new": "The words In this manner ... with a companion might occur to me, the explanation is: There is craving as a companion, and there is an individual as a companion.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 532,
+      "old": "or being the fourth of three persons, speaks much idle talk in that place, namely, talk of kings, talk of thieves, talk of chief ministers, talk of armies, talk of perils, talk of battles, talk of food, talk of drink, talk of cloth, talk of bedding, talk of garlands, talk of perfumes, talk of relatives, talk of vehicles, talk of villages, talk of market towns, talk of cities, talk of countrysides, talk of women, talk of men, talk of champions, talk of streets, talk of landing places, talk of the departed, miscellaneous talk, talk of the world, talk of the sea, talk of prosperity and decline, of such and such kinds. A person being a second companion is like this. In brief: in this manner ... with a companion should exist for us.",
+      "new": "or being the fourth of three persons, speaks much idle talk in that place, namely, talk of kings, talk of thieves, talk of chief ministers, talk of armies, talk of perils, talk of battles, talk of food, talk of drink, talk of cloth, talk of bedding, talk of garlands, talk of perfumes, talk of relatives, talk of vehicles, talk of villages, talk of market towns, talk of cities, talk of countrysides, talk of women, talk of men, talk of champions, talk of streets, talk of landing places, talk of the departed, miscellaneous talk, talk of the world, talk of the sea, talk of prosperity and decline, of such and such kinds. A person being a second companion is like this. In brief: in this manner ... with a companion should exist for me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 532,
+      "old": "The word \"peril\" in the words \"we, seeing this peril further on,\" means peril of birth, peril of aging, peril of sickness, peril of death, peril of kings, peril of thieves, peril of fire, peril of water, peril of self-reproach, peril of reproach by others, peril of punishment, peril of a bad destination, peril of waves, peril of crocodiles, peril of whirlpools, peril of sharks³, peril of livelihood, peril of disrepute, peril of stage fright before an assembly, peril of death, frightening cause, terror, goosebumps, trembling of the heart, alarm.",
+      "new": "The word \"peril\" in the words \"I, seeing this peril further on,\" means peril of birth, peril of aging, peril of sickness, peril of death, peril of kings, peril of thieves, peril of fire, peril of water, peril of self-reproach, peril of reproach by others, peril of punishment, peril of a bad destination, peril of waves, peril of crocodiles, peril of whirlpools, peril of sharks³, peril of livelihood, peril of disrepute, peril of stage fright before an assembly, peril of death, frightening cause, terror, goosebumps, trembling of the heart, alarm.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 532,
+      "old": "The words \"we, seeing this peril further on,\" the explanation is: a person when contemplating, that is, seeing, viewing, scrutinizing, seeing with consideration this peril further on. In brief: we, seeing this peril further on, therefore live alone like the horn of a rhinoceros. For that reason, that Paccekabuddha said:",
+      "new": "The words \"I, seeing this peril further on,\" the explanation is: a person when contemplating, that is, seeing, viewing, scrutinizing, seeing with consideration this peril further on. In brief: I, seeing this peril further on, therefore live alone like the horn of a rhinoceros. For that reason, that Paccekabuddha said:",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 534,
+      "old": "Bhikkhus, these are the 5 strands of sensual pleasure. Bhikkhus, whatever pleasure and joy arise dependent on those 5 strands of sensual pleasure, this joy is called the strand of sensual pleasure that is pleasure born of sexual intercourse, the pleasure of an ordinary person, not the pleasure of a noble one. We say: “One should not cultivate it, should not associate with it, should not develop it, should not make much of it; one should fear this kind of pleasure.”¹ In brief: because sensual pleasures are beautiful, delightful,",
+      "new": "Bhikkhus, these are the 5 strands of sensual pleasure. Bhikkhus, whatever pleasure and joy arise dependent on those 5 strands of sensual pleasure, this joy is called the strand of sensual pleasure that is pleasure born of sexual intercourse, the pleasure of an ordinary person, not the pleasure of a noble one. I say: “One should not cultivate it, should not associate with it, should not develop it, should not make much of it; one should fear this kind of pleasure.”¹ In brief: because sensual pleasures are beautiful, delightful,",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 535,
+      "old": "If, while that clansman is striving, persevering, and making effort in this way, those possessions are accomplished, he instead experiences suffering and mental pain caused by guarding those possessions, thinking, \"How might kings not confiscate our possessions? How might thieves not steal them? How might fire not burn them? How might water not sweep them away? How might unloved heirs not seize them?\" While that clansman is thus guarding and protecting, whether kings confiscate those possessions, thieves plunder them, fire burns them, water sweeps them away, or unloved heirs seize them, he grieves, and so on, falling into bewilderment, saying, \"Whatever was once ours, even that is no longer ours.\" Bhikkhus, this too is called a drawback of sensual pleasures, a mass of suffering visible here and now, having sensual pleasures as cause, having sensual pleasures as source, having sensual pleasures as originating cause, arising precisely because of sensual pleasures.",
+      "new": "If, while that clansman is striving, persevering, and making effort in this way, those possessions are accomplished, he instead experiences suffering and mental pain caused by guarding those possessions, thinking, \"How might kings not confiscate my possessions? How might thieves not steal them? How might fire not burn them? How might water not sweep them away? How might unloved heirs not seize them?\" While that clansman is thus guarding and protecting, whether kings confiscate those possessions, thieves plunder them, fire burns them, water sweeps them away, or unloved heirs seize them, he grieves, and so on, falling into bewilderment, saying, \"Whatever was once mine, even that is no longer mine.\" Bhikkhus, this too is called a drawback of sensual pleasures, a mass of suffering visible here and now, having sensual pleasures as cause, having sensual pleasures as source, having sensual pleasures as originating cause, arising precisely because of sensual pleasures.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 565,
+      "old": "That is, some bhikkhu in this Dhamma and the Vinaya does not have roving eyes; that is, he is not possessed of having roving eyes with the thought: “A form that we have not yet watched, we should watch; a form that we have already watched, we should pass right by”; thus he does not take trouble to wander long or to wander without a definite purpose from one monastery to another monastery, from one park to another park",
+      "new": "That is, some bhikkhu in this Dhamma and the Vinaya does not have roving eyes; that is, he is not possessed of having roving eyes with the thought: “A form that I have not yet watched, I should watch; a form that I have already watched, I should pass right by”; thus he does not take trouble to wander long or to wander without a definite purpose from one monastery to another monastery, from one park to another park",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 573,
+      "old": "Having obtained whatever tastes, they do not delight in those respective tastes, but continue to seek other tastes further, being lustful, delighted, infatuated, intoxicated, obsessed, clinging, tied, and bound to agreeable tastes. This craving for tastes has been eradicated completely by that Paccekabuddha, cut off at the root, made like an uprooted palmyra palm, reduced to a site only, made non-existent, incapable of arising further. Therefore, that Paccekabuddha, having reflected properly, eats food not for fun, not for intoxication, not for adornment, not for beautification, but eats merely for the endurance of this body, for this body to proceed, for the subsiding of distress, solely for assisting the celibate life, with the mental advertence: \"I will put an end to old feeling and not allow new feeling to arise; the proceeding of our life, blamelessness, and living comfortably will be by this means.\"",
+      "new": "Having obtained whatever tastes, they do not delight in those respective tastes, but continue to seek other tastes further, being lustful, delighted, infatuated, intoxicated, obsessed, clinging, tied, and bound to agreeable tastes. This craving for tastes has been eradicated completely by that Paccekabuddha, cut off at the root, made like an uprooted palmyra palm, reduced to a site only, made non-existent, incapable of arising further. Therefore, that Paccekabuddha, having reflected properly, eats food not for fun, not for intoxication, not for adornment, not for beautification, but eats merely for the endurance of this body, for this body to proceed, for the subsiding of distress, solely for assisting the celibate life, with the mental advertence: \"I will put an end to old feeling and not allow new feeling to arise; the proceeding of my life, blamelessness, and living comfortably will be by this means.\"",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 573,
+      "old": "Just as someone applies an ointment to a wound merely to grow tissue, a wagon driver lubricates an axle merely to transport a burden, or parents eat food made of their child’s flesh merely to get out past a wilderness, so too that Paccekabuddha, having reflected properly, eats food not for fun, not for intoxication, not for adornment, not for beautification, but eats merely for the endurance of this body, for this body to proceed, for the subsiding of distress, merely for assisting the celibate life, with the mental advertence: \"I will put an end to old feeling and not allow new feeling to arise; the proceeding of our life, blamelessness, and living comfortably will be by this means,\"¹ being one who abstains, refrains, desists, has stepped out, slipped away, become released, unconnected with craving for tastes, living with a mind that is free (from defilement). So it is said: not producing delight in tastes.",
+      "new": "Just as someone applies an ointment to a wound merely to grow tissue, a wagon driver lubricates an axle merely to transport a burden, or parents eat food made of their child’s flesh merely to get out past a wilderness, so too that Paccekabuddha, having reflected properly, eats food not for fun, not for intoxication, not for adornment, not for beautification, but eats merely for the endurance of this body, for this body to proceed, for the subsiding of distress, merely for assisting the celibate life, with the mental advertence: \"I will put an end to old feeling and not allow new feeling to arise; the proceeding of my life, blamelessness, and living comfortably will be by this means,\"¹ being one who abstains, refrains, desists, has stepped out, slipped away, become released, unconnected with craving for tastes, living with a mind that is free (from defilement). So it is said: not producing delight in tastes.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 574,
+      "old": "We call that person who does not have to support others, who knows himself, can train himself, is established in the essential Dhamma, has destroyed the taints, and is without defect, a brahmin.¹",
+      "new": "I call that person who does not have to support others, who knows himself, can train himself, is established in the essential Dhamma, has destroyed the taints, and is without defect, a brahmin.¹",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 581,
+      "old": "The Paccekabuddha upholds his mind resolutely: “We will bring, well bring, attain, touch, realize the noble dhamma this noon... this evening... before the meal... after the meal... the first watch... the middle watch... the last watch... the waning moon... the waxing moon... the rainy season... the cold season... the hot season... the first period of life... the middle period of life... this last period of life.” In this way too, it is called having an unsluggish mind, not behaving lazily.",
+      "new": "The Paccekabuddha upholds his mind resolutely: “I will bring, well bring, attain, touch, realize the noble dhamma this noon... this evening... before the meal... after the meal... the first watch... the middle watch... the last watch... the waning moon... the waxing moon... the rainy season... the cold season... the hot season... the first period of life... the middle period of life... this last period of life.” In this way too, it is called having an unsluggish mind, not behaving lazily.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 607,
+      "old": "Grasping as ours 2",
+      "new": "Grasping as mine 2",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา on a page whose Thai has no plural marker (ทั้งหลาย after เรา, พวกเรา, ทั้งสอง …)",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\", \"us\" or \"our\""
+    },
+    {
+      "pdf_page": 11,
+      "old": "Etamme puṭṭho pabhrūhīti etamneti : yaṁ pucchāmi yaṁ yācāmi yaṁ ajjhesāmi yaṁ pasādemi. Puṭṭhoti pucchito yācito ajjhesito pasādito. Pabhrūhīti bhrūhi ācikkhāhi desehi paññapehi paṭṭhapehi vivarāhi vibhajāhi uttānīkarohi pakāsehīti etamme puṭṭho pabhrūhi. (5/34)",
+      "new": "Etamme puṭṭho pabrūhīti etamneti : yaṁ pucchāmi yaṁ yācāmi yaṁ ajjhesāmi yaṁ pasādemi. Puṭṭhoti pucchito yācito ajjhesito pasādito. Pabrūhīti brūhi ācikkhāhi desehi paññapehi paṭṭhapehi vivarāhi vibhajāhi uttānīkarohi pakāsehīti etamme puṭṭho pabrūhi. (5/34)",
+      "defect": "A Pali spelling with an extra h",
+      "thai_evidence": "ปพฺรูหีติ / พฺรูหิ",
+      "basis": "the quoted word is pabrūhi, brūhi"
+    },
+    {
+      "pdf_page": 148,
+      "old": "birth ceases, and so on;\nwith the cessation of birth",
+      "new": "birth ceases;\nwith the cessation of birth",
+      "defect": "\"and so on\" added where the Thai has none",
+      "thai_evidence": "เพราะภพดับ ชาติจึงดับ (no ฯลฯ)",
+      "basis": "the Thai row ends without ฯลฯ"
+    }
+  ]
+}

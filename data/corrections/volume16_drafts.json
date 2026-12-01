@@ -1,0 +1,533 @@
+{
+  "note": "Reviewed wording harmonisations in Volume 16 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 18,
+      "old": "pend on mentality-materiality; mental",
+      "new": "pend on name-and-form; mental",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "สฬายตนะอาศัยนามรูป นามรูปอาศัยวิญญาณ",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 18,
+      "old": "iality; mentality-materiality depends",
+      "new": "iality; name-and-form depends",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "สฬายตนะอาศัยนามรูป นามรูปอาศัยวิญญาณ",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 34,
+      "old": "mentality-materiality",
+      "new": "name-and-form",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "สฬายตนสูตร นามรูปสูตร วิญญาณสูตร และสังขารสูตร แต่ละสูตรมีเนื้อหา",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 105,
+      "old": "Dependent Arising",
+      "new": "Dependent Origination",
+      "defect": "Inconsistent rendering of ปฏิจจสมุปบาท",
+      "thai_evidence": "ว่าด้วยปฏิจจสมุปบาท",
+      "basis": "dependent origination is the rendering on 100 other places in the volume"
+    },
+    {
+      "pdf_page": 105,
+      "old": "dependent arising",
+      "new": "dependent origination",
+      "defect": "Inconsistent rendering of ปฏิจจสมุปบาท",
+      "thai_evidence": "ว่าด้วยปฏิจจสมุปบาท",
+      "basis": "dependent origination is the rendering on 100 other places in the volume"
+    },
+    {
+      "pdf_page": 127,
+      "old": "the six sense bases ... mentality-materiality ... consciousness ...\nT",
+      "new": "the six sense bases ... name-and-form ... consciousness ...\nT",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "ไม่รู้ชัดภพ ... อุปาทาน ... ตัณหา ... เวทนา ... ผัสสะ ... สฬายตนะ ... นามรูป",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 127,
+      "old": "the six sense bases ... mentality-materiality ... consciousness ...\n\n",
+      "new": "the six sense bases ... name-and-form ... consciousness ...\n\n",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "ไม่รู้ชัดภพ ... อุปาทาน ... ตัณหา ... เวทนา ... ผัสสะ ... สฬายตนะ ... นามรูป",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 136,
+      "old": "xternal mentality-materiality¹ in thi",
+      "new": "xternal name-and-form¹ in thi",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "เกิดขึ้นแล้วอย่างนี้ กายและนามรูปภายนอกนี้๑ มีอยู่ทั้ง ๒ ส่วนอย่างนี้ เพราะ",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 136,
+      "old": "xternal mentality-materiality in this",
+      "new": "xternal name-and-form in this",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "เกิดขึ้นแล้วอย่างนี้ กายและนามรูปภายนอกนี้๑ มีอยู่ทั้ง ๒ ส่วนอย่างนี้ เพราะ",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 136,
+      "old": "xternal mentality-materiality here me",
+      "new": "xternal name-and-form here me",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "เกิดขึ้นแล้วอย่างนี้ กายและนามรูปภายนอกนี้๑ มีอยู่ทั้ง ๒ ส่วนอย่างนี้ เพราะ",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 178,
+      "old": "t: with mentality-materiality as cond",
+      "new": "t: with name-and-form as cond",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "๕๐. ความรู้ว่า เพราะนามรูปเป็นปัจจัย สฬายตนะจึงมี ... (๕๑-๕๖)",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 178,
+      "old": "dition, mentality-materiality comes t",
+      "new": "dition, name-and-form comes t",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "๕๐. ความรู้ว่า เพราะนามรูปเป็นปัจจัย สฬายตนะจึงมี ... (๕๑-๕๖)",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 202,
+      "old": "educated noble disciple",
+      "new": "instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "โดยที่แท้ อริสาวกผู้ได้สดับ จึงมีญาณหยั่งรู้ในเรื่องนี้ โดยไม่ต้องเชื่อผู้อื่นว่า",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 204,
+      "old": "mentality-materiality",
+      "new": "name-and-form",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "นามรูปนี้มีอะไรเป็นเหตุ ...",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 243,
+      "old": "tion of mentality-materiality, the si",
+      "new": "tion of name-and-form, the si",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "... ‘เพราะนามรูปดับ สฬายตนะจึงดับ’ ... 'เพราะวิญญาณดับ นามรูปจึงดับ’ ...",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 243,
+      "old": "usness, mentality-materiality ceases’",
+      "new": "usness, name-and-form ceases’",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "... ‘เพราะนามรูปดับ สฬายตนะจึงดับ’ ... 'เพราะวิญญาณดับ นามรูปจึงดับ’ ...",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 287,
+      "old": " fever. A learned noble disciple, when s",
+      "new": " fever. An instructed noble disciple, when s",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ปุถุชนผู้ไม่ได้สดับ เมื่อแสวงหาวิหิงสาปริเยสนา ย่อมปฏิบัติผิด ๓ ทาง คือ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 287,
+      "old": "eeking.\nA learned noble disciple, when s",
+      "new": "eeking.\nAn instructed noble disciple, when s",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ปุถุชนผู้ไม่ได้สดับ เมื่อแสวงหาวิหิงสาปริเยสนา ย่อมปฏิบัติผิด ๓ ทาง คือ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 394,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ ฯลฯ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 395,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม่ในรูป ย่อม",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 396,
+      "old": "\n\n“Rāhula, seeing thus, an educated noble disciple becomes disenchanted ev",
+      "new": "\n\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted ev",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุวิญญาณ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 396,
+      "old": "”\n“Rāhula, seeing thus, an educated noble disciple becomes disenchanted ev",
+      "new": "”\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted ev",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุวิญญาณ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 397,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม่ในจักขุสัมผัสสชา-",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 398,
+      "old": "nt, Blessed One.”\n“Rāhula, seeing thus, an educated noble disciple becomes disenchanted even with percepti",
+      "new": "nt, Blessed One.”\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted even with percepti",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูปสัญญา ฯลฯ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 398,
+      "old": "nt, Blessed One.”\n“Rāhula, seeing thus, an educated noble disciple becomes disenchanted even with volition",
+      "new": "nt, Blessed One.”\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted even with volition",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูปสัญญา ฯลฯ",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 399,
+      "old": "ermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, an educated noble disciple seeing thus becomes disenchanted even with crav",
+      "new": "ermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, an instructed noble disciple seeing thus becomes disenchanted even with crav",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูปตัณหา",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 399,
+      "old": "ermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, an educated noble disciple seeing thus becomes disenchanted even with the ",
+      "new": "ermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, an instructed noble disciple seeing thus becomes disenchanted even with the ",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูปตัณหา",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 400,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ราหุล อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูป ฯลฯ ย่อม",
+      "basis": "the volume's other pages and Volumes 12–14 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 18,
+      "old": "mentality-materiality depends on consciousness",
+      "new": "name-and-form depends on consciousness",
+      "defect": "Inconsistent rendering of นามรูป",
+      "thai_evidence": "นามรูป",
+      "basis": "name-and-form is the volume's own rendering in 183 places and in the Nāmarūpasutta title"
+    },
+    {
+      "pdf_page": 458,
+      "old": "Nipphidā",
+      "new": "Nibbidā",
+      "defect": "Misspelled Pali word",
+      "thai_evidence": "นิพพิทา",
+      "basis": "นิพพิทา is nibbidā (disenchantment), as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 16,
+      "old": "Bālapanditasutta",
+      "new": "Bālapaṇḍitasutta",
+      "defect": "Sutta name missing its retroflex marks",
+      "thai_evidence": "๙. พาลปัณทิตสูตร",
+      "basis": "ณ and ฑ are printed in the Thai name (Bālapaṇḍita). Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 53,
+      "old": "hantment, dispassion, cessation, awakening, or to Ni",
+      "new": "hantment, dispassion, tranquillity, awakening, or to Ni",
+      "defect": "สงบระงับ (calming) rendered as cessation, which is ดับ",
+      "thai_evidence": "ไม่เป็นไปเพื่อความเบื่อหน่าย คลายกำหนัด สงบระงับ ตรัสรู้ และเพื่อนิพพาน",
+      "basis": "the Thai names สงบระงับ, not ดับ; the volume renders it tranquil elsewhere. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 53,
+      "old": "hantment, dispassion, cessation, awakening, and to N",
+      "new": "hantment, dispassion, tranquillity, awakening, and to N",
+      "defect": "สงบระงับ (calming) rendered as cessation, which is ดับ",
+      "thai_evidence": "ไม่เป็นไปเพื่อความเบื่อหน่าย คลายกำหนัด สงบระงับ ตรัสรู้ และเพื่อนิพพาน",
+      "basis": "the Thai names สงบระงับ, not ดับ; the volume renders it tranquil elsewhere. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 377,
+      "old": "4. Sigālasutta",
+      "new": "8. Sigālasutta",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. สิคาลสูตร (the digit ๘ is read ๔ by the scan)",
+      "basis": "the list runs 1 to 7, then this item, then 9 and 10. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 37,
+      "old": "tactile element",
+      "new": "tangible element",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. ฆานธาตุ คันธธาตุ ฆานวิญญาณธาตุ",
+      "basis": "โผฏฐัพพธาตุ, the element of tangible objects. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 38,
+      "old": "tactile element",
+      "new": "tangible element",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพธาตุ ธัมมธาตุ",
+      "basis": "โผฏฐัพพธาตุ, the element of tangible objects. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 109,
+      "old": "tangibles (craving for tangibles",
+      "new": "tangible objects (craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. คันธตัณหา (ความทะยานอยากได้กลิ่น)",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 133,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "เจ้าถึงอยู่ในปัจจุบัน รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 168,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’ เมื่อข้าพระองค์",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 170,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’ ข้าพระองค์ถูก",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 194,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เพราะอาศัยโสตะและเสียง ... เพราะอาศัยฆานะและกลิ่น ... เพราะอาศัย",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 205,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 220,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 223,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 236,
+      "old": "smell, and taste, but that cup is mixed with poison. At that time, a man comes walking, overcome by the sweltering heat, exhausted, fatigued, and thirsty. People therefore say to him: ‘Young man, this bronze cup containing liquor, possessing color, smell, and taste, is for you. But it is mixed with poison. If you wish, drink it. For when drinking, that liquor will pervade with its color, smell, and taste",
+      "new": "odor, and taste, but that cup is mixed with poison. At that time, a man comes walking, overcome by the sweltering heat, exhausted, fatigued, and thirsty. People therefore say to him: ‘Young man, this bronze cup containing liquor, possessing color, odor, and taste, is for you. But it is mixed with poison. If you wish, drink it. For when drinking, that liquor will pervade with its color, odor, and taste",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "เปรียบเหมือนขันสำริดใส่สุราสมบูรณ์ด้วยสี กลิ่นและรส แต่ขันใบนั้นเจือยาพิษ",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 237,
+      "old": "smell, and taste, but that bowl was mixed with poison. At that time, a man, having walked through sweltering heat, exhausted, weary, and thirsty, would arrive. People would then say to him: ‘Young man, this bronze bowl containing liquor, complete with color, smell, and taste, is for you, but it is mixed with poison. If you wish, drink it, because when you drink that liquor, it will suffuse you with its color, smell, and taste",
+      "new": "odor, and taste, but that bowl was mixed with poison. At that time, a man, having walked through sweltering heat, exhausted, weary, and thirsty, would arrive. People would then say to him: ‘Young man, this bronze bowl containing liquor, complete with color, odor, and taste, is for you, but it is mixed with poison. If you wish, drink it, because when you drink that liquor, it will suffuse you with its color, odor, and taste",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "เปรียบเหมือนขันสำริดใส่สุราสมบูรณ์ด้วยสี กลิ่น และรส แต่ขันใบนั้นเจือ",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 249,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า 'ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 254,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘หลุดพ้นแล้ว’ รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 274,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "กายธาตุ (ธาตุคือกายปสาท) โผฏฐัพพธาตุ (ธาตุคือโผฏฐัพพารมณ์) กาย-",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 277,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คือ รูปธาตุ สัททธาตุ คันธธาตุ รสธาตุ โผฏฐัพพธาตุ ธัมมธาตุ",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 394,
+      "old": "nothing further to be done for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ย่อมเบื่อหน่ายแม้ในโสตะ ย่อมเบื่อหน่ายแม่ในฆานะ ย่อมเบื่อหน่ายแม่ในชิวหา",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 395,
+      "old": "odours ... tastes ... tactile objects ... mental phenomena permanent or impermanent?”\n“Impermanent, Blessed One.” ...\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted even with form, becomes disenchanted even with sounds, becomes disenchanted even with odours, becomes disenchanted even with tastes, becomes disenchanted even with tactile objects",
+      "new": "odors ... tastes ... tangible objects ... mental phenomena permanent or impermanent?”\n“Impermanent, Blessed One.” ...\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted even with form, becomes disenchanted even with sounds, becomes disenchanted even with odors, becomes disenchanted even with tastes, becomes disenchanted even with tangible objects",
+      "defect": "British spelling odour in an American-spelling book; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "“เลียง ... กลิ่น ... รส ... โผฎฐัพพะ ... ธรรมารมณ์ เที่ยงหรือไม่เที่ยง”",
+      "basis": "one wording, tangible objects, is used in every volume; the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 397,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "‘‘โสตสัมผัสสชาเวทนา (เวทนาที่เกิดแต่โสตสัมผัส) ... ฆานสัมผัสสชาเวทนา",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 398,
+      "old": "perception of smells ... becomes disenchanted even with perception of tastes ... becomes disenchanted even with perception of tangibles ... becomes disenchanted even with perception of mental phenomena and so on clearly knows that” ...\nThe sixth Sutta on Perception is finished.\n\n7. Sañcetanāsutta\nOn Volition\n[194]\nThe Blessed One was staying ... in the territory of Sāvatthī ...\n“Rāhula, what do you think about this matter? Is volition regarding forms (intention toward forms) permanent or impermanent?”\n“Impermanent, Blessed One” and so on\n“Is volition regarding sounds (intention toward sounds) ... volition regarding smells (intention toward smells) ... volition regarding tastes (intention toward tastes) ... volition regarding tangibles (intention toward tangibles) ... volition regarding mental phenomena (intention toward mental phenomena) permanent or impermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted even with volition regarding forms and so on becomes disenchanted even with volition regarding sounds ... becomes disenchanted even with volition regarding smells ... becomes disenchanted even with volition regarding tastes ... becomes disenchanted even with volition regarding tangibles",
+      "new": "perception of odors ... becomes disenchanted even with perception of tastes ... becomes disenchanted even with perception of tangible objects ... becomes disenchanted even with perception of mental phenomena and so on clearly knows that” ...\nThe sixth Sutta on Perception is finished.\n\n7. Sañcetanāsutta\nOn Volition\n[194]\nThe Blessed One was staying ... in the territory of Sāvatthī ...\n“Rāhula, what do you think about this matter? Is volition regarding forms (intention toward forms) permanent or impermanent?”\n“Impermanent, Blessed One” and so on\n“Is volition regarding sounds (intention toward sounds) ... volition regarding odors (intention toward smells) ... volition regarding tastes (intention toward tastes) ... volition regarding tangible objects (intention toward tangible objects) ... volition regarding mental phenomena (intention toward mental phenomena) permanent or impermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, seeing thus, an instructed noble disciple becomes disenchanted even with volition regarding forms and so on becomes disenchanted even with volition regarding sounds ... becomes disenchanted even with volition regarding odors ... becomes disenchanted even with volition regarding tastes ... becomes disenchanted even with volition regarding tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "แม้ในรสสัญญา ... ย่อมเบื่อหน่ายแม้ในโผฏฐัพพสัญญา ... ย่อมเบื่อหน่ายแม้ใน",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 399,
+      "old": "tangibles ... craving for mind-objects permanent or impermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, an instructed noble disciple seeing thus becomes disenchanted even with craving for visible forms, and so on, becomes disenchanted even with craving for sounds ... becomes disenchanted even with craving for smells ... becomes disenchanted even with craving for tastes ... becomes disenchanted even with craving for tangibles",
+      "new": "tangible objects ... craving for mind-objects permanent or impermanent?”\n“Impermanent, Blessed One.”\n“Rāhula, an instructed noble disciple seeing thus becomes disenchanted even with craving for visible forms, and so on, becomes disenchanted even with craving for sounds ... becomes disenchanted even with craving for smells ... becomes disenchanted even with craving for tastes ... becomes disenchanted even with craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "“สัททตัณหา ... คันธตัณหา ... รสตัณหา ... โผฏฐัพพตัณหา ... ธัมมตัณหา",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 400,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 402,
+      "old": "nothing further for the sake of this state.’”\n\n[All 10 suttas should be abbreviated like this.]\n\nThe first, the Cakkhu Sutta, is finished.\n\n2–10. Rūpādisuttanavaka\nOn the Nine Suttas Beginning with the Rūpa Sutta\n\nThe Blessed One was staying ... near Sāvatthī ...\n\n[199]\n“Rāhula, what do you think about that matter, is form permanent or impermanent?”\n“Impermanent, Blessed One.” and so on\n“Sound ... smell",
+      "new": "no other task for the sake of this state anymore.’”\n\n[All 10 suttas should be abbreviated like this.]\n\nThe first, the Cakkhu Sutta, is finished.\n\n2–10. Rūpādisuttanavaka\nOn the Nine Suttas Beginning with the Rūpa Sutta\n\nThe Blessed One was staying ... near Sāvatthī ...\n\n[199]\n“Rāhula, what do you think about that matter, is form permanent or impermanent?”\n“Impermanent, Blessed One.” and so on\n“Sound ... odor",
+      "defect": "The closing formula is worded several ways across the volumes; The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "ย่อมเบื่อหน่ายแม้ในโสตะ ... ย่อมเบื่อหน่ายแม้ในฆานะ ... ย่อมเบื่อหน่ายแม้ในชิวหา",
+      "basis": "odors is the form used in most places; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 450,
+      "old": "Odour",
+      "new": "Odor",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "ฆานธาตุ",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 274,
+      "old": "tactile-object-base",
+      "new": "tangible-object-base",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก สังยุตตนิกาย นิทานวรรค",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 38,
+      "old": "ises dependent on form fever.\n4. Noperiyesanānānattasutta: On Elements Not Depending on Div",
+      "new": "ises dependent on form fever.\n8. Noperiyesanānānattasutta: On Elements Not Depending on Div",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 91,
+      "old": "he 4 elements being suffering\n4. Samaṇabrāhmaṇasutta\nOn ascetics and brahmins\n9. Dutiyasama",
+      "new": "he 4 elements being suffering\n8. Samaṇabrāhmaṇasutta\nOn ascetics and brahmins\n9. Dutiyasama",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 271,
+      "old": "untain, the Second\n[43]\nThe Blessed One wa",
+      "new": "untain, the Second\n[83]\nThe Blessed One wa",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๓] พระผู้มีพระภาคประทับอยู่ ... เขตกรุงสาวัตถี ณ ที่นั้น พระผู้มี",
+      "basis": "the paragraph numbers run 82, [83], 84; the number printed in the scan layer (43) is a misread"
+    },
+    {
+      "pdf_page": 397,
+      "old": "nāsutta\nOn Feeling\n[196]\nThe Blessed One wa",
+      "new": "nāsutta\nOn Feeling\n[192]\nThe Blessed One wa",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๙๖] พระผู้มีพระภาคประทับอยู่ ... เขตกรุงสาวัตถี ...",
+      "basis": "the paragraph numbers run 191, [192], 193; the number printed in the scan layer (196) is a misread"
+    },
+    {
+      "pdf_page": 173,
+      "old": " cessation of birth\n4. Knowledge of exist",
+      "new": " cessation of birth\n9. Knowledge of exist",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. ญาณวัตถุสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 336,
+      "old": "Sutta\n4. Mātu Sutta\n4. Pitu Sutta\n6. Bhāt",
+      "new": "Sutta\n4. Mātu Sutta\n5. Pitu Sutta\n6. Bhāt",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑.",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 483,
+      "old": ".A. (Buddh.)\nEditor\n9. Dr. Sutthiphong\nSr",
+      "new": ".A. (Buddh.)\nEditor\n7. Dr. Sutthiphong\nSr",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. พระสุธีวรญาณ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "_about": "Reviewed replacements for Volume 9 scripture drafts. Each entry names the page, the exact English text to replace (it must occur exactly once), the replacement, and the Thai that supports it. A correction changes a copy of the draft and writes nothing in the production drafts folder. Entries were checked against the stored Thai text of the page by a machine-assisted review; none is a human acceptance, and none certifies that the English is correct.",
+  "corrections": [
+    {
+      "pdf_page": 77,
+      "defect": "The answer to the question on page 76 changes the speaker and drops the verb know.",
+      "old": "The bhikkhus replied, “They could not, Blessed One.”",
+      "new": "The bhikkhus replied, “We cannot know, Blessed One.”",
+      "thai_evidence": "พวกภิกษุกราบทูลว่า “รู้ไม่ได้ พระพุทธเจ้าข้า” answers, on page 76, อนึ่ง พวกเธอจะรู้ได้หรือว่าที่ พวกเขาพูดนั้นถูกหรือผิด (Furthermore, will you be able to know whether what they say is right or wrong?). รู้ is know, ไม่ได้ is cannot, and the bhikkhus answer for themselves.",
+      "basis": "Word-by-word reading of the Thai and of the question it answers; พระพุทธเจ้าข้า keeps the approved vocative Blessed One."
+    },
+    {
+      "pdf_page": 239,
+      "defect": "A Thai word is left in the English footnote.",
+      "old": "(ถือ)",
+      "new": "(Thai: thue)",
+      "thai_evidence": "๑ คำว่า ถือ ในที่นี้ แปลจากบาลีว่า อนุโยคมนุยุตฺต ... names the Thai word ถือ, which is read thue in the Royal Thai General System.",
+      "basis": "The footnote quotes the Thai word. The Roman reading replaces the Thai letters and nothing else changes."
+    },
+    {
+      "pdf_page": 245,
+      "defect": "The paragraph marker 402 is printed twice, once as [402] and once as a list number.",
+      "old": "[402]\n402. Kassapa,",
+      "new": "[402] Kassapa,",
+      "thai_evidence": "[๔๐๒] กัสสปะ มีสมณพราหมณ์พวกหนึ่งพูดเรื่องศีล ... prints the marker once, at the start of the paragraph.",
+      "basis": "The Thai prints one marker. The English keeps that one and drops the repeat."
+    },
+    {
+      "pdf_page": 90,
+      "defect": "The paragraph marker 35 is printed twice, once alone before the folio and once with its paragraph.",
+      "old": "[35]\n16\n[35] bhikkhus,",
+      "new": "16\n[35] bhikkhus,",
+      "thai_evidence": "[๓๕] ภิกษุทั้งหลาย สมณพราหมณ์เหล่านั้นมีวาทะว่าเที่ยง ... prints marker ๓๕ once, at the start of its paragraph; ๑๖ is the printed page number.",
+      "basis": "The Thai prints one marker 35. The English keeps the one with its paragraph and the page number."
+    },
+    {
+      "pdf_page": 79,
+      "defect": "The commentary citation drops Sī, so it names a different reference, and the same citation appears twice.",
+      "old": "are still able to grow (Di.A. 11/78)",
+      "new": "are still able to grow (Dī.Sī.A. 11/78)",
+      "thai_evidence": "พืชพันธุ์จำพวกที่ถูกพรากจากที่แล้ว ยังสามารถงอกขึ้นได้อีก (ที.สี.อ. ๑๑/๗๘) prints ที.สี.อ., Dī.Sī.A. (Dīghanikāya, Sīlakkhandhavagga commentary). Other pages write the same citation Dī.Sī.A.",
+      "basis": "The Thai prints both parts of the abbreviation. The draft's Di.A. omits Sī and the long vowels. Only the abbreviation changes."
+    },
+    {
+      "pdf_page": 79,
+      "defect": "The same citation, second occurrence on the page.",
+      "old": "such as rice (Di.A. 11/78)",
+      "new": "such as rice (Dī.Sī.A. 11/78)",
+      "thai_evidence": "เกิดจากเมล็ด เช่นข้าว (ที.สี.อ. ๑๑/๗๘) prints ที.สี.อ. again, with the same volume and page.",
+      "basis": "As above."
+    },
+    {
+      "pdf_page": 80,
+      "defect": "The citation drops Sī and adds a Roman numeral I that the Thai does not print.",
+      "old": "(Dī.A. I 12/80)",
+      "new": "(Dī.Sī.A. 12/80)",
+      "thai_evidence": "ในที่นี้หมายถึง เครื่องปรุงอาหาร (ที.สี.อ. ๑๒/๘๐) prints ที.สี.อ. ๑๒/๘๐ and no numeral I.",
+      "basis": "The Thai citation has the abbreviation ที.สี.อ. and the numbers ๑๒/๘๐. The draft's I is not in the source."
+    },
+    {
+      "pdf_page": 84,
+      "defect": "อาวาห is rendered as moving into a house. The same Thai list on page 145 renders it as receiving a bride.",
+      "old": "moving into a house, for a wedding,",
+      "new": "receiving a bride, for giving a bride,",
+      "thai_evidence": "คือ ให้ฤกษ์อาวาหมงคล ฤกษ์วิวาหมงคล ฤกษ์ เรียงหมอน ฤกษ์หย่าร้าง prints อาวาห (āvāha, bringing a bride home) and วิวาห (vivāha, giving a bride away), not อาวาส (a dwelling). Page 145 prints the identical list and the draft there reads setting an auspicious time for receiving a bride, an auspicious time for giving a bride.",
+      "basis": "The Thai letter is ห, not ส. The glossary forms receiving a bride and giving a bride are the ones already used for the same words on page 145."
+    },
+    {
+      "pdf_page": 94,
+      "defect": "The effort formula has one more item in the English than in the Thai.",
+      "old": "ardent, endeavoring, devoted, tireless, and mindful, and by properly applying thought",
+      "new": "ardent, endeavoring, devoted, and mindful, and by properly applying thought",
+      "thai_evidence": "เพียรเครื่องเผากิเลส ความเพียรที่ตั้งมั่น ความหมั่นประกอบ ความไม่ประมาท และอาศัยการใช้ความคิดอย่างถูกวิธี lists four effort terms and proper attention, five items. The draft lists five adjectives and a sixth phrase.",
+      "basis": "Counting the Thai items against the English items. The extra tireless repeats an item. The remaining words are the draft's own."
+    }
+  ]
+}

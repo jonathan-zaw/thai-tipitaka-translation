@@ -1,0 +1,1869 @@
+{
+  "note": "Reviewed corrections to Volume 24 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 11,
+      "old": " 10 suttas, namely:\n1. Kimatthiyasutta\n3.",
+      "new": " 10 suttas, namely:\n2. Kimatthiyasutta\n3.",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. จำนวนวรรคและพระสูตรในทสกนิบาต",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 12,
+      "old": " 10 suttas, namely:\n1. Sacittasutta\n3. Ṭh",
+      "new": " 10 suttas, namely:\n2. Sacittasutta\n3. Ṭh",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. มหาวรรค มี ๑๐ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 16,
+      "old": " 10 suttas, namely:\n1. Paṭhamanirayasagga",
+      "new": " 10 suttas, namely:\n2. Paṭhamanirayasagga",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. กรชกายวรรค มี ๑๐ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 57,
+      "old": "mind-object.\nGroup 3 deals with the 6 classes of consciousness, namely (1) eye-consciousness, (2) ear-consciousness, (3) nose-consciousness, (4) tongue-consciousness, (5) body-consciousness, (6) mind-consciousness.\nGroup 4 deals with the 6 classes of contact, namely (1) eye-contact, (2) ear-contact, (3) nose-contact, (4) tongue-contact, (5) body-contact, (6) mind-contact.\nGroup 5 deals with the 6 classes of feeling, namely (1) feeling born of eye-contact, (2) feeling born of ear-contact, (3) feeling born of nose-contact, (4) feeling born of tongue-contact, (5) feeling born of body-contact, (6) feeling born of mind-contact.\nGroup 6 deals with the 6 classes of perception, namely (1) perception of form, (2) perception of sound, (3) perception of odor, (4) perception of taste, (5) perception of tangible objects, (6) perception of mind-objects",
+      "new": "mental phenomenon.\nGroup 3 deals with the 6 classes of consciousness, namely (1) eye-consciousness, (2) ear-consciousness, (3) nose-consciousness, (4) tongue-consciousness, (5) body-consciousness, (6) mind-consciousness.\nGroup 4 deals with the 6 classes of contact, namely (1) eye-contact, (2) ear-contact, (3) nose-contact, (4) tongue-contact, (5) body-contact, (6) mind-contact.\nGroup 5 deals with the 6 classes of feeling, namely (1) feeling born of eye-contact, (2) feeling born of ear-contact, (3) feeling born of nose-contact, (4) feeling born of tongue-contact, (5) feeling born of body-contact, (6) feeling born of mind-contact.\nGroup 6 deals with the 6 classes of perception, namely (1) perception of form, (2) perception of sound, (3) perception of odor, (4) perception of taste, (5) perception of tangible objects, (6) perception of mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "(๔) รส (๕) โผฏฐัพพะ (๖) ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 58,
+      "old": "tangibles, (6) intention regarding mental phenomena.\nThe 8th group: On the 6 cravings, namely: (1) craving for forms, (2) craving for sounds, (3) craving for odors, (4) craving for tastes, (5) craving for tangibles, (6) craving for mental phenomena.\nThe 9th group: On the 6 applied thoughts, namely: (1) applied thought regarding forms, (2) applied thought regarding sounds, (3) applied thought regarding odors, (4) applied thought regarding tastes, (5) applied thought regarding tangibles, (6) applied thought regarding mental phenomena.\nThe 10th group: On the 6 sustained thoughts, namely: (1) sustained thought regarding forms, (2) sustained thought regarding sounds, (3) sustained thought regarding odors, (4) sustained thought regarding tastes, (5) sustained thought regarding tangibles",
+      "new": "tangible objects, (6) intention regarding mental phenomena.\nThe 8th group: On the 6 cravings, namely: (1) craving for forms, (2) craving for sounds, (3) craving for odors, (4) craving for tastes, (5) craving for tangible objects, (6) craving for mental phenomena.\nThe 9th group: On the 6 applied thoughts, namely: (1) applied thought regarding forms, (2) applied thought regarding sounds, (3) applied thought regarding odors, (4) applied thought regarding tastes, (5) applied thought regarding tangible objects, (6) applied thought regarding mental phenomena.\nThe 10th group: On the 6 sustained thoughts, namely: (1) sustained thought regarding forms, (2) sustained thought regarding sounds, (3) sustained thought regarding odors, (4) sustained thought regarding tastes, (5) sustained thought regarding tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "(๓) คันธสัญเจตนา (๔) รสสัญเจตนา (๕) โผฏฐัพพสัญเจตนา (๖) ธัมมสัญเจตนา",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 102,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 106,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 108,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 110,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 112,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 114,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 122,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 124,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 126,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 128,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 132,
+      "old": "Dasaka-Ekādasakanipāta\n[1. Paṭhama\n5. is one who has dispelled individual truths¹\n6. is one who has thoroughly renounced seeking\n7. is one who has unclouded intentions\n8. is one who has stilled the bodily formation\n9. is one whose mind is thoroughly liberated\n10. is one whose wisdom is thoroughly liberated.\n\nHow is a bhikkhu one who has abandoned five factors?\nThat is, a bhikkhu in this Dhamma and Vinaya has abandoned sensual desire, has abandoned ill will, has abandoned dullness and drowsiness, has abandoned restlessness and worry, has abandoned doubt. This is how a bhikkhu is one who has abandoned five factors.\n\nHow is a bhikkhu one who is endowed with six factors?\nThat is, in this Dhamma and Vinaya, having seen a form with the eye, a bhikkhu is neither pleased nor displeased, but dwells in equanimity, with mindfulness and clear comprehension. Having heard a sound with the ear, and so on. Having smelled an odor with the nose, and so on. Having tasted a flavor with the tongue, and so on. Having experienced a tangible object with the body, and so on. Having known a mental object",
+      "new": "Dasakanipāta\n[1. Paṭhama\n5. is one who has dispelled individual truths¹\n6. is one who has thoroughly renounced seeking\n7. is one who has unclouded intentions\n8. is one who has stilled the bodily formation\n9. is one whose mind is thoroughly liberated\n10. is one whose wisdom is thoroughly liberated.\n\nHow is a bhikkhu one who has abandoned five factors?\nThat is, a bhikkhu in this Dhamma and Vinaya has abandoned sensual desire, has abandoned ill will, has abandoned dullness and drowsiness, has abandoned restlessness and worry, has abandoned doubt. This is how a bhikkhu is one who has abandoned five factors.\n\nHow is a bhikkhu one who is endowed with six factors?\nThat is, in this Dhamma and Vinaya, having seen a form with the eye, a bhikkhu is neither pleased nor displeased, but dwells in equanimity, with mindfulness and clear comprehension. Having heard a sound with the ear, and so on. Having smelled an odor with the nose, and so on. Having tasted a flavor with the tongue, and so on. Having experienced a tangible object with the body, and so on. Having known a mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 136,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 142,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 146,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 148,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 150,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 152,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 154,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 156,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 158,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 160,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 161,
+      "old": "An educated noble disciple, seeing thus, becomes disenchanted even with that fortune. When disenchanted with that fortune, he becomes dispassionate toward kingship, which is supreme, not to mention inferior fortunes. (1)\n\nBhikkhus, as far as the moon and sun revolve illuminating the directions with light, so far extends the thousandfold world system ³. In that thousandfold world system, there are 1,000 moons, 1,000 suns, 1,000 Sineru king of mountains, 1,000 Jambudīpa continents, 1,000 Aparagoyāna continents, 1,000 Uttarakuru continents, 1,000 Pubbavideha continents, 4,000 great oceans, 4,000 Great Kings, 1,000 Cātumahārājika heavenly realms, 1,000 Tāvatiṁsa heavenly realms, 1,000 Yāma heavenly realms, 1,000 Tusita heavenly realms, 1,000 Brahma worlds. As far as the thousandfold world system extends, the Great Brahmā is declared by the world to be supreme in that thousandfold world system. Even so, the Great Brahmā still undergoes alteration and undergoes change. An educated noble disciple, seeing thus, becomes disenchanted even with that thousandfold world system. When disenchanted with that thousandfold world system, he becomes dispassionate toward being the Great Brahmā, which is supreme, not to mention inferior states. (2)\n\nThere is a time when this world contracts. When the world is contracting, beings are mostly reborn in the Ābhassara Brahma world. Those beings are born through the power of jhāna, have rapture as their food, are self-luminous, move through the air, regularly remain well situated, and remain in that Ābhassara Brahma world for a very long time. When the world is contracting, the Ābhassara Brahmās are declared by the world to be supreme. Even so, the Ābhassara Brahmās still undergo alteration and undergo change. An educated noble disciple",
+      "new": "An instructed noble disciple, seeing thus, becomes disenchanted even with that fortune. When disenchanted with that fortune, he becomes dispassionate toward kingship, which is supreme, not to mention inferior fortunes. (1)\n\nBhikkhus, as far as the moon and sun revolve illuminating the directions with light, so far extends the thousandfold world system ³. In that thousandfold world system, there are 1,000 moons, 1,000 suns, 1,000 Sineru king of mountains, 1,000 Jambudīpa continents, 1,000 Aparagoyāna continents, 1,000 Uttarakuru continents, 1,000 Pubbavideha continents, 4,000 great oceans, 4,000 Great Kings, 1,000 Cātumahārājika heavenly realms, 1,000 Tāvatiṁsa heavenly realms, 1,000 Yāma heavenly realms, 1,000 Tusita heavenly realms, 1,000 Brahma worlds. As far as the thousandfold world system extends, the Great Brahmā is declared by the world to be supreme in that thousandfold world system. Even so, the Great Brahmā still undergoes alteration and undergoes change. An instructed noble disciple, seeing thus, becomes disenchanted even with that thousandfold world system. When disenchanted with that thousandfold world system, he becomes dispassionate toward being the Great Brahmā, which is supreme, not to mention inferior states. (2)\n\nThere is a time when this world contracts. When the world is contracting, beings are mostly reborn in the Ābhassara Brahma world. Those beings are born through the power of jhāna, have rapture as their food, are self-luminous, move through the air, regularly remain well situated, and remain in that Ābhassara Brahma world for a very long time. When the world is contracting, the Ābhassara Brahmās are declared by the world to be supreme. Even so, the Ābhassara Brahmās still undergo alteration and undergo change. An instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ถึงกระนั้นพระเจ้าปเสนทิโกศลก็ยังมีความแปร๑มีความแปรผัน๒ไปได้ อริยสาวกผู้ได้",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 162,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 164,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 166,
+      "old": "Dasaka-Ekādasakanipāta\n[1. Paṭhama\n74\nis subject to change. An educated noble disciple, seeing thus, becomes disenchanted even with that practice. When disenchanted with that practice, they become dispassionate toward the practice that is foremost, not to mention the inferior state. (6)\n\nFour Perceptions\nBhikkhus, there are these four perceptions.\nWhat four perceptions? That is:\n1. One clearly knows a limited object.¹\n2. One clearly knows an exalted object.²\n3. One clearly knows an immeasurable object.³\n4. One clearly knows the base of nothingness jhāna⁴ as ‘there is nothing.’\nBhikkhus, these are the four perceptions.\nAmong these four perceptions, this base of nothingness jhāna that one clearly knows as ‘there is nothing’ is foremost. There are indeed beings who have such perception. Even so, beings who have such perception still have change, are subject to change. An educated noble disciple",
+      "new": "Dasakanipāta\n[1. Paṭhama\n74\nis subject to change. An instructed noble disciple, seeing thus, becomes disenchanted even with that practice. When disenchanted with that practice, they become dispassionate toward the practice that is foremost, not to mention the inferior state. (6)\n\nFour Perceptions\nBhikkhus, there are these four perceptions.\nWhat four perceptions? That is:\n1. One clearly knows a limited object.¹\n2. One clearly knows an exalted object.²\n3. One clearly knows an immeasurable object.³\n4. One clearly knows the base of nothingness jhāna⁴ as ‘there is nothing.’\nBhikkhus, these are the four perceptions.\nAmong these four perceptions, this base of nothingness jhāna that one clearly knows as ‘there is nothing’ is foremost. There are indeed beings who have such perception. Even so, beings who have such perception still have change, are subject to change. An instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต; the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 167,
+      "old": "A learned noble disciple, seeing thus, becomes disenchanted even with that doctrine. Being disenchanted with that doctrine, he becomes dispassionate toward the doctrine that is foremost, not to mention that which is inferior. (8)\n\nThere are some ascetics and brahmins who designate purity in the highest being. A person who, having completely transcended the base of nothingness jhāna in every way, attains the base of neither-perception-nor-non-perception jhāna is foremost among the ascetics and brahmins who designate purity in the highest being. Those ascetics and brahmins, having directly known that base of neither-perception-nor-non-perception jhāna, teach the Dhamma for the direct realization of that base of neither-perception-nor-non-perception jhāna. Indeed, there are beings who hold such a doctrine. Even so, beings who hold such a doctrine are still subject to change, subject to alteration. A learned noble disciple",
+      "new": "An instructed noble disciple, seeing thus, becomes disenchanted even with that doctrine. Being disenchanted with that doctrine, he becomes dispassionate toward the doctrine that is foremost, not to mention that which is inferior. (8)\n\nThere are some ascetics and brahmins who designate purity in the highest being. A person who, having completely transcended the base of nothingness jhāna in every way, attains the base of neither-perception-nor-non-perception jhāna is foremost among the ascetics and brahmins who designate purity in the highest being. Those ascetics and brahmins, having directly known that base of neither-perception-nor-non-perception jhāna, teach the Dhamma for the direct realization of that base of neither-perception-nor-non-perception jhāna. Indeed, there are beings who hold such a doctrine. Even so, beings who hold such a doctrine are still subject to change, subject to alteration. An instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "สัตว์ทั้งหลายผู้มีวาทะอย่างนี้ก็ยังมีความแปร มีความแปรผันไปได้ อริยสาวกผู้ได้",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 170,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 172,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 174,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 176,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 178,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 180,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 182,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 184,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 186,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 188,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 190,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 191,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "มีรูป เสียง กลิ่น รส และโผฏฐัพพะเป็นที่ตั้งแห่งความกำหนัด ซึ่งเป็น",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 192,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 194,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 196,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 198,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 200,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 204,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 206,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 208,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 210,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 212,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 214,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 216,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 218,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 220,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 221,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "อนัตตา กลิ่นเป็นอนัตตา ลิ้นเป็นอนัตตา รสเป็นอนัตตา กายเป็นอนัตตา โผฏฐัพพะ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 222,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 224,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 226,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 228,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 230,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 232,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 236,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 240,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 244,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 246,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 252,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 254,
+      "old": "Dasaka-Ekādasakanipāta\n[2. Dutiya\n8. Listening well and inquiry are the nutriment for wisdom.\n9. Engaging in effort and consideration are the nutriment for the Dhamma.\n10. Right practice is the nutriment for heaven.\nBhikkhus, these ten qualities are the nutriment for ten qualities that are desirable, pleasing, agreeable, and hard to obtain in the world.\nThird Itṭhadhamma Sutta ended.\n4. Vaḍḍhi Sutta\nOn Growth\n[74]\nBhikkhus, when a noble disciple grows in ten kinds of growth, they are said to grow with a noble growth, to normally acquire what is essential, and to normally acquire what is noble for the body.\nWhat are the ten kinds of growth?\nThat is, a noble disciple:\n1. Grows in fields and gardens.\n2. Grows in wealth and grain.\n3. Grows in children and wives.\n4. Grows in slaves, workers, and servants.\n4",
+      "new": "Dasakanipāta\n[2. Dutiya\n8. Listening well and inquiry are the nutriment for wisdom.\n9. Engaging in effort and consideration are the nutriment for the Dhamma.\n10. Right practice is the nutriment for heaven.\nBhikkhus, these ten qualities are the nutriment for ten qualities that are desirable, pleasing, agreeable, and hard to obtain in the world.\nThird Itṭhadhamma Sutta ended.\n4. Vaḍḍhi Sutta\nOn Growth\n[74]\nBhikkhus, when a noble disciple grows in ten kinds of growth, they are said to grow with a noble growth, to normally acquire what is essential, and to normally acquire what is noble for the body.\nWhat are the ten kinds of growth?\nThat is, a noble disciple:\n1. Grows in fields and gardens.\n2. Grows in wealth and grain.\n3. Grows in children and wives.\n4. Grows in slaves, workers, and servants.\n5",
+      "defect": "List number copied from a misread scan digit; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต; the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 256,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 258,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 260,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 262,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 264,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 266,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 268,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 270,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 272,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต                      [๒. ทุติย",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 274,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 276,
+      "old": "Dasaka-Ekādasakanipāta\n[2. Dutiya\n\n“Puṇṇiya, but when a bhikkhu has faith 1, approaches 1, sits close by 1, inquires 1, lends an ear to listen to the Dhamma 1, having heard retains the Dhamma 1, examines the meaning of the retained Dhamma 1, understands the meaning and understands the Dhamma, practicing Dhamma in accordance with the Dhamma 1, possesses lovely speech, conversing with polite speech composed of refined, courteous, polite language, conveying the meaning 1, instructs, inspires, rouses, and gladdens his fellow celibates 1—at that time, the Tathāgata’s exposition of the Dhamma is clear.\n\nPuṇṇiya, endowed with these 10 qualities, indeed, the Tathāgata’s exposition of the Dhamma is truly clear.”\n\nPuṇṇiya Sutta the third finished.\n\n4. Byākaraṇa Sutta\nOn the Declaration of the Fruit of Arahantship\n\n[84]\nThere, the venerable Mahāmoggallāna addressed the bhikkhus, saying: “Reverend bhikkhus.” Those bhikkhus replied to him. The venerable Mahāmoggallāna then said this:\n\n“Reverends, here a bhikkhu in this Dhamma and Vinaya declares the fruit of arahantship: ‘We clearly know: Birth is destroyed; the celibate life has been lived; what had to be done¹ has been completed; there is nothing further for the sake of this state².’ The Tathāgata or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, cross-examines, inquires, and presses that bhikkhu. That bhikkhu, being cross-examined, inquired of, and pressed by the Tathāgata or a disciple of the Tathāgata who has attained\n\n¹ What had to be done in this context refers to the functions regarding the 4 noble truths, namely, the full understanding of suffering, the abandoning of the origin of suffering, the realization of the cessation of suffering, and the cultivation of the noble eightfold path. (Dī.Sī.A. 243/203)\n² There is nothing further for the sake of this state",
+      "new": "Dasakanipāta\n[2. Dutiya\n\n“Puṇṇiya, but when a bhikkhu has faith 1, approaches 1, sits close by 1, inquires 1, lends an ear to listen to the Dhamma 1, having heard retains the Dhamma 1, examines the meaning of the retained Dhamma 1, understands the meaning and understands the Dhamma, practicing Dhamma in accordance with the Dhamma 1, possesses lovely speech, conversing with polite speech composed of refined, courteous, polite language, conveying the meaning 1, instructs, inspires, rouses, and gladdens his fellow celibates 1—at that time, the Tathāgata’s exposition of the Dhamma is clear.\n\nPuṇṇiya, endowed with these 10 qualities, indeed, the Tathāgata’s exposition of the Dhamma is truly clear.”\n\nPuṇṇiya Sutta the third finished.\n\n4. Byākaraṇa Sutta\nOn the Declaration of the Fruit of Arahantship\n\n[84]\nThere, the venerable Mahāmoggallāna addressed the bhikkhus, saying: “Reverend bhikkhus.” Those bhikkhus replied to him. The venerable Mahāmoggallāna then said this:\n\n“Reverends, here a bhikkhu in this Dhamma and Vinaya declares the fruit of arahantship: ‘We clearly know: Birth is destroyed; the celibate life has been lived; what had to be done¹ has been completed; there is no other task for the sake of this state anymore².’ The Tathāgata or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, cross-examines, inquires, and presses that bhikkhu. That bhikkhu, being cross-examined, inquired of, and pressed by the Tathāgata or a disciple of the Tathāgata who has attained\n\n¹ What had to be done in this context refers to the functions regarding the 4 noble truths, namely, the full understanding of suffering, the abandoning of the origin of suffering, the realization of the cessation of suffering, and the cultivation of the noble eightfold path. (Dī.Sī.A. 243/203)\n² There is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 277,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 278,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 280,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 282,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 283,
+      "old": "46]\nAt one time the Venerable Mahākassapa was staying at the Bamboo Grove, the Squirrels’ Feeding Place, near the city of Rājagaha. There, the Venerable Mahākassapa addressed the bhikkhus: \"Venerable bhikkhus.\" Those bhikkhus replied in assent. The Venerable Mahākassapa then said this:\n\n\"Reverend sirs, a bhikkhu in this Dhamma and Vinaya declares arahantship: ‘We clearly know: Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no further work for this state.’ The Tathāgata, or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, questions, interrogates, and examines that bhikkhu. That bhikkhu, being questioned, interrogated, and examined by the Tathāgata or by a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, comes to emptiness, comes to worthlessness, comes to failure, comes to ruin, both to failure and ruin.\n\nThe Tathāgata, or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having encompassed mind with mind, directs attention to that bhikkhu thus: ‘For what reason does this venerable one declare arahantship: \"We clearly know: Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no further work for this state\"?’\n\nThe Tathāgata, or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having encompassed mind with mind, clearly knows that bhikkhu thus: ‘This venerable one has presumption, being truly mistaken, conceives what has not yet been reached as reached, conceives what has not yet been done as done, conceives what has not yet been attained as attained, and out of presumption declares arahantship: \"We clearly know: Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no further work for this state",
+      "new": "86]\nAt one time the Venerable Mahākassapa was staying at the Bamboo Grove, the Squirrels’ Feeding Place, near the city of Rājagaha. There, the Venerable Mahākassapa addressed the bhikkhus: \"Venerable bhikkhus.\" Those bhikkhus replied in assent. The Venerable Mahākassapa then said this:\n\n\"Reverend sirs, a bhikkhu in this Dhamma and Vinaya declares arahantship: ‘We clearly know: Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no other task for the sake of this state anymore.’ The Tathāgata, or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, questions, interrogates, and examines that bhikkhu. That bhikkhu, being questioned, interrogated, and examined by the Tathāgata or by a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, comes to emptiness, comes to worthlessness, comes to failure, comes to ruin, both to failure and ruin.\n\nThe Tathāgata, or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having encompassed mind with mind, directs attention to that bhikkhu thus: ‘For what reason does this venerable one declare arahantship: \"We clearly know: Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no other task for the sake of this state anymore\"?’\n\nThe Tathāgata, or a disciple of the Tathāgata who has attained jhāna, is skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having encompassed mind with mind, clearly knows that bhikkhu thus: ‘This venerable one has presumption, being truly mistaken, conceives what has not yet been reached as reached, conceives what has not yet been done as done, conceives what has not yet been attained as attained, and out of presumption declares arahantship: \"We clearly know: Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "Paragraph number copied from a misread scan digit; The closing formula is worded several ways across the volumes",
+      "thai_evidence": "[๔๖] สมัยหนึ่ง ท่านพระมหากัสสปะอยู่ที่พระเวฬุวัน กลันทกนิวาปสถาน",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume; the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 284,
+      "old": "Dasaka-Ekādasakanipāta\n[2. Dutiya\n\nA Tathāgata or a disciple of a Tathāgata who has attained jhāna, skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having discerned mind with mind, attends to that bhikkhu thus: ‘Why now does this venerable one have a mistaken conceit, having a conceit in truth and reality, relying on what has not yet been attained, conceiving that what has not yet been reached has been reached, conceiving that what has not yet been done has been done, conceiving that what has not yet been attained has been attained, and declares the fruit of arahantship through a mistaken conceit: “We clearly know that birth is ended, the celibate life has been lived, what was to be done has been done, and there is nothing further for the sake of this state”?’\n\nA Tathāgata or a disciple of a Tathāgata who has attained jhāna, skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having discerned mind with mind, attends to that bhikkhu thus: ‘This venerable one is learned, one who remembers what he has heard, one who has accumulated what he has heard, one who has heard much of the teachings that are good in the beginning, good in the middle, and good in the end, that proclaim the celibate life complete and pure in both meaning and phrasing, retaining them, fluent in speech, well-considered in mind, and well-penetrated through view. Therefore, this venerable one has a mistaken conceit, having a conceit in truth and reality, conceiving that what has not yet been reached has been reached, conceiving that what has not yet been done has been done, conceiving that what has not yet been attained has been attained, and declares the fruit of arahantship through a mistaken conceit: “We clearly know that birth is ended, the celibate life has been lived, what was to be done has been done, and there is nothing further for the sake of this state",
+      "new": "Dasakanipāta\n[2. Dutiya\n\nA Tathāgata or a disciple of a Tathāgata who has attained jhāna, skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having discerned mind with mind, attends to that bhikkhu thus: ‘Why now does this venerable one have a mistaken conceit, having a conceit in truth and reality, relying on what has not yet been attained, conceiving that what has not yet been reached has been reached, conceiving that what has not yet been done has been done, conceiving that what has not yet been attained has been attained, and declares the fruit of arahantship through a mistaken conceit: “We clearly know that birth is ended, the celibate life has been lived, what was to be done has been done, and there is no other task for the sake of this state anymore”?’\n\nA Tathāgata or a disciple of a Tathāgata who has attained jhāna, skilled in attainments, skilled in the minds of others, skilled in discerning the minds of others, having discerned mind with mind, attends to that bhikkhu thus: ‘This venerable one is learned, one who remembers what he has heard, one who has accumulated what he has heard, one who has heard much of the teachings that are good in the beginning, good in the middle, and good in the end, that proclaim the celibate life complete and pure in both meaning and phrasing, retaining them, fluent in speech, well-considered in mind, and well-penetrated through view. Therefore, this venerable one has a mistaken conceit, having a conceit in truth and reality, conceiving that what has not yet been reached has been reached, conceiving that what has not yet been done has been done, conceiving that what has not yet been attained has been attained, and declares the fruit of arahantship through a mistaken conceit: “We clearly know that birth is ended, the celibate life has been lived, what was to be done has been done, and there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 286,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 288,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 290,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 292,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 294,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 296,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 298,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 300,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 302,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 304,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 306,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 308,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 310,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 312,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 314,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 316,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 318,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 320,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 322,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 324,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 326,
+      "old": "Dasaka-Ekādasakanipāta\n[2. Dutiya\n“Upāli, at a later time, that very boy grew up, his faculties matured, and he played with children’s toys, namely, playing with little plows, playing tipcat, playing with toy windmills, playing with leaf windmills, playing with measuring sand, playing with little carts, playing with little bows. What do you think about that matter? Was this play superior to and more refined than the play that came before?”\n“Yes, Blessed One.”\n“Upāli, at a later time, that very boy grew up further, his faculties fully matured, and he was fully endowed with and enjoyed the five strands of sensual pleasure, amusing himself with sights to be cognized by the eye that are desirable, pleasing, agreeable, charming, enticing, and provocative of lust; with sounds to be cognized by the ear ... with odors to be cognized by the nose ... with tastes to be cognized by the tongue ... with tangibles",
+      "new": "Dasakanipāta\n[2. Dutiya\n“Upāli, at a later time, that very boy grew up, his faculties matured, and he played with children’s toys, namely, playing with little plows, playing tipcat, playing with toy windmills, playing with leaf windmills, playing with measuring sand, playing with little carts, playing with little bows. What do you think about that matter? Was this play superior to and more refined than the play that came before?”\n“Yes, Blessed One.”\n“Upāli, at a later time, that very boy grew up further, his faculties fully matured, and he was fully endowed with and enjoyed the five strands of sensual pleasure, amusing himself with sights to be cognized by the eye that are desirable, pleasing, agreeable, charming, enticing, and provocative of lust; with sounds to be cognized by the ear ... with odors to be cognized by the nose ... with tastes to be cognized by the tongue ... with tangible objects",
+      "defect": "The running header names the whole volume, not the nipāta the page is in; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "tangible objects is the one wording used in every volume; the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 328,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 329,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ทางกาย ... รู้ธรรมารมณ์ทางใจแล้วไม่รวบถือ ไม่แยกถือ ปฏิบัติเพื่อสำรวมใน",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 330,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 332,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 336,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 338,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 340,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 342,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 344,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 348,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 350,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 352,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 354,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 356,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 358,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 360,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 362,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 364,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 366,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 368,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 370,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 374,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 376,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 378,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 380,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 384,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 386,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 388,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 392,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 394,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 396,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 398,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 400,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 402,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 404,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 406,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 408,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 410,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 412,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 414,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 416,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 418,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 420,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 422,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 424,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 426,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 428,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 430,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 432,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 434,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 436,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 440,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 444,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 446,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 448,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 450,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 452,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 454,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 456,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 458,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 460,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 462,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 464,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 466,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 468,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 470,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 472,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 474,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 476,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 478,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 480,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Dasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทสกนิบาต",
+      "basis": "the Thai header line names ทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 481,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 482,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 484,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 486,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 488,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 489,
+      "old": "ed the true Dhamma.\n4. He is one who take",
+      "new": "ed the true Dhamma.\n5. He is one who take",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. นิสสยวรรค ๖. พยสนสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 490,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 492,
+      "old": "Dasaka-Ekādasakanipāta\n\nheard, the sense object sensed, the mental object cognized, attained, sought, and pondered with the mind, but must have perception?”\n\nThen, the venerable Ānanda, having delighted in and rejoiced at the Blessed One’s words, rose from his seat, paid homage to the Blessed One, walked circumambulating him, and went to the venerable Sāriputta at his dwelling place. Having exchanged friendly greetings and courtesies that were polite and courteous, he sat in a suitable place and asked the venerable Sāriputta thus:\n\n“Friend Sāriputta, could it be that a bhikkhu attains concentration without having perception in the earth element as the earth element, and so on, in the form seen, the sound heard, the sense object sensed, the mental object cognized, attained, sought, and pondered with the mind, but must have perception?”\n\nThe venerable Sāriputta replied, “Friend Ānanda, it could be that a bhikkhu attains concentration without having perception in the earth element as the earth element, and so on, in the form seen, the sound heard, the sense object sensed, the mental object cognized, attained, sought, and pondered with the mind, but must have perception.”\n\n“Friend Sāriputta, how could it be that a bhikkhu attains concentration without having perception in the earth element as the earth element, and so on, without having perception even in the form seen, the sound heard, the sense object sensed, the mental object cognized, attained, sought, and pondered with the mind, but must have perception?”\n\n“Friend Ānanda, in this Dhamma and Vinaya, a bhikkhu has perception thus: ‘The peaceful, exquisite state is the stilling of all formations, the relinquishment of all defilements of attachment, the destruction of craving, fading of lust, cessation, Nibbāna.’ Friend Ānanda, it is in this way that a bhikkhu attains concentration without having perception even in the earth element as the earth element, and so on, in the form seen, the sound heard, the sense object sensed, the mental object",
+      "new": "Ekādasakanipāta\n\nheard, the sense object sensed, the mental phenomenon cognized, attained, sought, and pondered with the mind, but must have perception?”\n\nThen, the venerable Ānanda, having delighted in and rejoiced at the Blessed One’s words, rose from his seat, paid homage to the Blessed One, walked circumambulating him, and went to the venerable Sāriputta at his dwelling place. Having exchanged friendly greetings and courtesies that were polite and courteous, he sat in a suitable place and asked the venerable Sāriputta thus:\n\n“Friend Sāriputta, could it be that a bhikkhu attains concentration without having perception in the earth element as the earth element, and so on, in the form seen, the sound heard, the sense object sensed, the mental phenomenon cognized, attained, sought, and pondered with the mind, but must have perception?”\n\nThe venerable Sāriputta replied, “Friend Ānanda, it could be that a bhikkhu attains concentration without having perception in the earth element as the earth element, and so on, in the form seen, the sound heard, the sense object sensed, the mental phenomenon cognized, attained, sought, and pondered with the mind, but must have perception.”\n\n“Friend Sāriputta, how could it be that a bhikkhu attains concentration without having perception in the earth element as the earth element, and so on, without having perception even in the form seen, the sound heard, the sense object sensed, the mental phenomenon cognized, attained, sought, and pondered with the mind, but must have perception?”\n\n“Friend Ānanda, in this Dhamma and Vinaya, a bhikkhu has perception thus: ‘The peaceful, exquisite state is the stilling of all formations, the relinquishment of all defilements of attachment, the destruction of craving, fading of lust, cessation, Nibbāna.’ Friend Ānanda, it is in this way that a bhikkhu attains concentration without having perception even in the earth element as the earth element, and so on, in the form seen, the sound heard, the sense object sensed, the mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 493,
+      "old": "odours, the tongue, tastes, the body, tangibles (bodily contact), the earth element, the water element, the fire element, the wind element, the base of the infinity of space jhāna, the base of the infinity of consciousness jhāna, the base of nothingness jhāna, the base of neither-perception-nor-non-perception jhāna, this world, the next world; without having to direct attention even to forms seen, sounds heard, mental objects sensed, dhammas cognized, reached, sought, reflected upon by the mind; but directs attention?”\nThe Blessed One answered: “Ānanda, it could be that a bhikkhu attains concentration without having to direct attention to the eye, forms, the ear, sounds, the nose, odours, the tongue, tastes, the body, tangibles, the earth element, the water element, the fire element, the wind element, the base of the infinity of space jhāna, the base of the infinity of consciousness jhāna, the base of nothingness jhāna, the base of neither-perception-nor-non-perception jhāna, this world, the next world; without having to direct attention even to forms seen, sounds heard, mental objects",
+      "new": "odors, the tongue, tastes, the body, tangible objects (bodily contact), the earth element, the water element, the fire element, the wind element, the base of the infinity of space jhāna, the base of the infinity of consciousness jhāna, the base of nothingness jhāna, the base of neither-perception-nor-non-perception jhāna, this world, the next world; without having to direct attention even to forms seen, sounds heard, mental phenomena sensed, dhammas cognized, reached, sought, reflected upon by the mind; but directs attention?”\nThe Blessed One answered: “Ānanda, it could be that a bhikkhu attains concentration without having to direct attention to the eye, forms, the ear, sounds, the nose, odors, the tongue, tastes, the body, tangible objects, the earth element, the water element, the fire element, the wind element, the base of the infinity of space jhāna, the base of the infinity of consciousness jhāna, the base of nothingness jhāna, the base of neither-perception-nor-non-perception jhāna, this world, the next world; without having to direct attention even to forms seen, sounds heard, mental phenomena",
+      "defect": "British spelling odour in an American-spelling book; Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ตา รูป หู เสียง จมูก กลิ่น ลิ้น รส กาย โผฏฐัพพะ(การสัมผัสทางกาย) ธาตุดิน",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the book spells odor. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 494,
+      "old": "Dasaka-Ekādasakanipāta\n\n“Venerable sir, how can there be the case where a bhikkhu attains concentration without having to attend to the eye, forms, and so on, without having to attend even to forms seen, sounds heard, scents, flavors, and tangibles cognized, mind-objects known, reached, sought, and pondered over by the mind, yet he attends?”\n\n“Ānanda, a bhikkhu in this Dhamma and Vinaya attends thus: ‘The state that is peaceful, sublime, is the stilling of all formations, the relinquishment of all defilements of attachment, the destruction of craving, fading of lust, cessation, Nibbāna.’ Ānanda, it is in this way that there can be the case where a bhikkhu attains concentration without having to attend to the eye, forms, the ear, sounds, the nose, smells, the tongue, tastes, the body, tangibles, the earth element, the water element, the fire element, the wind element, the sphere of boundless space jhāna, the sphere of boundless consciousness jhāna, the sphere of nothingness jhāna, the sphere of neither-perception-nor-non-perception jhāna, this world, the next world, without having to attend even to forms seen, sounds heard, scents, flavors, and tangibles cognized, mind-objects",
+      "new": "Ekādasakanipāta\n\n“Venerable sir, how can there be the case where a bhikkhu attains concentration without having to attend to the eye, forms, and so on, without having to attend even to forms seen, sounds heard, scents, flavors, and tangible objects cognized, mental phenomena known, reached, sought, and pondered over by the mind, yet he attends?”\n\n“Ānanda, a bhikkhu in this Dhamma and Vinaya attends thus: ‘The state that is peaceful, sublime, is the stilling of all formations, the relinquishment of all defilements of attachment, the destruction of craving, fading of lust, cessation, Nibbāna.’ Ānanda, it is in this way that there can be the case where a bhikkhu attains concentration without having to attend to the eye, forms, the ear, sounds, the nose, smells, the tongue, tastes, the body, tangible objects, the earth element, the water element, the fire element, the wind element, the sphere of boundless space jhāna, the sphere of boundless consciousness jhāna, the sphere of nothingness jhāna, the sphere of neither-perception-nor-non-perception jhāna, this world, the next world, without having to attend even to forms seen, sounds heard, scents, flavors, and tangible objects cognized, mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 496,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 498,
+      "old": "Dasaka-Ekādasakanipāta\n406\n\ndoes not meditate relying even on the seen form, the heard sound, the sensed sense-object, the known mental object",
+      "new": "Ekādasakanipāta\n406\n\ndoes not meditate relying even on the seen form, the heard sound, the sensed sense-object, the known mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 500,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 504,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 506,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 508,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 510,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 512,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 514,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 516,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 518,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 520,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 522,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 524,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 525,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ทางหู ... ดมกลิ่นทางจมูก ... ลิ้มรสทางลิ้น ... ถูกต้องโผฏฐัพพะทางกาย ... รู้แจ้ง",
+      "basis": "tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 526,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระ:สุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 528,
+      "old": "Dasaka-Ekādasakanipāta\n7. Knows what has been drunk\n8. Knows the path\n9. Is clever about the feeding grounds\n10. Leaves some milk remaining\n11. Honors with supreme honor the bhikkhus who are elders, of long standing, long ordained, fathers of the Sangha, leaders of the Sangha.\n\nHow does a bhikkhu know form?\nHere, a bhikkhu in this Dhamma and Vinaya clearly knows any form as it actually is: ‘The four great elements and the four derivative forms.’ This is how a bhikkhu knows form.\n\nHow is a bhikkhu clever about characteristics?\nHere, a bhikkhu in this Dhamma and Vinaya clearly knows as it actually is: ‘A fool has bodily, verbal, and mental action as their characteristic; an astute person has bodily, verbal, and mental action as their characteristic.’ This is how a bhikkhu is clever about characteristics.\n\nHow does a bhikkhu remove fly eggs?\nHere, a bhikkhu in this Dhamma and Vinaya does not tolerate arisen sensual thought; he abandons, dispels, ends it, and makes it not come to arise again. He does not tolerate arisen thought of ill will and so on He does not tolerate arisen thought of cruelty and so on He does not tolerate bad, unskillful states that have arisen again and again; he abandons, dispels, ends them, and makes them not come to arise again. This is how a bhikkhu removes fly eggs.\n\nHow does a bhikkhu dress a wound?\nHere, a bhikkhu in this Dhamma and Vinaya, having seen a form with the eye, does not grasp at its general appearance, does not grasp at its details. He practices for the restraint of the eye faculty which, when left unrestrained, would cause bad, unskillful states of covetousness and mental pain to overcome him; thus he guards the eye faculty, attains restraint of the eye faculty. Having heard a sound with the ear and so on Having smelled an odor with the nose and so on Having tasted a flavor with the tongue and so on Having felt a tactile object",
+      "new": "Ekādasakanipāta\n7. Knows what has been drunk\n8. Knows the path\n9. Is clever about the feeding grounds\n10. Leaves some milk remaining\n11. Honors with supreme honor the bhikkhus who are elders, of long standing, long ordained, fathers of the Sangha, leaders of the Sangha.\n\nHow does a bhikkhu know form?\nHere, a bhikkhu in this Dhamma and Vinaya clearly knows any form as it actually is: ‘The four great elements and the four derivative forms.’ This is how a bhikkhu knows form.\n\nHow is a bhikkhu clever about characteristics?\nHere, a bhikkhu in this Dhamma and Vinaya clearly knows as it actually is: ‘A fool has bodily, verbal, and mental action as their characteristic; an astute person has bodily, verbal, and mental action as their characteristic.’ This is how a bhikkhu is clever about characteristics.\n\nHow does a bhikkhu remove fly eggs?\nHere, a bhikkhu in this Dhamma and Vinaya does not tolerate arisen sensual thought; he abandons, dispels, ends it, and makes it not come to arise again. He does not tolerate arisen thought of ill will and so on He does not tolerate arisen thought of cruelty and so on He does not tolerate bad, unskillful states that have arisen again and again; he abandons, dispels, ends them, and makes them not come to arise again. This is how a bhikkhu removes fly eggs.\n\nHow does a bhikkhu dress a wound?\nHere, a bhikkhu in this Dhamma and Vinaya, having seen a form with the eye, does not grasp at its general appearance, does not grasp at its details. He practices for the restraint of the eye faculty which, when left unrestrained, would cause bad, unskillful states of covetousness and mental pain to overcome him; thus he guards the eye faculty, attains restraint of the eye faculty. Having heard a sound with the ear and so on Having smelled an odor with the nose and so on Having tasted a flavor with the tongue and so on Having felt a tangible object",
+      "defect": "The running header names the whole volume, not the nipāta the page is in; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "tangible object matches tangible objects; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 530,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 532,
+      "old": "Dasaka-Ekādasakanipāta\n\nonly the Blessed One can explain the meaning of this utterance clearly. Venerable sir, having heard it from the Blessed One, the bhikkhus will remember it.” The Blessed One said, “Bhikkhus, if so, listen, pay close attention, I will speak.” Those bhikkhus responded to the Blessed One in assent, and the Blessed One therefore spoke on this matter:\n\n“Bhikkhus, it can be that a bhikkhu attains concentration without having the perception of the earth element as the earth element and so on without having the perception even of forms seen, sounds heard, scents, tastes, and tangibles sensed, mind-objects cognized, reached, sought, and pondered over by the mind, yet he still has perception.”\n\nThe bhikkhus asked, “Venerable sir, how can it be that a bhikkhu attains concentration without having the perception of the earth element as the earth element and so on without having the perception even of forms seen, sounds heard, scents, tastes, and tangibles sensed, mind-objects cognized, reached, sought, and pondered over by the mind, yet he still has perception?”\n\nThe Blessed One replied, “Bhikkhus, here a bhikkhu in this Dhamma and Vinaya has this perception: ‘The peaceful, exquisite state is the stilling of all conditioned things, the relinquishment of all defilements of attachment, the destruction of craving, fading away of lust, cessation, Nibbāna.’ Bhikkhus, it can be in this way that a bhikkhu attains concentration without having the perception of the earth element as the earth element, of the water element as the water element, of the fire element as the fire element, of the air element as the air element, of the base of infinite space jhāna as the base of infinite space jhāna, of the base of infinite consciousness jhāna as the base of infinite consciousness jhāna, of the base of nothingness jhāna as the base of nothingness jhāna, of the base of neither-perception-nor-non-perception jhāna as the base of neither-perception-nor-non-perception jhāna, of this world as this world, of the next world as the next world, without having the perception even of forms seen, sounds heard, scents, tastes, and tangibles sensed, mind-objects",
+      "new": "Ekādasakanipāta\n\nonly the Blessed One can explain the meaning of this utterance clearly. Venerable sir, having heard it from the Blessed One, the bhikkhus will remember it.” The Blessed One said, “Bhikkhus, if so, listen, pay close attention, I will speak.” Those bhikkhus responded to the Blessed One in assent, and the Blessed One therefore spoke on this matter:\n\n“Bhikkhus, it can be that a bhikkhu attains concentration without having the perception of the earth element as the earth element and so on without having the perception even of forms seen, sounds heard, scents, tastes, and tangibles sensed, mental phenomena cognized, reached, sought, and pondered over by the mind, yet he still has perception.”\n\nThe bhikkhus asked, “Venerable sir, how can it be that a bhikkhu attains concentration without having the perception of the earth element as the earth element and so on without having the perception even of forms seen, sounds heard, scents, tastes, and tangibles sensed, mental phenomena cognized, reached, sought, and pondered over by the mind, yet he still has perception?”\n\nThe Blessed One replied, “Bhikkhus, here a bhikkhu in this Dhamma and Vinaya has this perception: ‘The peaceful, exquisite state is the stilling of all conditioned things, the relinquishment of all defilements of attachment, the destruction of craving, fading away of lust, cessation, Nibbāna.’ Bhikkhus, it can be in this way that a bhikkhu attains concentration without having the perception of the earth element as the earth element, of the water element as the water element, of the fire element as the fire element, of the air element as the air element, of the base of infinite space jhāna as the base of infinite space jhāna, of the base of infinite consciousness jhāna as the base of infinite consciousness jhāna, of the base of nothingness jhāna as the base of nothingness jhāna, of the base of neither-perception-nor-non-perception jhāna as the base of neither-perception-nor-non-perception jhāna, of this world as this world, of the next world as the next world, without having the perception even of forms seen, sounds heard, scents, tastes, and tangibles sensed, mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 534,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 535,
+      "old": "mental object cognized, attained, sought, pondered over with the mind, but must have perception.”\nThe bhikkhus asked, “Friend Sāriputta, how can it be that a bhikkhu attains concentration without having the perception of the earth element as the earth element, and so on, without having perception even in the form seen, the sound heard, the sense object sensed, the mental object",
+      "new": "mental phenomenon cognized, attained, sought, pondered over with the mind, but must have perception.”\nThe bhikkhus asked, “Friend Sāriputta, how can it be that a bhikkhu attains concentration without having the perception of the earth element as the earth element, and so on, without having perception even in the form seen, the sound heard, the sense object sensed, the mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่รู้แจ้ง ที่ถึง ที่แสวงหา ที่ตรองตามด้วยใจ แต่ต้องมีสัญญา”",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 536,
+      "old": "Dasaka-Ekādasakanipāta\n\nin the base of neither-perception-nor-non-perception jhāna that it is the base of neither-perception-nor-non-perception jhāna, in this world that it is this world, in the next world that it is the next world, and need not have perception even in forms seen, sounds heard, senses sensed, mind-objects",
+      "new": "Ekādasakanipāta\n\nin the base of neither-perception-nor-non-perception jhāna that it is the base of neither-perception-nor-non-perception jhāna, in this world that it is this world, in the next world that it is the next world, and need not have perception even in forms seen, sounds heard, senses sensed, mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 538,
+      "old": "Dasaka-Ekādasakanipāta\n\n... is unable to contemplate suffering in the eye\n... is unable to contemplate non-self in the eye\n... is unable to contemplate ending in the eye\n... is unable to contemplate decay in the eye\n... is unable to contemplate fading away in the eye\n... is unable to contemplate cessation in the eye\n... is unable to contemplate relinquishment in the eye (1-8)\n[30-69]\n... is unable to contemplate impermanence in the ear\n... is unable to contemplate impermanence in the nose\n... is unable to contemplate impermanence in the tongue\n... is unable to contemplate impermanence in the body\n... is unable to contemplate impermanence in the mind ... (9-48)\n[70-117] ... in forms ... in sounds ... in odors ... in tastes ... in tangible objects ... in mind-objects ... (49-96)\n[118-165] ... in eye-consciousness ... in ear-consciousness ... in nose-consciousness ... in tongue-consciousness ... in body-consciousness ... in mind-consciousness ... (97-144)\n[166-213] ... in eye-contact ... in ear-contact ... in nose-contact ... in tongue-contact ... in body-contact ... in mind-contact ... (145-192)\n[214-261]\n... in feeling born of eye-contact ... in feeling born of ear-contact ... in feeling born of nose-contact ... in feeling born of tongue-contact ... in feeling born of body-contact ... in feeling born of mind-contact ... (193-240)\n[262-309] ... in perception of forms ... in perception of sounds ... in perception of odors ... in perception of tastes ... in perception of tangible objects ... in perception of mind-objects ... (241-288)\n[310-357] ... in intention regarding forms ... in intention regarding sounds ... in intention regarding odors ... in intention regarding tastes ... in intention regarding tangible objects ... in intention regarding mind-objects",
+      "new": "Ekādasakanipāta\n\n... is unable to contemplate suffering in the eye\n... is unable to contemplate non-self in the eye\n... is unable to contemplate ending in the eye\n... is unable to contemplate decay in the eye\n... is unable to contemplate fading away in the eye\n... is unable to contemplate cessation in the eye\n... is unable to contemplate relinquishment in the eye (1-8)\n[30-69]\n... is unable to contemplate impermanence in the ear\n... is unable to contemplate impermanence in the nose\n... is unable to contemplate impermanence in the tongue\n... is unable to contemplate impermanence in the body\n... is unable to contemplate impermanence in the mind ... (9-48)\n[70-117] ... in forms ... in sounds ... in odors ... in tastes ... in tangible objects ... in mental phenomena ... (49-96)\n[118-165] ... in eye-consciousness ... in ear-consciousness ... in nose-consciousness ... in tongue-consciousness ... in body-consciousness ... in mind-consciousness ... (97-144)\n[166-213] ... in eye-contact ... in ear-contact ... in nose-contact ... in tongue-contact ... in body-contact ... in mind-contact ... (145-192)\n[214-261]\n... in feeling born of eye-contact ... in feeling born of ear-contact ... in feeling born of nose-contact ... in feeling born of tongue-contact ... in feeling born of body-contact ... in feeling born of mind-contact ... (193-240)\n[262-309] ... in perception of forms ... in perception of sounds ... in perception of odors ... in perception of tastes ... in perception of tangible objects ... in perception of mental phenomena ... (241-288)\n[310-357] ... in intention regarding forms ... in intention regarding sounds ... in intention regarding odors ... in intention regarding tastes ... in intention regarding tangible objects ... in intention regarding mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 539,
+      "old": "tactile objects ... in craving for mental phenomena ... (337-384)\n[406-453] ... in applied thought regarding forms ... in applied thought regarding sounds ... in applied thought regarding odors ... in applied thought regarding tastes ... in applied thought regarding tactile objects ... in applied thought regarding mental phenomena ... (385-432)\n[454-501] Bhikkhus, just so, a bhikkhu possessing 11 factors is incapable of discerning impermanence in sustained thought regarding forms\n... incapable of discerning suffering in sustained thought regarding forms\n... incapable of discerning non-self in sustained thought regarding forms\n... incapable of discerning ending in sustained thought regarding forms\n... incapable of discerning passing away in sustained thought regarding forms\n... incapable of discerning fading away in sustained thought regarding forms\n... incapable of discerning cessation in sustained thought regarding forms\n... incapable of discerning relinquishment in sustained thought regarding forms\n... in sustained thought regarding sounds ... in sustained thought regarding odors ... in sustained thought regarding tastes ... in sustained thought regarding tactile objects",
+      "new": "tangible objects ... in craving for mental phenomena ... (337-384)\n[406-453] ... in applied thought regarding forms ... in applied thought regarding sounds ... in applied thought regarding odors ... in applied thought regarding tastes ... in applied thought regarding tangible objects ... in applied thought regarding mental phenomena ... (385-432)\n[454-501] Bhikkhus, just so, a bhikkhu possessing 11 factors is incapable of discerning impermanence in sustained thought regarding forms\n... incapable of discerning suffering in sustained thought regarding forms\n... incapable of discerning non-self in sustained thought regarding forms\n... incapable of discerning ending in sustained thought regarding forms\n... incapable of discerning passing away in sustained thought regarding forms\n... incapable of discerning fading away in sustained thought regarding forms\n... incapable of discerning cessation in sustained thought regarding forms\n... incapable of discerning relinquishment in sustained thought regarding forms\n... in sustained thought regarding sounds ... in sustained thought regarding odors ... in sustained thought regarding tastes ... in sustained thought regarding tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รสตัณหา ... ในโผฏฐัพพตัณหา ... ในธัมมตัณหา ... (๓๓๗-๓๘๔)",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 540,
+      "old": "Dasaka-Ekādasakanipāta",
+      "new": "Ekādasakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกาทสกนิบาต",
+      "basis": "the Thai header line names เอกาทสกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 551,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ถูกต้องโผฏฐัพพะ",
+      "basis": "tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 554,
+      "old": "Mental object",
+      "new": "Mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 134,
+      "old": "s Dhamma and Vinaya clearly knows: ‘Lust has been abandoned definitively by us",
+      "new": "s Dhamma and Vinaya clearly knows: ‘Lust has been abandoned definitively by me",
+      "defect": "The bhikkhu's 'I' rendered 'we'",
+      "thai_evidence": "ราคะเราละได้เด็ดขาด / โทสะเราละได้เด็ดขาด",
+      "basis": "เรา is the one bhikkhu speaking of himself"
+    },
+    {
+      "pdf_page": 134,
+      "old": " further.’ He clearly knows: ‘Irritation has been abandoned definitively by us",
+      "new": " further.’ He clearly knows: ‘Irritation has been abandoned definitively by me",
+      "defect": "The bhikkhu's 'I' rendered 'we'",
+      "thai_evidence": "ราคะเราละได้เด็ดขาด / โทสะเราละได้เด็ดขาด",
+      "basis": "เรา is the one bhikkhu speaking of himself"
+    },
+    {
+      "pdf_page": 134,
+      "old": "d definitively by us, and so on delusion has been abandoned definitively by us",
+      "new": "d definitively by us, and so on delusion has been abandoned definitively by me",
+      "defect": "The bhikkhu's 'I' rendered 'we'",
+      "thai_evidence": "ราคะเราละได้เด็ดขาด / โทสะเราละได้เด็ดขาด",
+      "basis": "เรา is the one bhikkhu speaking of himself"
+    },
+    {
+      "pdf_page": 144,
+      "old": " a bhikkhu, when boasting of his knowledge, says: ‘We know this dhamma, we see this dhamma.’",
+      "new": " a bhikkhu, when boasting of his knowledge, says: ‘I know this dhamma, I see this dhamma.’",
+      "defect": "One bhikkhu's 'I' rendered 'we'",
+      "thai_evidence": "เรารู้ธรรมนี้ เราเห็นธรรมนี้",
+      "basis": "a single bhikkhu boasts; เรา is singular"
+    },
+    {
+      "pdf_page": 144,
+      "old": "s them.)\nIf greed can overpower that bhikkhu ... if irritation ... delusion ... anger ... hostility ... denigration ... domineering",
+      "new": "s them.)\nIf greed can overpower that bhikkhu ... if irritation ... delusion ... anger ... hostility ... denigration ... rivalry",
+      "defect": "ปฬาสะ rendered two ways",
+      "thai_evidence": "ปฬาสะ",
+      "basis": "page 541 and Volume 22 render ปฬาสะ (ความตีเสมอ) 'rivalry'"
+    },
+    {
+      "pdf_page": 144,
+      "old": ". This person does not clearly know in the way that irritation ... delusion ... anger ... hostility ... denigration ... domineering",
+      "new": ". This person does not clearly know in the way that irritation ... delusion ... anger ... hostility ... denigration ... rivalry",
+      "defect": "ปฬาสะ rendered two ways",
+      "thai_evidence": "ปฬาสะ",
+      "basis": "page 541 and Volume 22 render ปฬาสะ (ความตีเสมอ) 'rivalry'"
+    },
+    {
+      "pdf_page": 144,
+      "old": "son.’\nIf greed cannot overpower that bhikkhu ... if irritation ... delusion ... anger ... hostility ... denigration ... domineering",
+      "new": "son.’\nIf greed cannot overpower that bhikkhu ... if irritation ... delusion ... anger ... hostility ... denigration ... rivalry",
+      "defect": "ปฬาสะ rendered two ways",
+      "thai_evidence": "ปฬาสะ",
+      "basis": "page 541 and Volume 22 render ปฬาสะ (ความตีเสมอ) 'rivalry'"
+    },
+    {
+      "pdf_page": 144,
+      "old": "this person. This person clearly knows in the way that irritation, delusion ... anger ... hostility ... denigration ... domineering",
+      "new": "this person. This person clearly knows in the way that irritation, delusion ... anger ... hostility ... denigration ... rivalry",
+      "defect": "ปฬาสะ rendered two ways",
+      "thai_evidence": "ปฬาสะ",
+      "basis": "page 541 and Volume 22 render ปฬาสะ (ความตีเสมอ) 'rivalry'"
+    },
+    {
+      "pdf_page": 144,
+      "old": "dhamma.’ If greed can overpower that bhikkhu ... if irritation ... delusion ... anger ... hostility ... denigration ... domineering",
+      "new": "dhamma.’ If greed can overpower that bhikkhu ... if irritation ... delusion ... anger ... hostility ... denigration ... rivalry",
+      "defect": "ปฬาสะ rendered two ways",
+      "thai_evidence": "ปฬาสะ",
+      "basis": "page 541 and Volume 22 render ปฬาสะ (ความตีเสมอ) 'rivalry'"
+    },
+    {
+      "pdf_page": 346,
+      "old": "4. One of right action can vomit wrong action ...\n4. One of right livelihood",
+      "new": "4. One of right action can vomit wrong action ...\n5. One of right livelihood",
+      "defect": "List number copied from a scan misread (4 for 5)",
+      "thai_evidence": "the list runs right speech, right action 4, right livelihood, right effort 6",
+      "basis": "the number between 4 and 6 is 5"
+    },
+    {
+      "pdf_page": 178,
+      "old": "g himself or having someone else calm discontent.\n6. Is capable of dispelling by the Dhamma remorse that has arisen himself.",
+      "new": "g himself or having someone else calm discontent.\n6. Is capable of dispelling by himself, in accordance with the Dhamma, remorse that has arisen.",
+      "defect": "'himself' attached to the remorse instead of the capability",
+      "thai_evidence": "๖. เป็นผู้สามารถบรรเทาความรำคาญที่เกิดขึ้นได้เองโดยธรรม",
+      "basis": "เอง goes with สามารถ...ได้ (he can do it himself)"
+    },
+    {
+      "pdf_page": 199,
+      "old": "ginning, good in the middle, and good in the end, who proclaims the celibate life complete and fulfilled along with its meaning and phrasing, who is pure, who remembers, is fluent in speech, reflects upon in mind, and penetrates well with view",
+      "new": "ginning, good in the middle, and good in the end, who proclaims the celibate life, pure, complete and fulfilled, along with its meaning and phrasing, who remembers it, is fluent in reciting it, has it thoroughly in mind, and penetrates it well with view",
+      "defect": "Modifiers of the holy life attached to the person",
+      "thai_evidence": "ประกอบพรหมจรรย์พร้อมทั้งอรรถและพยัญชนะ บริสุทธิ์ บริบูรณ์ ครบถ้วน ทรงจำไว้ได้ คล่องปาก ขึ้นใจ",
+      "basis": "บริสุทธิ์ บริบูรณ์ ครบถ้วน describe พรหมจรรย์; ขึ้นใจ is 'by heart' as on page 516"
+    },
+    {
+      "pdf_page": 306,
+      "old": "unded by the Blessed One, to be seen for oneself, immediately effective",
+      "new": "unded by the Blessed One, to be seen for oneself, timeless",
+      "defect": "ไม่ประกอบด้วยกาล rendered 'immediately effective'",
+      "thai_evidence": "ไม่ประกอบด้วยกาล",
+      "basis": "Volumes 21 to 23 render akāliko 'timeless'"
+    },
+    {
+      "pdf_page": 45,
+      "old": " the right states as the Dhammas belonging to the bright side",
+      "new": " the right states as the Dhammas belonging to the white side",
+      "defect": "ฝ่ายขาว rendered two ways",
+      "thai_evidence": "ฝ่ายขาว",
+      "basis": "'white side' is used on page 383"
+    },
+    {
+      "pdf_page": 31,
+      "old": "he venerable Girimānanda's recovery from illness. In this sutta, he explained",
+      "new": "he venerable Girimānanda's recovery from illness. In this sutta, the Buddha explained",
+      "defect": "Ambiguous 'he' could be read as Girimānanda",
+      "thai_evidence": "ทรงอธิบาย ... รับสั่งให้",
+      "basis": "the royal verbs make the Buddha the subject"
+    },
+    {
+      "pdf_page": 115,
+      "old": "Paṇṇāsaka]\n2. Nāthakaraṇavagga 4. Cetokhīlasutta\n23\n\n2.\n4. is doubtful",
+      "new": "Paṇṇāsaka]\n2. Nāthakaraṇavagga 4. Cetokhīlasutta\n23\n\n4. is doubtful",
+      "defect": "A stray list number with no Thai counterpart",
+      "thai_evidence": "๒๓ / ๔. เคลือบแคลงสงสัย",
+      "basis": "the Thai page has no item 2 here; the number is the running header's chapter number"
+    },
+    {
+      "pdf_page": 503,
+      "old": "Paṭhamamahānāmasutta\n[411]\ndoes not succeed",
+      "new": "Paṭhamamahānāmasutta\ndoes not succeed",
+      "defect": "A paragraph marker the Thai page does not have",
+      "thai_evidence": "๒. อนุสสติวรรค ๑. ปฐมมหานามสูตร / ๔๑๑ / มั่นไม่ประสบความสำเร็จ ... (no [๔๑๑] marker; the sentence continues from the previous page)",
+      "basis": "[411] is the printed page number, copied a second time as a marker"
+    }
+  ]
+}

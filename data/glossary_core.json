@@ -1,0 +1,25 @@
+{
+ "note": "Glossary terms that are on at least 10% of the pages of Volumes 11-13 (text of three or fewer letters left out). They are sent on every page when only the glossary terms for the page are sent, so the model keeps seeing the common spellings.",
+ "terms": [
+  "พระผู้มีพระภาค",
+  "พระพุทธเจ้า",
+  "ตถาคต",
+  "ภิกษุทั้งหลาย",
+  "ภิกษุ",
+  "พราหมณ์",
+  "พระสุตตันตปิฎก",
+  "ทีฆนิกาย",
+  "มัชฌิมนิกาย",
+  "ทิฏฐิ",
+  "โลก",
+  "ฯลฯ",
+  "พรหมจรรย์",
+  "อรหันต",
+  "กิเลส",
+  "อกุศล",
+  "กุศล",
+  "สติ",
+  "สมาธิ",
+  "ปัญญา"
+ ]
+}

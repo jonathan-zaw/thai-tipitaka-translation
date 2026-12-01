@@ -1,0 +1,901 @@
+{
+  "note": "Reviewed corrections to Volume 17 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 397,
+      "old": "14. Aññaṃjī",
+      "new": "14. Aññaṃjīvaṃaññaṃsarīraṃ Sutta\n15. Hotitathāgato Sutta\n16. Nahotitathāgato Sutta\n17. Hoticanacahotitathāgato Sutta\n18. Nevahotinanahotitathāgato Sutta",
+      "defect": "The model stopped (MAX_TOKENS) in the middle of the list of sutta titles",
+      "thai_evidence": "๑๔. อัญญังชีวังอัญญังสรีรังสูตร ๑๕. โหติตถาคโตสูตร ๑๖. นโหติตถาคโตสูตร ๑๗. โหติจนจโหติตถาคโตสูตร ๑๘. เนวโหตินนโหติตถาคโตสูตร",
+      "basis": "the list is completed from the Thai page's own titles, romanized as the same volume spells the sutta titles in its body"
+    },
+    {
+      "pdf_page": 117,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "คือ ปุถุชนในโลกนี้ผู้ไม่ได้สดับ พิจารณาเห็นรูปว่า ‘นั่นของเรา เราเป็นนั่น",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 120,
+      "old": "An educated noble disciple",
+      "new": "An instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เป็นปัจจุบันเลย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่อาลัยในวิญญาณที่เป็น",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 122,
+      "old": "g thus, an educated noble disciple, and so",
+      "new": "g thus, an instructed noble disciple, and so",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 122,
+      "old": "g thus, an educated noble disciple becomes",
+      "new": "g thus, an instructed noble disciple becomes",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 209,
+      "old": "ikkhus, an educated noble disciple clearly",
+      "new": "ikkhus, an instructed noble disciple clearly",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "พระผู้มีพระภาคตรัสว่า “ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับ รู้ชัดความเกิดขึ้น",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 209,
+      "old": "g thus, an educated noble disciple becomes",
+      "new": "g thus, an instructed noble disciple becomes",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "พระผู้มีพระภาคตรัสว่า “ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับ รู้ชัดความเกิดขึ้น",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 218,
+      "old": "the educated noble disciple",
+      "new": "the instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "อริยสาวกทำอะไรให้พินาศ ไม่ก่ออะไร",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 231,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "พระผู้มีพระภาคตรัสตอบว่า “ภิกษุ ปุถุชนในโลกนี้ผู้ไม่ได้สดับ ไม่ได้เห็น",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 259,
+      "old": "A learned noble disciple",
+      "new": "An instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“เพราะเหตุนั้นแล ฯลฯ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ...",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 282,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“เพราะเหตุนั้นแล ฯลฯ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ...",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 306,
+      "old": "\nThis is called an educated noble disciple who is not held",
+      "new": "\nThis is called an instructed noble disciple who is not held",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "นี้เรียกว่า อริยสาวกผู้ได้สดับ ไม่ถูกเครื่องพันธนาการคือรูปจองจำไว้ ไม่ถูก",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 306,
+      "old": " this is called an educated noble disciple who is not held",
+      "new": " this is called an instructed noble disciple who is not held",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "นี้เรียกว่า อริยสาวกผู้ได้สดับ ไม่ถูกเครื่องพันธนาการคือรูปจองจำไว้ ไม่ถูก",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 334,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มี",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 341,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มี",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 342,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มี",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 360,
+      "old": "lf.\nRādha, seeing thus, an educated noble disciple and so on clearly knows",
+      "new": "lf.\nRādha, seeing thus, an instructed noble disciple and so on clearly knows",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ราธะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อ",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 360,
+      "old": "se.\nRādha, seeing thus, an educated noble disciple and so on clearly knows",
+      "new": "se.\nRādha, seeing thus, an instructed noble disciple and so on clearly knows",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ราธะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อ",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 410,
+      "old": "the educated noble disciple",
+      "new": "the instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ใด้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 412,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูป",
+      "basis": "the volume's other pages and Volumes 12–16 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 11,
+      "old": "Gandhabbarakāya",
+      "new": "Gandhabbakāya",
+      "defect": "Misspelled Pali name",
+      "thai_evidence": "๑๐. คันธัพพกายสังยุต",
+      "basis": "คันธัพพกาย is Gandhabbakāya, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 45,
+      "old": "Gandhabbarāya",
+      "new": "Gandhabbakāya",
+      "defect": "Misspelled Pali name",
+      "thai_evidence": "คันธัพพกายสังยุต แปลว่า ประมวลเรื่องเทพผู้นับเนื่องในหมู่คันธัพพเทพ",
+      "basis": "คันธัพพกาย is Gandhabbakāya, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 47,
+      "old": "Gandhabbalāya",
+      "new": "Gandhabbakāya",
+      "defect": "Misspelled Pali name",
+      "thai_evidence": "เป็นผู้อยู่ร่วมกับเทพเหล่านั้น มีเนื้อหาสาระคล้ายคันธัพพกายสังยุตในสังยุตนี้",
+      "basis": "คันธัพพกาย is Gandhabbakāya, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 502,
+      "old": "Gandhabbarāya",
+      "new": "Gandhabbakāya",
+      "defect": "Misspelled Pali name",
+      "thai_evidence": "๑๐. คันธัพพกายสังยุต",
+      "basis": "คันธัพพกาย is Gandhabbakāya, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 64,
+      "old": "11. Pabhaṅgusutta\n4. Natumhākavagga\n1. Natumhākasutta\n2. Dutiyanatumhākasutta\n3. Aññatarabhikkhusutta\n4. Dutiya-aññatarabhikkhusutta",
+      "new": "11. Pabhaṅgusutta\nOn What Breaks Up\n4. Natumhākavagga\nThe Chapter on What Is Not Yours\n1. Natumhākasutta\nOn What Is Not Yours\n2. Dutiyanatumhākasutta\nOn What Is Not Yours, the Second Discourse\n3. Aññatarabhikkhusutta\nOn a Certain Bhikkhu Asking a Question\n4. Dutiya-aññatarabhikkhusutta\nOn a Certain Bhikkhu Asking a Question, the Second Discourse",
+      "defect": "Six subtitle lines of the contents were left out of the English",
+      "thai_evidence": "ว่าด้วยสิ่งที่แตกสลาย / หมวดว่าด้วยสิ่งที่ไม่ใช่ของเธอทั้งหลาย / ว่าด้วยสิ่งที่ไม่ใช่ของเธอทั้งหลาย / ... สูตรที่ ๒ / ว่าด้วยภิกษุรูปหนึ่งทูลถามปัญหา / ... สูตรที่ ๒",
+      "basis": "the missing lines are translated from the Thai subtitles printed under each title"
+    },
+    {
+      "pdf_page": 330,
+      "old": "d.\n\n11. Nipphidābahulasu",
+      "new": "d.\n\n11. Nibbidābahulasu",
+      "defect": "Misspelled Pali word",
+      "thai_evidence": "๑๑. นิพพิทาพหุลสูตร",
+      "basis": "นิพพิทา is nibbidā (disenchantment), as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 330,
+      "old": "leventh Nipphidābahulasu",
+      "new": "leventh Nibbidābahulasu",
+      "defect": "Misspelled Pali word",
+      "thai_evidence": "๑๑. นิพพิทาพหุลสูตร",
+      "basis": "นิพพิทา is nibbidā (disenchantment), as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 12,
+      "old": " there is a self 20 and cling",
+      "new": " there is a self in 20 ways and cling",
+      "defect": "The twenty forms of sakkāyadiṭṭhi stated as 'a self 20'",
+      "thai_evidence": "สักกายทิฏฐิ ๒๐ คือ ความเห็นว่าเป็นกายของตน ๒๐ ประการ",
+      "basis": "the contents (page 61) gives the same entry as 'the view that there is a self in twenty ways'; the glossary term is unchanged. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 12,
+      "old": " there is a self 20 is the vi",
+      "new": " there is a self in 20 ways is the vi",
+      "defect": "The twenty forms of sakkāyadiṭṭhi stated as 'a self 20'",
+      "thai_evidence": "สักกายทิฏฐิ ๒๐ คือ ความเห็นว่าเป็นกายของตน ๒๐ ประการ",
+      "basis": "the contents (page 61) gives the same entry as 'the view that there is a self in twenty ways'; the glossary term is unchanged. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 19,
+      "old": "If it were not mine, even my requisites would not be mine",
+      "new": "If I were not, even my requisites would not be",
+      "defect": "First clause of the exclamation changed",
+      "thai_evidence": "ถ้าเราไม่พึงมี แม้บริขารของเราก็ไม่พึงมี",
+      "basis": "the Thai is 'if I were not', not 'if it were not mine'. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 69,
+      "old": "4. Channasutta",
+      "new": "8. Channasutta",
+      "defect": "Sutta number copied from a misread scan digit",
+      "thai_evidence": "๔. ฉันนสูตร (the digit ๘ is read ๔ by the scan)",
+      "basis": "Khemakasutta is 7 and Rāhulasutta is 9; the body headings read 8. Channasutta. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 107,
+      "old": "the form-sign, the Tathāgata has abandoned completely, cut off at the root, made like a palm stump, cleared of its ground, made non-existent, unable to arise again in the future. Therefore, the wise call the Tathāgata ‘on",
+      "new": "the form-sign, the Tathāgata has abandoned completely, cut off at the root, made like a palm stump, with only its site remaining, made non-existent, unable to arise again in the future. Therefore, the wise call the Tathāgata ‘on",
+      "defect": "เหลือแต่พื้นที่ (left only the site) rendered as cleared of its ground",
+      "thai_evidence": "ตัดรากถอนโคนไปแล้ว เหลือแต่พื้นที่ ทำให้ไม่มี",
+      "basis": "the Thai says only the site is left. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 107,
+      "old": "enomenon-sign, the Tathāgata has abandoned completely, cut off at the root, made like a palm stump, cleared of its ground, made non-existent, unable to arise again in the future. Therefore, the wise call the Tathāgata ‘on",
+      "new": "enomenon-sign, the Tathāgata has abandoned completely, cut off at the root, made like a palm stump, with only its site remaining, made non-existent, unable to arise again in the future. Therefore, the wise call the Tathāgata ‘on",
+      "defect": "เหลือแต่พื้นที่ (left only the site) rendered as cleared of its ground",
+      "thai_evidence": "ตัดรากถอนโคนไปแล้ว เหลือแต่พื้นที่ ทำให้ไม่มี",
+      "basis": "the Thai says only the site is left. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 355,
+      "old": "rm will be completely abandoned by you, cut off at the root, made like a palm tree stump, deprived of its site, rendered non-existent, unable to arise again in the future.\nYou should abandon desire, l",
+      "new": "rm will be completely abandoned by you, cut off at the root, made like a palm tree stump, with only its site remaining, rendered non-existent, unable to arise again in the future.\nYou should abandon desire, l",
+      "defect": "เหลือแต่พื้นที่ (left only the site) rendered as deprived of its site",
+      "thai_evidence": "ถอนโคนไปแล้ว เหลือแต่พื้นที่ ทำให้ไม่มี",
+      "basis": "the Thai says only the site is left, not that the site is removed. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 355,
+      "old": "y abandoned by you, cut off at the root, made like a palm tree stump, deprived of its site, rendered non-existent, unable to arise again in the future ... in pe",
+      "new": "y abandoned by you, cut off at the root, made like a palm tree stump, with only its site remaining, rendered non-existent, unable to arise again in the future ... in pe",
+      "defect": "เหลือแต่พื้นที่ (left only the site) rendered as deprived of its site",
+      "thai_evidence": "ถอนโคนไปแล้ว เหลือแต่พื้นที่ ทำให้ไม่มี",
+      "basis": "the Thai says only the site is left, not that the site is removed. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 355,
+      "old": "ns will be completely abandoned by you, cut off at the root, made like a palm tree stump, deprived of its site, rendered non-existent, unable to arise again in the future.\nYou should abandon desire, l",
+      "new": "ns will be completely abandoned by you, cut off at the root, made like a palm tree stump, with only its site remaining, rendered non-existent, unable to arise again in the future.\nYou should abandon desire, l",
+      "defect": "เหลือแต่พื้นที่ (left only the site) rendered as deprived of its site",
+      "thai_evidence": "ถอนโคนไปแล้ว เหลือแต่พื้นที่ ทำให้ไม่มี",
+      "basis": "the Thai says only the site is left, not that the site is removed. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 355,
+      "old": "y abandoned by you, cut off at the root, made like a palm tree stump, deprived of its site, rendered non-existent, unable to arise again in the future.”\n\nThe te",
+      "new": "y abandoned by you, cut off at the root, made like a palm tree stump, with only its site remaining, rendered non-existent, unable to arise again in the future.”\n\nThe te",
+      "defect": "เหลือแต่พื้นที่ (left only the site) rendered as deprived of its site",
+      "thai_evidence": "ถอนโคนไปแล้ว เหลือแต่พื้นที่ ทำให้ไม่มี",
+      "basis": "the Thai says only the site is left, not that the site is removed. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 355,
+      "old": "1. and the attachment",
+      "new": "and the attachment",
+      "defect": "A list number added where the Thai page begins mid-sentence",
+      "thai_evidence": "และความยึดมั่นอันเป็นเหตุที่ใจเข้าไปตั้งมั่น",
+      "basis": "the Thai has no numeral at that point. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 517,
+      "old": "663/346, 664/387",
+      "new": "663/386, 664/387",
+      "defect": "Page reference copied from a misread scan digit",
+      "thai_evidence": "นมส้ม ๖๖๒/๓๘๕,๖๖๓/๓๔๖",
+      "basis": "the same references for fresh milk read 386 and the volume's pages run in order. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 40,
+      "old": "tangibles (phoṭṭhabba), and mental phenomena.\n\n3. Viññāṇa Sutta: On Consciousness. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of consciousness, namely, eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and mind-consciousness.\n\n4. Samphassa Sutta: On Contact. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of contact, namely, eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact.\n\n5. Samphassajā Sutta: On Feeling Born of Contact. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of feeling, namely, feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, feeling born of body-contact, and feeling born of mind-contact.\n\n6. Rūpasaññā Sutta: On Perception of Form. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of perception, namely, perception of forms, perception of sounds, perception of odors, perception of tastes, perception of tangibles, and perception of mental phenomena.\n\n7. Rūpasañcetanā Sutta: On Volition Regarding Form. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of volition, namely, volition regarding forms, volition regarding sounds, volition regarding odors, volition regarding tastes, volition regarding tangibles",
+      "new": "tangible objects (phoṭṭhabba), and mental phenomena.\n\n3. Viññāṇa Sutta: On Consciousness. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of consciousness, namely, eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and mind-consciousness.\n\n4. Samphassa Sutta: On Contact. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of contact, namely, eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact.\n\n5. Samphassajā Sutta: On Feeling Born of Contact. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of feeling, namely, feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, feeling born of body-contact, and feeling born of mind-contact.\n\n6. Rūpasaññā Sutta: On Perception of Form. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of perception, namely, perception of forms, perception of sounds, perception of odors, perception of tastes, perception of tangible objects, and perception of mental phenomena.\n\n7. Rūpasañcetanā Sutta: On Volition Regarding Form. It has the same content as the Cakkhu Sutta, except that in this discourse he raised and explained the six types of volition, namely, volition regarding forms, volition regarding sounds, volition regarding odors, volition regarding tastes, volition regarding tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ใน ๖ คือ จักขุ (ตา) โสตะ (หู) ฆานะ (จมูก) ชิวหา (ลิ้น) กาย และมโน (ใจ)",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 41,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รสตัณหา โผฏฐัพพตัณหา และธัมมตัณหา",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 105,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๔ที่อาศัย หมายถึงอารมณ์ ๖ (คือ รูป เสียง กลิ่น รส โผฏฐัพพะ ธรรมารมณ์) (สํ.ข.อ. ๒/๓/๒๘๕-๒๘๖)",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 122,
+      "old": "no further task for the sake of this state.’”\nThe second, the Dukkhasutta, ends.\n\n3. Anattasutta\nOn What Is Nonself\n[14]\nThe incident took place in Sāvatthī.\nThe Blessed One said, “Bhikkhus, form is nonself; feeling is nonself; perception is nonself; volitional formations are nonself; consciousness is nonself.\nBhikkhus, seeing thus, an instructed noble disciple becomes disenchanted even with form, becomes disenchanted even with feeling, becomes disenchanted even with perception, becomes disenchanted even with volitional formations, becomes disenchanted even with consciousness. Becoming disenchanted, he becomes dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge: ‘Liberated.’ He clearly knows: ‘Birth is ended, the celibate life has been lived out, what should be done has been completed, there is no further task for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\nThe second, the Dukkhasutta, ends.\n\n3. Anattasutta\nOn What Is Nonself\n[14]\nThe incident took place in Sāvatthī.\nThe Blessed One said, “Bhikkhus, form is nonself; feeling is nonself; perception is nonself; volitional formations are nonself; consciousness is nonself.\nBhikkhus, seeing thus, an instructed noble disciple becomes disenchanted even with form, becomes disenchanted even with feeling, becomes disenchanted even with perception, becomes disenchanted even with volitional formations, becomes disenchanted even with consciousness. Becoming disenchanted, he becomes dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge: ‘Liberated.’ He clearly knows: ‘Birth is ended, the celibate life has been lived out, what should be done has been completed, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 124,
+      "old": "nothing further for the sake of this state.’”¹\n\nThe fifth, the Yaṃdukkhasutta, ends.\n\n6. Yadanattāsutta\nOn That Which Is Nonself\n\n[17] The setting was in Sāvatthī.\n\nThe Blessed One said, “Bhikkhus, form is nonself. Whatever is nonself, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nFeeling is nonself, and so on.\nPerception is nonself, and so on.\nVolitional formations are nonself, and so on.\n\nConsciousness is nonself. Whatever is nonself, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, the instructed noble disciple seeing thus, and so on, clearly knows: ‘... there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”¹\n\nThe fifth, the Yaṃdukkhasutta, ends.\n\n6. Yadanattāsutta\nOn That Which Is Nonself\n\n[17] The setting was in Sāvatthī.\n\nThe Blessed One said, “Bhikkhus, form is nonself. Whatever is nonself, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nFeeling is nonself, and so on.\nPerception is nonself, and so on.\nVolitional formations are nonself, and so on.\n\nConsciousness is nonself. Whatever is nonself, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, the instructed noble disciple seeing thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 125,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 126,
+      "old": "no other task for the sake of this state.”¹\nThe eighth Sahetudukkkhasutta is finished.\n\n9. Sahetuanattasutta\nOn What Is Nonself Along With Causes and Conditions\n[20]\nThe setting was in Sāvatthī.\nThe Blessed One said, “Bhikkhus, form is nonself. Even the causes and conditions for the arising of form are nonself. Form arisen from what is nonself, how could it be self?\nFeeling is nonself and so on\nPerception is nonself and so on\nVolitional formations are nonself and so on\nConsciousness is nonself. Even the causes and conditions for the arising of consciousness are nonself. Consciousness arisen from what is nonself, how could it be self?\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ... there is no other task for the sake of this state",
+      "new": "no other task for the sake of this state anymore.”¹\nThe eighth Sahetudukkkhasutta is finished.\n\n9. Sahetuanattasutta\nOn What Is Nonself Along With Causes and Conditions\n[20]\nThe setting was in Sāvatthī.\nThe Blessed One said, “Bhikkhus, form is nonself. Even the causes and conditions for the arising of form are nonself. Form arisen from what is nonself, how could it be self?\nFeeling is nonself and so on\nPerception is nonself and so on\nVolitional formations are nonself and so on\nConsciousness is nonself. Even the causes and conditions for the arising of consciousness are nonself. Consciousness arisen from what is nonself, how could it be self?\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 143,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ท้ากิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนื้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 157,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 164,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 170,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 172,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ฯลฯ ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 175,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ฯลฯ ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 178,
+      "old": "of smells (perception of smell)\n4. Perception of tastes (perception of taste)\n5. Perception of tangibles (perception of tangible)\n6. Perception of mind-objects (perception of mind-object)\nThis is called perception.\nWith the arising of contact, there is the arising of perception. With the cessation of contact, there is the cessation of perception.\nThis noble eightfold path is the path of practice leading to the cessation of perception, namely:\n1. Right view and so on 8. Right concentration\nBhikkhus, whatever ascetics or brahmins truly know perception in this way and so on, those ascetics or brahmins are said to have no round of rebirth for manifesting again.\nWhat are volitional formations?\nNamely, these six classes of volition:\n1. Volition regarding forms (volition regarding form)\n2. Volition regarding sounds (volition regarding sound)\n3. Volition regarding smells (volition regarding smell)\n4. Volition regarding tastes (volition regarding taste)\n5. Volition regarding tangibles",
+      "new": "of odors (perception of smell)\n4. Perception of tastes (perception of taste)\n5. Perception of tangible objects (perception of tangible)\n6. Perception of mind-objects (perception of mind-object)\nThis is called perception.\nWith the arising of contact, there is the arising of perception. With the cessation of contact, there is the cessation of perception.\nThis noble eightfold path is the path of practice leading to the cessation of perception, namely:\n1. Right view and so on 8. Right concentration\nBhikkhus, whatever ascetics or brahmins truly know perception in this way and so on, those ascetics or brahmins are said to have no round of rebirth for manifesting again.\nWhat are volitional formations?\nNamely, these six classes of volition:\n1. Volition regarding forms (volition regarding form)\n2. Volition regarding sounds (volition regarding sound)\n3. Volition regarding odors (volition regarding smell)\n4. Volition regarding tastes (volition regarding taste)\n5. Volition regarding tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "(ความหมายรู้กลิ่น)",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 183,
+      "old": "odours\n4. Perception of tastes\n5. Perception of tactile objects",
+      "new": "odors\n4. Perception of tastes\n5. Perception of tangible objects",
+      "defect": "British spelling odour in an American-spelling book; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๕. โผฏฐัพพสัญญา",
+      "basis": "one wording, tangible objects, is used in every volume; the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 198,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 210,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 212,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 218,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 223,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 234,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 237,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 239,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 242,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป,",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 254,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 259,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อครามเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 276,
+      "old": "no further work for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "หลุดพ้น เมื่อจิตหลุดพ้นแล้ว ก็รู้ว่า ‘หลุดพ้นแล้ว’ รู้ชัดว่า ฯลฯ ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 282,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 286,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 325,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 334,
+      "old": "no further task for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "กิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”๑",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 335,
+      "old": "no other duty for this state further",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "กิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 338,
+      "old": "no other task for the sake of this state any further",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "กิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 343,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "กิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 346,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 356,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 357,
+      "old": "no other task for this state again.’”\nThe second Māradhammasutta is finished.\n3. Aniccasutta\nOn the Impermanent\n[172]\nThe story arose in Sāvatthī.\nSitting in a suitable place, the Venerable Rādha asked the Blessed One this: “Venerable sir, that which the Blessed One spoke of as ‘the impermanent, the impermanent,’ what is the impermanent?”\nThe Blessed One answered: “Rādha, form is impermanent, feeling is impermanent, perception is impermanent, volitional formations are impermanent, consciousness is impermanent.\nRādha, a noble disciple who has heard, seeing thus, and so on, clearly knows: ‘... there is no other task for this state again",
+      "new": "no other task for the sake of this state anymore.’”\nThe second Māradhammasutta is finished.\n3. Aniccasutta\nOn the Impermanent\n[172]\nThe story arose in Sāvatthī.\nSitting in a suitable place, the Venerable Rādha asked the Blessed One this: “Venerable sir, that which the Blessed One spoke of as ‘the impermanent, the impermanent,’ what is the impermanent?”\nThe Blessed One answered: “Rādha, form is impermanent, feeling is impermanent, perception is impermanent, volitional formations are impermanent, consciousness is impermanent.\nRādha, a noble disciple who has heard, seeing thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ราธะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 358,
+      "old": "no other task for the sake of this state again.’”\nThe fourth discourse, Aniccadhamma Sutta, is finished.\n\n5. Dukkha Sutta\nOn That Which Is Suffering\n[174]\nThe setting was Sāvatthī.\nSitting in a suitable place, the venerable Rādha asked the Blessed One this: “Venerable sir, regarding that which the Blessed One said, ‘Suffering, suffering,’ what is suffering?”\nThe Blessed One replied: “Rādha, form is suffering; feeling is suffering; perception is suffering; volitional formations are suffering; consciousness is suffering.\nRādha, seeing thus, an instructed noble disciple and so on clearly knows: ‘... there is no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore.’”\nThe fourth discourse, Aniccadhamma Sutta, is finished.\n\n5. Dukkha Sutta\nOn That Which Is Suffering\n[174]\nThe setting was Sāvatthī.\nSitting in a suitable place, the venerable Rādha asked the Blessed One this: “Venerable sir, regarding that which the Blessed One said, ‘Suffering, suffering,’ what is suffering?”\nThe Blessed One replied: “Rādha, form is suffering; feeling is suffering; perception is suffering; volitional formations are suffering; consciousness is suffering.\nRādha, seeing thus, an instructed noble disciple and so on clearly knows: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ราธะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 359,
+      "old": "no further task for the sake of this state.’”\nThe sixth discourse, the Dukkhadhammasutta, is finished.\n\n7. Anattasutta\nOn What Is Not-Self\n[176]\nThe setting was Sāvatthī.\nSitting in a suitable place, the Venerable Rādha asked the Blessed One this: “Venerable sir, regarding that which the Blessed One said: ‘Not-self, not-self,’ how is it not-self?”\nThe Blessed One replied: “Rādha,\nform is not-self,\nfeeling is not-self,\nperception is not-self, volitional formations are not-self, consciousness is not-self.\nRādha, a noble disciple who has heard, seeing thus, and so on, clearly knows: ‘... there is no further task for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\nThe sixth discourse, the Dukkhadhammasutta, is finished.\n\n7. Anattasutta\nOn What Is Not-Self\n[176]\nThe setting was Sāvatthī.\nSitting in a suitable place, the Venerable Rādha asked the Blessed One this: “Venerable sir, regarding that which the Blessed One said: ‘Not-self, not-self,’ how is it not-self?”\nThe Blessed One replied: “Rādha,\nform is not-self,\nfeeling is not-self,\nperception is not-self, volitional formations are not-self, consciousness is not-self.\nRādha, a noble disciple who has heard, seeing thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ราธะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 360,
+      "old": "no further work for this state of being.’”\nThe eighth discourse, Anattadhammasutta, ends.\n\n9. Khayadhammasutta\nDiscourse on That Which Is of a Nature to Cease\n[178]\nThe incident took place in Sāvatthī.\nSitting in a suitable place, the venerable Rādha addressed the Blessed One with these words: “Venerable sir, regarding that which the Blessed One said: ‘That which is of a nature to cease, that which is of a nature to cease,’ what is that which is of a nature to cease?”\nThe Blessed One answered, “Rādha, form is of a nature to cease. Feeling is of a nature to cease. Perception is of a nature to cease. Volitional formations are of a nature to cease. Consciousness is of a nature to cease.\nRādha, seeing thus, an instructed noble disciple and so on clearly knows: ‘... there is no further work for this state of being",
+      "new": "no other task for the sake of this state anymore.’”\nThe eighth discourse, Anattadhammasutta, ends.\n\n9. Khayadhammasutta\nDiscourse on That Which Is of a Nature to Cease\n[178]\nThe incident took place in Sāvatthī.\nSitting in a suitable place, the venerable Rādha addressed the Blessed One with these words: “Venerable sir, regarding that which the Blessed One said: ‘That which is of a nature to cease, that which is of a nature to cease,’ what is that which is of a nature to cease?”\nThe Blessed One answered, “Rādha, form is of a nature to cease. Feeling is of a nature to cease. Perception is of a nature to cease. Volitional formations are of a nature to cease. Consciousness is of a nature to cease.\nRādha, seeing thus, an instructed noble disciple and so on clearly knows: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ราธะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 418,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "(ความหมายรู้กลิ่น) ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 419,
+      "old": "tangibles) ...\ndhammasañcetanā (volition regarding mind-objects) is impermanent, subject to change, and of an alterable nature.\nBhikkhus, whoever has faith and firm conviction in these dhammas in this way, this person we call ‘a faith-follower and so on will attain enlightenment in days to come.’”\nThe seventh, the Rūpasañcetanāsutta, ends.\n\n8. Rūpataṇhāsutta\nOn Craving for Forms\n[309]\nThe story arose at Sāvatthī.\nThe Blessed One said, “Bhikkhus, rūpataṇhā (craving for forms) is impermanent, subject to change, and of an alterable nature.\nSaddataṇhā (craving for sounds) and so on\ngandhataṇhā (craving for odors) ...\nrasataṇhā (craving for tastes) ...\nphoṭṭhabbataṇhā (craving for tangibles",
+      "new": "tangible objects) ...\ndhammasañcetanā (volition regarding mind-objects) is impermanent, subject to change, and of an alterable nature.\nBhikkhus, whoever has faith and firm conviction in these dhammas in this way, this person we call ‘a faith-follower and so on will attain enlightenment in days to come.’”\nThe seventh, the Rūpasañcetanāsutta, ends.\n\n8. Rūpataṇhāsutta\nOn Craving for Forms\n[309]\nThe story arose at Sāvatthī.\nThe Blessed One said, “Bhikkhus, rūpataṇhā (craving for forms) is impermanent, subject to change, and of an alterable nature.\nSaddataṇhā (craving for sounds) and so on\ngandhataṇhā (craving for odors) ...\nrasataṇhā (craving for tastes) ...\nphoṭṭhabbataṇhā (craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพสัญเจตนา (ความจำนงโผฏฐัพพะ) ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 423,
+      "old": "tangibles ...\nThe arising, persisting, birth, and manifestation of mental phenomena is the arising of suffering, the persisting of disease, the manifestation of aging and death.\nBhikkhus, but the cessation, subsiding, non-persistence of form is the cessation of suffering, the subsiding of disease, the non-persistence of aging and death.\nThe cessation, subsiding, non-persistence of sounds and so on of odors ... of tastes ... of tangibles",
+      "new": "tangible objects ...\nThe arising, persisting, birth, and manifestation of mental phenomena is the arising of suffering, the persisting of disease, the manifestation of aging and death.\nBhikkhus, but the cessation, subsiding, non-persistence of form is the cessation of suffering, the subsiding of disease, the non-persistence of aging and death.\nThe cessation, subsiding, non-persistence of sounds and so on of odors ... of tastes ... of tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "แห่งโผฏฐัพพะ ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 430,
+      "old": "odours ...\ndesire and lust for flavours ...\ndesire and lust for tangibles",
+      "new": "odors ...\ndesire and lust for flavours ...\ndesire and lust for tangible objects",
+      "defect": "British spelling odour in an American-spelling book; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ฉันทราคะในโผฏฐัพพะ ...",
+      "basis": "one wording, tangible objects, is used in every volume; the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 433,
+      "old": "tangibles ...\nDesire and lust for intention regarding dhammas, this is a defilement of the mind.\nBhikkhus, whenever a bhikkhu and so on in things that should be realized through direct knowledge.\"\nThe seventh discourse, Sañcetanāsutta, is finished.\n\n8. Taṇhāsutta\nAbout Craving\n[329]\nThe story arose in Sāvatthī.\nThe Blessed One said, “Bhikkhus, desire and lust for craving for forms, this is a defilement of the mind.\nDesire and lust for craving for sounds and so on\nDesire and lust for craving for odors ...\nDesire and lust for craving for tastes ...\nDesire and lust for craving for tangibles",
+      "new": "tangible objects ...\nDesire and lust for intention regarding dhammas, this is a defilement of the mind.\nBhikkhus, whenever a bhikkhu and so on in things that should be realized through direct knowledge.\"\nThe seventh discourse, Sañcetanāsutta, is finished.\n\n8. Taṇhāsutta\nAbout Craving\n[329]\nThe story arose in Sāvatthī.\nThe Blessed One said, “Bhikkhus, desire and lust for craving for forms, this is a defilement of the mind.\nDesire and lust for craving for sounds and so on\nDesire and lust for craving for odors ...\nDesire and lust for craving for tastes ...\nDesire and lust for craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ฉันทราคะในโผฏฐัพพสัญเจตนา ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 432,
+      "old": "lust for tactile perception",
+      "new": "lust for tangible-object perception",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก สังยุตตนิกาย ขันธวารวรรค",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 66,
+      "old": "he Characteristic of Non-Self\n4. Mahālisutta\nOn Prince Mahāli\n9. Ādittasutta\nOn Things That",
+      "new": "he Characteristic of Non-Self\n8. Mahālisutta\nOn Prince Mahāli\n9. Ādittasutta\nOn Things That",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 70,
+      "old": "the Simile of the Leashed Dog\n4. Dutiyagaddulabaddhasutta\nOn the Simile of the Leashed Dog,",
+      "new": "the Simile of the Leashed Dog\n8. Dutiyagaddulabaddhasutta\nOn the Simile of the Leashed Dog,",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 451,
+      "old": "ha-uposathasutta\n7. Sutasutta\n4. Dutiyasutasutta\n9. Tatiyasutasutta\n10. Catutthasutasutta\n1",
+      "new": "ha-uposathasutta\n7. Sutasutta\n8. Dutiyasutasutta\n9. Tatiyasutasutta\n10. Catutthasutasutta\n1",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 150,
+      "old": "ppropriate Dhamma\n\n[34]\nThe setting was in",
+      "new": "ppropriate Dhamma\n\n[39]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๔] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 38, [39], 40; the number printed in the scan layer (34) is a misread"
+    },
+    {
+      "pdf_page": 247,
+      "old": "enerable Anurādha\n\n[46]\nAt one time, the B",
+      "new": "enerable Anurādha\n\n[86]\nAt one time, the B",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๖] สมัยหนึ่ง พระผู้มีพระภาคประทับอยู่ ณ กูฏาคารศาลา ป่ามหาวัน",
+      "basis": "the paragraph numbers run 85, [86], 87; the number printed in the scan layer (46) is a misread"
+    },
+    {
+      "pdf_page": 277,
+      "old": "the Cow-Dung Lump\n\n[46]\nThe setting was in",
+      "new": "the Cow-Dung Lump\n\n[96]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๖] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 95, [96], 97; the number printed in the scan layer (46) is a misread"
+    },
+    {
+      "pdf_page": 349,
+      "old": "ading to Existence\n[166]\nThe setting was in",
+      "new": "ading to Existence\n[162]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๖๖] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 161, [162], 163; the number printed in the scan layer (166) is a misread"
+    },
+    {
+      "pdf_page": 364,
+      "old": " What Is Suffering\n[146]\n“Rādha, whatever i",
+      "new": " What Is Suffering\n[186]\n“Rādha, whatever i",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๘๓] “ราธะ สิ่งใดเป็นธรรมของมาร๑ เธอพึงละฉันทะ ราคะ ฉันทราคะ",
+      "basis": "the paragraph numbers run 185, [186], 187; the number printed in the scan layer (146) is a misread"
+    },
+    {
+      "pdf_page": 365,
+      "old": "d.\n\n7. Anattasutta\n[184]\n“Rādha, whatever i",
+      "new": "d.\n\n7. Anattasutta\n[188]\n“Rādha, whatever i",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๘๗] “ราธะ สิ่งใดมีทุกข์เป็นธรรมดา ฯลฯ",
+      "basis": "the paragraph numbers run 187, [188], 189; the number printed in the scan layer (184) is a misread"
+    },
+    {
+      "pdf_page": 369,
+      "old": "ds.\n5. Dukkhasutta\n[199]\n“Rādha, whatever i",
+      "new": "ds.\n5. Dukkhasutta\n[198]\n“Rādha, whatever i",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๙๖] “ราธะ สิ่งใดไม่เที่ยง ฯลฯ",
+      "basis": "the paragraph numbers run 197, [198], 199; the number printed in the scan layer (199) is a misread"
+    },
+    {
+      "pdf_page": 371,
+      "old": "ature of Cessation\n[604]\nThe setting was at",
+      "new": "ature of Cessation\n[205]\nThe setting was at",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๐๔] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 204, [205], 206; the number printed in the scan layer (604) is a misread"
+    },
+    {
+      "pdf_page": 392,
+      "old": "he World Is Finite\n[616]\nThe story arose in",
+      "new": "he World Is Finite\n[216]\nThe story arose in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๑๖] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 215, [216], 217; the number printed in the scan layer (616) is a misread"
+    },
+    {
+      "pdf_page": 416,
+      "old": "\n4. Samphassasutta\n[104]\nThe setting was in",
+      "new": "\n4. Samphassasutta\n[305]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๐๔]",
+      "basis": "the paragraph numbers run 304, [305], 306; the number printed in the scan layer (104) is a misread"
+    },
+    {
+      "pdf_page": 418,
+      "old": "\nOn Form Intention\n[304]\nThe setting was in",
+      "new": "\nOn Form Intention\n[308]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๐๗]",
+      "basis": "the paragraph numbers run 307, [308], 309; the number printed in the scan layer (304) is a misread"
+    },
+    {
+      "pdf_page": 426,
+      "old": "course on Volition\n[314]\nThe setting was in",
+      "new": "course on Volition\n[318]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๑๔]",
+      "basis": "the paragraph numbers run 317, [318], 319; the number printed in the scan layer (314) is a misread"
+    },
+    {
+      "pdf_page": 492,
+      "old": "ration as the Root\n[674] The setting was in",
+      "new": "ration as the Root\n[678] The setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๗๔] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 677, [678], 679; the number printed in the scan layer (674) is a misread"
+    },
+    {
+      "pdf_page": 498,
+      "old": "gga\n[13. Jhāna\n404\n[704]\n\" ...\n1. Some indi",
+      "new": "gga\n[13. Jhāna\n404\n[708]\n\" ...\n1. Some indi",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๗๐๔] \"...",
+      "basis": "the paragraph numbers run 707, [708], 709; the number printed in the scan layer (704) is a misread"
+    },
+    {
+      "pdf_page": 67,
+      "old": "hat Entices to Lust\n7. Rādhasutta\nOn Vene",
+      "new": "hat Entices to Lust\n9. Rādhasutta\nOn Vene",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๒. อรหันตวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 71,
+      "old": "Be Fully Understood\n4. Samaṇasutta\nOn Asc",
+      "new": "Be Fully Understood\n5. Samaṇasutta\nOn Asc",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. อันตวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 80,
+      "old": "ath of Stream-entry\n1. Vātasutta\nOn the V",
+      "new": "ath of Stream-entry\n2. Vātasutta\nOn the V",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๐. วยธัมมสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 168,
+      "old": ". Dutiyanicca Sutta\n4. Samanupassanā Sutt",
+      "new": ". Dutiyanicca Sutta\n5. Samanupassanā Sutt",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๑.ขันธ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 196,
+      "old": "paripavattana Sutta\n4. Sattaṭṭhāna Sutta\n",
+      "new": "paripavattana Sutta\n5. Sattaṭṭhāna Sutta\n",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑ อเหตุกวาทะ หมายถึงลัทธิที่ปฏิเสธเหตุปัจจัยที่ทำให้สัตว์บริสุทธิ์ หรือเศร้าหมอง (สํ.ข.อ. ๒/๖๒/๓๐๗)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 247,
+      "old": "gata is born again.\n6. After death, the T",
+      "new": "gata is born again.\n2. After death, the T",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "มัชฌิมปัณณาสก์ ๔. เถรวรรค ๔. อนุรารสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 293,
+      "old": "tion (right action)\n4. Right livelihood (",
+      "new": "tion (right action)\n5. Right livelihood (",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. กามตัณหา (ความทะยานอยากในกาม)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 329,
+      "old": "nself, Discourse 3\n[144]\nThe setting was in",
+      "new": "nself, Discourse 3\n[145]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๔] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 371,
+      "old": "6. Māradhammasutta\n3. Aniccasutta\n4. Aniccadhammasutta\n4",
+      "new": "2. Māradhammasutta\n3. Aniccasutta\n4. Aniccadhammasutta\n5",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. อุปนิสินนวรรค ๑๒. นิโรธธัมมสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 545,
+      "old": "14",
+      "new": "18",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๖. ผศ.ดร.จิรพัฒน์ ประพันธ์วิทยา",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    }
+  ]
+}

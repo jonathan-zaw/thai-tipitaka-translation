@@ -1,0 +1,349 @@
+{
+  "note": "Reviewed corrections to Volume 21 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 12,
+      "old": "ta\n2. Saṅgaha Sutta\n1. Sīha Sutta\n4. Agga",
+      "new": "ta\n2. Saṅgaha Sutta\n3. Sīha Sutta\n4. Agga",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. อุรุเวควรรค มี ๑๐ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 15,
+      "old": "4. Dutiyakhamasutta\n6. Ubhayasutta\n7. Mahāmoggallānasutta\n8. Sāriputtasutta\n9. Sasaṅkhārasutta\n10. Yuganaddhasutta\n3. Sañcetanīyavagga contains 10 suttas, namely:\n1. Cetanāsutta\n2. Vibhattisutta\n3. Mahākoṭṭhitasutta\n4. Ānandasutta\n4",
+      "new": "5. Dutiyakhamasutta\n6. Ubhayasutta\n7. Mahāmoggallānasutta\n8. Sāriputtasutta\n9. Sasaṅkhārasutta\n10. Yuganaddhasutta\n3. Sañcetanīyavagga contains 10 suttas, namely:\n1. Cetanāsutta\n2. Vibhattisutta\n3. Mahākoṭṭhitasutta\n4. Ānandasutta\n5",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๕. อาภาวรรค มี ๑๐ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 17,
+      "old": "4. Paṭhamamaggasutta\n6. Dutiyamaggasutta\n7. Paṭhamavohārapathasutta\n8. Dutiyavohārapathasutta\n9. Ahirikasutta\n10. Duppaññasutta\n11. Kavisutta\n4. Kammavagga has 11 suttas, namely:\n1. Saṅkhittasutta\n2. Vitthārasutta\n3. Soṇakāyanasutta\n4. Paṭhamasikkhāpadasutta\n4. Dutiyasikkhāpadasutta\n6. Ariyamaggasutta\n7. Bojjhaṅgasutta\n8. Sāvajjhasutta\n9. Abyāpajjhasutta\n10. Samaṇasutta\n11. Sappurisānisaṁsasutta\n5. Āpattibhayavagga has 11 suttas, namely:\n1. Saṅghabhedakasutta\n2. Āpattibhayasutta\n3. Sikkhānisaṁsasutta\n4. Seyyasutta\n4",
+      "new": "5. Paṭhamamaggasutta\n6. Dutiyamaggasutta\n7. Paṭhamavohārapathasutta\n8. Dutiyavohārapathasutta\n9. Ahirikasutta\n10. Duppaññasutta\n11. Kavisutta\n4. Kammavagga has 11 suttas, namely:\n1. Saṅkhittasutta\n2. Vitthārasutta\n3. Soṇakāyanasutta\n4. Paṭhamasikkhāpadasutta\n5. Dutiyasikkhāpadasutta\n6. Ariyamaggasutta\n7. Bojjhaṅgasutta\n8. Sāvajjhasutta\n9. Abyāpajjhasutta\n10. Samaṇasutta\n11. Sappurisānisaṁsasutta\n5. Āpattibhayavagga has 11 suttas, namely:\n1. Saṅghabhedakasutta\n2. Āpattibhayasutta\n3. Sikkhānisaṁsasutta\n4. Seyyasutta\n5",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. ทุจจริตวรรค มี ๑๑ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 23,
+      "old": "tactile objects, and mental objects",
+      "new": "tangible objects, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ในอารมณ์ทั้ง ๖ คือ รูป เสียง กลิ่น รส โผฏฐัพพะ และธรรมารมณ์ แต่ละอารมณ์",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 89,
+      "old": "the Four Requisites\n4. Ariyavaṃsa Sutta\nO",
+      "new": "the Four Requisites\n8. Ariyavaṃsa Sutta\nO",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๙. ตติยอคติสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 90,
+      "old": " Non-Decline Dhamma\n4. Paṭilīnasutta\nOn t",
+      "new": " Non-Decline Dhamma\n8. Paṭilīnasutta\nOn t",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. จักกวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 92,
+      "old": "he Koḷiyan Daughter\n4. Sudatta Sutta\nDisc",
+      "new": "he Koḷiyan Daughter\n8. Sudatta Sutta\nDisc",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๒. ทุตยปุญญาภิสันทสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 93,
+      "old": "oyal Snake Families\n4. Devadatta Sutta\nOn",
+      "new": "oyal Snake Families\n8. Devadatta Sutta\nOn",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. พรหมสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 95,
+      "old": "he Eldest Royal Son\n4. Saṁyojanasutta\nOn ",
+      "new": "he Eldest Royal Son\n8. Saṁyojanasutta\nOn ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๕. ตโมตมสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 97,
+      "old": "ns Compared to Mice\n4. Balivaddasutta\nOn ",
+      "new": "ns Compared to Mice\n8. Balivaddasutta\nOn ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๗. มูสิกสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 99,
+      "old": "Virtue, Discourse 2\n4. Nikkaṭṭha Sutta\nOn",
+      "new": "Virtue, Discourse 2\n8. Nikkaṭṭha Sutta\nOn",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๙. อานันทอัจฉริยสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 101,
+      "old": "ower of Mindfulness\n9. Paṭisaṅkhānabala S",
+      "new": "ower of Mindfulness\n5. Paṭisaṅkhānabala S",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. จตุตถปัณณาสก์",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 108,
+      "old": "Speech, Discourse 1\n4. Dutiyavohārapathas",
+      "new": "Speech, Discourse 1\n8. Dutiyavohārapathas",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. ทุจจริตวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 133,
+      "old": "a\n2. Papatita Sutta\n1. Paṭhamakhata Sutta",
+      "new": "a\n2. Papatita Sutta\n3. Paṭhamakhata Sutta",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑ มุนี ในที่นี้หมายถึงพระขีณาสพ (องฺ.จตุกฺก.อ. ๒/๑๐/๒๘๙)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 139,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ลิ้มรสทางลิ้น ... ถูกต้องโผฏฐัพพะทางกาย ... รู้ธรรมารมณ์ทางใจแล้ว ไม่รวบถือ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 151,
+      "old": "mind-objects cognized ⁶ that the world with its devas, Māras, and Brahmās, and this generation of beings with its ascetics and brahmins, devas, and humans have reached, sought, and reflected on with the mind completely, therefore the world calls him ‘Tathāgata.’\n\nBecause on whatever night the Tathāgata awakens, and on whatever night he attains final Nibbāna, whatever word he speaks, utters, and expounds in the interval between these, all that is truly just so, not otherwise, therefore the world calls him ‘Tathāgata.’\n\nBecause as the Tathāgata speaks, so he acts; as he acts, so he speaks, therefore the world calls him ‘Tathāgata.’\n\n3. Uruvelavagga 3. Loka Sutta\n\n¹ The world refers to the noble truth of suffering (Aṅg.Catukka.Aṭṭha. 2/23/301)\n² Awakened to refers to having realized with the knowledge of the path of arahantship (Aṅg.Catukka.Aṭṭha. 2/23/301)\n³ Forms seen here refers to the form base (the base that is form) (Aṅg.Catukka.Aṭṭha. 2/23/301)\n⁴ Sounds heard here refers to the sound base (the base that is sound) (Aṅg.Catukka.Aṭṭha. 2/23/301)\n⁵ Sensations sensed here refers to the odor base (the base that is odor), the flavor base (the base that is flavor), and the tangible base (the base that is tangible), because they are states that a person defines only after reaching them (Aṅg.Catukka.Aṭṭha. 2/23/301)\n⁶ Mind-objects cognized here refers to mind-objects",
+      "new": "mental phenomena cognized ⁶ that the world with its devas, Māras, and Brahmās, and this generation of beings with its ascetics and brahmins, devas, and humans have reached, sought, and reflected on with the mind completely, therefore the world calls him ‘Tathāgata.’\n\nBecause on whatever night the Tathāgata awakens, and on whatever night he attains final Nibbāna, whatever word he speaks, utters, and expounds in the interval between these, all that is truly just so, not otherwise, therefore the world calls him ‘Tathāgata.’\n\nBecause as the Tathāgata speaks, so he acts; as he acts, so he speaks, therefore the world calls him ‘Tathāgata.’\n\n3. Uruvelavagga 3. Loka Sutta\n\n¹ The world refers to the noble truth of suffering (Aṅg.Catukka.Aṭṭha. 2/23/301)\n² Awakened to refers to having realized with the knowledge of the path of arahantship (Aṅg.Catukka.Aṭṭha. 2/23/301)\n³ Forms seen here refers to the form base (the base that is form) (Aṅg.Catukka.Aṭṭha. 2/23/301)\n⁴ Sounds heard here refers to the sound base (the base that is sound) (Aṅg.Catukka.Aṭṭha. 2/23/301)\n⁵ Sensations sensed here refers to the odor base (the base that is odor), the flavor base (the base that is flavor), and the tangible base (the base that is tangible), because they are states that a person defines only after reaching them (Aṅg.Catukka.Aṭṭha. 2/23/301)\n⁶ Mental phenomena cognized here refers to mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพราะตถาคตตรัสรู้รูปที่ได้เห็น๓ เสียงที่ได้ฟัง๔ อารมณ์ที่ได้ทราบ๕ ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 175,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้ธรรมารมณ์ทางใจแล้ว ไม่รวบถือ ไม่แยกถือ ย่อมปฏิบัติเพื่อสำรวมมนินทรีย์ซึ่ง",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 234,
+      "old": "st Dhammas, Second\n[74]\nBhikkhus, there ar",
+      "new": "st Dhammas, Second\n[75]\nBhikkhus, there ar",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๗๔] ภิกษุทั้งหลาย ธรรมอันเลิศ ๔ ประการนี้",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 240,
+      "old": "42",
+      "new": "82",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒. ทุติย",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 262,
+      "old": "it and Non-Benefit\n[98]\nBhikkhus, these fo",
+      "new": "it and Non-Benefit\n[99]\nBhikkhus, these fo",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒. ทุติย",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 286,
+      "old": "6",
+      "new": "2",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. ความซื่อตรง",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 303,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เป็นเหตุทำให้ต่างกันระหว่างอริยสาวกผู้",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 305,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เป็นเหตุทำให้ต่างกันระหว่างอริยสาวกผู้ได้สดับกับปุถุชนผู้ไม่ได้สดับ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 345,
+      "old": "he patient practice\n1. The practice of ta",
+      "new": "he patient practice\n3. The practice of ta",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "จักขุนทรีย์ ฟังเสียงทางหู ... ดมกลิ่นทางจมูก ... ลิ้มรสทางลิ้น ... ถูกต้องโผฏฐัพพะ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 366,
+      "old": "174",
+      "new": "179",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔. จตุตถ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 370,
+      "old": "tta\n4. Ānanda Sutta\n4. Upavāṇa Sutta\n6. Ā",
+      "new": "tta\n4. Ānanda Sutta\n5. Upavāṇa Sutta\n6. Ā",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๔. จตุตถ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 410,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "... ถูกต้องโผฏฐัพพะทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้วไม่ดีใจ ไม่เสียใจ",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 423,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ทางใจแล้ว ไม่รวบถือ ไม่แยกถือ ย่อมปฏิบัติเพื่อสำรวมในมนินทรีย์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 425,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "แล้ว ทำกิจที่ควรทำเสร็จแล้วไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป, ภิกษุทั้งหลาย",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 439,
+      "old": "605",
+      "new": "205",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๐๕] ภิกษุทั้งหลาย เราจักแสดงอสัตบุรุษและอสัตบุรุษที่ยิ่งกว่าอสัตบุรุษ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 454,
+      "old": "Has wrong intention\n2. Has wrong speech\n4",
+      "new": "Has wrong intention\n3. Has wrong speech\n4",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. ปาณาติปาตีสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 489,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "กิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป” จึงเป็นอันว่าท่าน",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 532,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่รู้แจ้ง",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 15,
+      "old": "1. Saṅkhittasutta 2. Vitthārasutta 3. Asubhasutta 4. Paṭhamakhamasutta",
+      "new": "1. Saṅkhittasutta\n2. Vitthārasutta\n3. Asubhasutta\n4. Paṭhamakhamasutta",
+      "defect": "Four numbered list items run together on one line",
+      "thai_evidence": "๑. สังขิตตสูตร ๒. วิตถารสูตร ๓. อสุภสูตร ๔. ปฐมขมสูตร",
+      "basis": "the Thai prints each as its own numbered item; the list runs 1 to 10 and the 5th (misread ๔ in the scan) is already on its own line"
+    },
+    {
+      "pdf_page": 416,
+      "old": "those women from this day forward. I will not be angry",
+      "new": "those women. From this day forward I will not be angry",
+      "defect": "'From this day forward' attached to the wrong clause",
+      "thai_evidence": "เหล่านั้นตั้งแต่วันนี้เป็นต้นไป หม่อมฉันจักไม่โกรธ",
+      "basis": "the phrase opens Mallikā's vow not to be angry; her supremacy over the women is already past"
+    },
+    {
+      "pdf_page": 471,
+      "old": "in the present life) 4, (Aṅ.Catukka",
+      "new": "in the present life) 5, (Aṅ.Catukka",
+      "defect": "Count of views copied from a scan misread (๔ for ๕)",
+      "thai_evidence": "ทิฏฐธัมมนิพพานวาทะ (...) ๔ under 'ทิฏฐิ ๖๒'",
+      "basis": "the listed counts 4+4+4+4+2+16+8+8+7 make 57; the 62 views of the Brahmajālasutta need 5 for this one"
+    },
+    {
+      "pdf_page": 253,
+      "old": "(4) heedfulness (non-negligence)",
+      "new": "(5) heedfulness (non-negligence)",
+      "defect": "Item number of a variant list is wrong",
+      "thai_evidence": "(๒) ทาน (๓) สทารสันโดษ ... (๕) อัปปมาทะ",
+      "basis": "the variant replaces items 2, 3 and 5 of the five-item list; truthfulness (4) is kept"
+    },
+    {
+      "pdf_page": 345,
+      "old": "he abandons it, dispels it, brings it to an end",
+      "new": "he abandons it, dispels it, calms it, brings it to an end",
+      "defect": "A verb the Thai has was dropped",
+      "thai_evidence": "ละ บรรเทา ทำให้สงบ ทำให้หมดสิ้นไป ทำให้ถึงความไม่มี",
+      "basis": "the Thai lists five verbs; the English had four"
+    },
+    {
+      "pdf_page": 345,
+      "old": "he abandons them, dispels them, brings them to an end",
+      "new": "he abandons them, dispels them, calms them, brings them to an end",
+      "defect": "A verb the Thai has was dropped",
+      "thai_evidence": "ละ บรรเทา ทำให้สงบ ทำให้หมดสิ้นไป ทำให้ถึงความไม่มี",
+      "basis": "the Thai lists five verbs; the English had four"
+    },
+    {
+      "pdf_page": 389,
+      "old": "3. Sūtasutta",
+      "new": "3. Sutasutta",
+      "defect": "Sutta name misspelled",
+      "thai_evidence": "๓. สูตสูตร (the scan's spelling of สุตสูตร)",
+      "basis": "the sutta is spelled Sutasutta on page 19 and elsewhere in the volume"
+    },
+    {
+      "pdf_page": 16,
+      "old": "Sūtasutta",
+      "new": "Sutasutta",
+      "defect": "Sutta name misspelled",
+      "thai_evidence": "สูตสูตร (the scan's spelling of สุตสูตร)",
+      "basis": "the sutta is spelled Sutasutta on page 19 and elsewhere in the volume"
+    },
+    {
+      "pdf_page": 14,
+      "old": "2. Dutiyavalāhakasutta 3. Kumbhasutta\n4. Udakarahadasutta 5. Ambhasutta 6. ...",
+      "new": "2. Dutiyavalāhakasutta\n3. Kumbhasutta\n4. Udakarahadasutta\n5. Ambasutta\n6. ...",
+      "defect": "Numbered list items run together on one line; Ambasutta misspelled",
+      "thai_evidence": "๓. กุมภสูตร ๔. อุทกรหทสูตร ๕. อัมพสูตร ๖........",
+      "basis": "each numbered item is its own entry; อัมพ is amba (the Thai prints item 6 as dots, kept as dots)"
+    },
+    {
+      "pdf_page": 14,
+      "old": "namely: 1. Kesisutta\n2. Javasutta 3. Patodasutta",
+      "new": "namely:\n1. Kesisutta\n2. Javasutta\n3. Patodasutta",
+      "defect": "Numbered list items run together on one line",
+      "thai_evidence": "๑. เกสิสูตร ๒. ชวสูตร ๓. ปโตทสูตร",
+      "basis": "each numbered item is its own entry"
+    }
+  ]
+}

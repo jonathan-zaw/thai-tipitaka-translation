@@ -1,0 +1,261 @@
+{
+  "note": "Reviewed corrections to Volume 13 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 54,
+      "old": "[ ๕๐]",
+      "new": "[50]",
+      "defect": "A Thai digit in the English",
+      "thai_evidence": "[ ๕๐]",
+      "basis": "digits ๕๐ are 50"
+    },
+    {
+      "pdf_page": 56,
+      "old": "bhikkhusหลาย times",
+      "new": "bhikkhus many times",
+      "defect": "A Thai word left in the English",
+      "thai_evidence": "พระผู้มีพระภาคและพระสาวกหลายครั้ง",
+      "basis": "หลาย means many"
+    },
+    {
+      "pdf_page": 497,
+      "old": "Here, alms (ทาน) refers to material gifts (dāna)",
+      "new": "Here, dāna (alms) refers to material offerings (deyyadhamma)",
+      "defect": "A Thai word left in the English, and the term glossed by itself",
+      "thai_evidence": "๑ ทาน ในที่นี้หมายถึงไทยธรรม",
+      "basis": "ทาน is dāna and ไทยธรรม is deyyadhamma"
+    },
+    {
+      "pdf_page": 158,
+      "old": "nothing further for the sake of this state.⁵’\n\n¹ It is called the plane of misery (apāya) because it is devoid of growth, that is, progress or happiness. It is called a bad destination (duggati) because it is a destination, that is, a basis of suffering. It is called perdition (vinipāta) because it is a place of ruin for beings who do evil. It is called hell (niraya) because it is devoid of pleasure, due to being a place with no comfort. (M.Mū.A. 1/153/358)\n² Taints (āsava) refers to defilements that are accumulated or ferment in the continuity of the mind, flowing and suffusing to stain the mind when encountering various sense objects. There are 4 kinds: (1) kāmāsava, the taint of sensuality, (2) bhavāsava, the taint of existence, (3) diṭṭhāsava, the taint of views, (4) avijjāsava, the taint of ignorance (according to Abhi.Vi. (trans.) 35/437/586–587). But the Suttas categorize them as 3 because they include the taint of views within the taint of existence. (M.Mū.A. 1/14/68)\n³⁻⁴ See footnotes 1–2, item 2 (Kandaraka Sutta), page 3 in this volume.\n⁵ There is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.⁵’\n\n¹ It is called the plane of misery (apāya) because it is devoid of growth, that is, progress or happiness. It is called a bad destination (duggati) because it is a destination, that is, a basis of suffering. It is called perdition (vinipāta) because it is a place of ruin for beings who do evil. It is called hell (niraya) because it is devoid of pleasure, due to being a place with no comfort. (M.Mū.A. 1/153/358)\n² Taints (āsava) refers to defilements that are accumulated or ferment in the continuity of the mind, flowing and suffusing to stain the mind when encountering various sense objects. There are 4 kinds: (1) kāmāsava, the taint of sensuality, (2) bhavāsava, the taint of existence, (3) diṭṭhāsava, the taint of views, (4) avijjāsava, the taint of ignorance (according to Abhi.Vi. (trans.) 35/437/586–587). But the Suttas categorize them as 3 because they include the taint of views within the taint of existence. (M.Mū.A. 1/14/68)\n³⁻⁴ See footnotes 1–2, item 2 (Kandaraka Sutta), page 3 in this volume.\n⁵ There is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สิ้นแล้ว อยู่จบพรหมจรรย์แล้ว๓ ทำกิจที่ควรทำเสร็จแล้ว๔ ไม่มีกิจอื่นเพื่อความเป็น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 255,
+      "old": "nothing further for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 287,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๑ อุปธิวิเวก ในที่นี้หมายถึงความสงัดจากกามคุณ ๕ ประการ (คือ รูป เสียง กลิ่น รส โผฏฐัพพะ) (ม.ม.อ.",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 297,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว๒ ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป๓",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 378,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 383,
+      "old": "no further work for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีก",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 388,
+      "old": "odours cognizable by the nose and so on with tastes cognizable by the tongue and so on with tangibles cognizable by the body that are desirable, pleasing, agreeable, charming, inciting desire, and arousing lust. At a later time, having known as it really is the arising, the cessation, the gratification, the danger, and the escape in the case of tangibles, having abandoned craving for tangibles, having dispelled the fever born of tangibles, he dwells free from thirst, with an inwardly peaceful mind. Māgaṇḍiya, what would you have to say to that person?”\n“Master Gotama, I have nothing to say.”\n\n[211] “Māgaṇḍiya, formerly when I was a householder leading the home life, I was fully provided and furnished with the five strands of sensual pleasure, gratifying myself with forms cognizable by the eye that are desirable, pleasing, agreeable, charming, inciting desire, and arousing lust and so on with sounds cognizable by the ear and so on with odours cognizable by the nose and so on with tastes cognizable by the tongue and so on. Formerly when I was a householder leading the home life, I was fully provided and furnished with the five strands of sensual pleasure, gratifying myself with tangibles",
+      "new": "odors cognizable by the nose and so on with tastes cognizable by the tongue and so on with tangible objects cognizable by the body that are desirable, pleasing, agreeable, charming, inciting desire, and arousing lust. At a later time, having known as it really is the arising, the cessation, the gratification, the danger, and the escape in the case of tangible objects, having abandoned craving for tangible objects, having dispelled the fever born of tangible objects, he dwells free from thirst, with an inwardly peaceful mind. Māgaṇḍiya, what would you have to say to that person?”\n“Master Gotama, I have nothing to say.”\n\n[211] “Māgaṇḍiya, formerly when I was a householder leading the home life, I was fully provided and furnished with the five strands of sensual pleasure, gratifying myself with forms cognizable by the eye that are desirable, pleasing, agreeable, charming, inciting desire, and arousing lust and so on with sounds cognizable by the ear and so on with odors cognizable by the nose and so on with tastes cognizable by the tongue and so on. Formerly when I was a householder leading the home life, I was fully provided and furnished with the five strands of sensual pleasure, gratifying myself with tangible objects",
+      "defect": "British spelling odour in an American-spelling book; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "การบำเรอด้วยเสียงที่พึงรู้แจ้งทางหู ฯลฯ ด้วยกลิ่นที่พึงรู้แจ้งทางจมูก ฯลฯ ด้วยรสที่พึง",
+      "basis": "one wording, tangible objects, is used in every volume; the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 389,
+      "old": "tangibles cognizable by the body that are desirable, pleasing, agreeable, lovely, captivating, and enticing, he conducts himself well in body, conducts himself well in speech, conducts himself well in mind. After death he would be born in a good destination, a heavenly world, he would be born among the gods of the Tāvatiṃsa heaven. That young god, surrounded by a group of nymphs in the Nandavana grove, fully endowed and furnished with divine strands of sensual pleasure, amusing himself in that Tāvatiṃsa heavenly world, saw a householder or a householder’s son who was fully endowed and furnished with the five strands of sensual pleasure, amusing himself.\n\n¹ Delight separated from sensual pleasures and unskillful qualities refers to delight in the attainment of fruition resulting from the fourth jhāna. (M.M.A. 2/211/159)\n² Inferior pleasure refers to pleasure born of the five human strands of sensual pleasure (namely: forms, sounds, odors, tastes, tangibles",
+      "new": "tangible objects cognizable by the body that are desirable, pleasing, agreeable, lovely, captivating, and enticing, he conducts himself well in body, conducts himself well in speech, conducts himself well in mind. After death he would be born in a good destination, a heavenly world, he would be born among the gods of the Tāvatiṃsa heaven. That young god, surrounded by a group of nymphs in the Nandavana grove, fully endowed and furnished with divine strands of sensual pleasure, amusing himself in that Tāvatiṃsa heavenly world, saw a householder or a householder’s son who was fully endowed and furnished with the five strands of sensual pleasure, amusing himself.\n\n¹ Delight separated from sensual pleasures and unskillful qualities refers to delight in the attainment of fruition resulting from the fourth jhāna. (M.M.A. 2/211/159)\n² Inferior pleasure refers to pleasure born of the five human strands of sensual pleasure (namely: forms, sounds, odors, tastes, tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พาใจให้กำหนัด ฯลฯ ด้วยเสียงที่พึงรู้แจ้งทางหู ฯลฯ ด้วยกลิ่นที่พึงรู้แจ้งทางจมูก",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 390,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ด้วยเสียงที่พึงรู้แจ้งทางหู ฯลฯ ด้วยกลิ่นที่พึงรู้แจ้งทางจมูก ฯลฯ ด้วยรสที่พึง",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 391,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "“ไม่ใช่ ท่านพระโคดม ข้อนั้นเพราะเหตุไร เพราะเมื่อยังมีโรค กิจที่เกี่ยวกับ",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 415,
+      "old": "no other task for the sake of this state any further",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 469,
+      "old": "no further work for this existence",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 475,
+      "old": "no further work for the sake of this state.”’ The speech of those ascetics and brahmins becomes laughable, low, empty, and thoroughly absurd.”\nThe Blessed One said: “Kaccāna, those ascetics and brahmins who, while not knowing the beginning and not seeing the end, still assert: ‘We clearly know: “Birth is destroyed, the celibate life has been lived, what had to be done has been done, there is no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore.”’ The speech of those ascetics and brahmins becomes laughable, low, empty, and thoroughly absurd.”\nThe Blessed One said: “Kaccāna, those ascetics and brahmins who, while not knowing the beginning and not seeing the end, still assert: ‘We clearly know: “Birth is destroyed, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ขีณาสพ อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ปลงภาระได้แล้ว บรรลุ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 496,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "“ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 640,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป๑”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 668,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว๑ ทำกิจที่ควรทำเสร็จแล้ว๒ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 752,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 756,
+      "old": "Odour",
+      "new": "Odor",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "กลิ่น",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 387,
+      "old": "the body has tactile object as its delight",
+      "new": "the body has tangible object as its delight",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เป็นที่ยินดี ฯลฯ กายมีการสัมผัสเป็นที่ยินดี ฯลฯ ใจมีธรรมารมณ์เป็นที่ยินดี",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 181,
+      "old": "4. Potaliya Sutta\n\n[34]\nIt was in this con",
+      "new": "4. Potaliya Sutta\n\n[38]\nIt was in this con",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๔] เรากล่าวไว้แล้วเช่นนี้แลว่า ‘บุคคลพึงละการนินทาและการประทุษ-",
+      "basis": "the paragraph numbers run 37, [38], 39; the number printed in the scan layer (34) is a misread"
+    },
+    {
+      "pdf_page": 353,
+      "old": "hamma and Vinaya!\n\n[194]\nBhikkhus, there is",
+      "new": "hamma and Vinaya!\n\n[184]\nBhikkhus, there is",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๙๔] ภิกษุทั้งหลาย คำอธิบายสัจจะ ๔ ประการมีอยู่ เมื่อยกคำอธิบาย",
+      "basis": "the paragraph numbers run 183, [184], 185; the number printed in the scan layer (194) is a misread"
+    },
+    {
+      "pdf_page": 481,
+      "old": "him, and departed.\n[246]\nĀnanda, at that ti",
+      "new": "him, and departed.\n[286]\nĀnanda, at that ti",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๘๕] อานนท์ ครั้งนั้น ช่างหม้อชื่อฆฏิการะและโชติปาลมาณพได้เข้า",
+      "basis": "the paragraph numbers run 285, [286], 287; the number printed in the scan layer (246) is a misread"
+    },
+    {
+      "pdf_page": 485,
+      "old": "that world again.\n\n[689] Great King, at one",
+      "new": "that world again.\n\n[289] Great King, at one",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๘๙] มหาบพิตร สมัยหนึ่ง อาตมภาพอยู่ที่นิคมชื่อเวคฬิงคะนั้นเอง",
+      "basis": "the paragraph numbers run 288, [289], 290; the number printed in the scan layer (689) is a misread"
+    },
+    {
+      "pdf_page": 613,
+      "old": " of the mantras.”\n\n[345]\nThe student Uttara",
+      "new": " of the mantras.”\n\n[385]\nThe student Uttara",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "(๔) มณีแก้ว (๕) นางแก้ว (๖) คหบดีแก้ว (๗) ปริณายกแก้ว",
+      "basis": "the paragraph numbers run 384, [385], 386; the number printed in the scan layer (345) is a misread"
+    },
+    {
+      "pdf_page": 662,
+      "old": "ues of the Buddha\n\n[414]\nHow is a person on",
+      "new": "ues of the Buddha\n\n[418]\nHow is a person on",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๑๔] บุคคลเป็นผู้ไม่ทำตนให้เดือดร้อน ไม่หมั่นประกอบในการทำตน",
+      "basis": "the paragraph numbers run 417, [418], 419; the number printed in the scan layer (414) is a misread"
+    },
+    {
+      "pdf_page": 673,
+      "old": "tues of the Buddha\n[465]\nWhen those brahmin",
+      "new": "tues of the Buddha\n[425]\nWhen those brahmin",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๖๕] เมื่อพวกพราหมณ์กล่าวอย่างนี้แล้ว จังกีพราหมณ์ได้กล่าวว่า",
+      "basis": "the paragraph numbers run 424, [425], 426; the number printed in the scan layer (465) is a misread"
+    },
+    {
+      "pdf_page": 11,
+      "old": ". Mahāmāluṅkyasutta\n4. Bhaddālisutta\n6. L",
+      "new": ". Mahāmāluṅkyasutta\n5. Bhaddālisutta\n6. L",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. คหปติวรรค มี ๑๐ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 184,
+      "old": "tes equanimity...\n\n[44]\nHouseholder, it is",
+      "new": "tes equanimity...\n\n[45]\nHouseholder, it is",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑. คหปติ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 520,
+      "old": "314",
+      "new": "315",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔. ราช",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    }
+  ]
+}

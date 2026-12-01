@@ -1,0 +1,221 @@
+{
+  "note": "Reviewed corrections to Volume 11 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 242,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ทิพย์ กลิ่นทิพย์ รสทิพย์ โผฏฐัพพะทิพย์ จุติจากเทวโลกนั้นแล้วมาสู่ความเป็น",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 274,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ยศทิพย์ ความเป็นใหญ่ทิพย์ รูปทิพย์ เสียงทิพย์ กลิ่นทิพย์ รสทิพย์ โผฏฐัพพะทิพย์",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 362,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ดมกลิ่นทางจมูก ... ลิ้มรสทางลิ้น ... ถูกต้องโผฏฐัพพะทางกาย ... รู้แจ้งธรรมารมณ์",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 396,
+      "old": "tangibles (determining perception of tangibles)\n6. Perception of mind-objects (determining perception of mind-objects)\nSixfold group of intention¹\n1. Intention regarding forms (volition regarding forms)\n2. Intention regarding sounds (volition regarding sounds)\n3. Intention regarding odors (volition regarding odors)\n4. Intention regarding tastes (volition regarding tastes)\n5. Intention regarding tangibles (volition regarding tangibles)\n6. Intention regarding mind-objects (volition regarding mind-objects)\nSixfold group of craving²\n1. Craving for forms (craving for forms)\n2. Craving for sounds (craving for sounds)\n3. Craving for odors (craving for odors)\n4. Craving for tastes (craving for tastes)\n5. Craving for tangibles (craving for tangibles",
+      "new": "tangible objects (determining perception of tangible objects)\n6. Perception of mind-objects (determining perception of mind-objects)\nSixfold group of intention¹\n1. Intention regarding forms (volition regarding forms)\n2. Intention regarding sounds (volition regarding sounds)\n3. Intention regarding odors (volition regarding odors)\n4. Intention regarding tastes (volition regarding tastes)\n5. Intention regarding tangible objects (volition regarding tangible objects)\n6. Intention regarding mind-objects (volition regarding mind-objects)\nSixfold group of craving²\n1. Craving for forms (craving for forms)\n2. Craving for sounds (craving for sounds)\n3. Craving for odors (craving for odors)\n4. Craving for tastes (craving for tastes)\n5. Craving for tangible objects (craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๕. โผฏฐัพพสัญญา",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 399,
+      "old": "tactile object with the body, he considers a tactile object",
+      "new": "tangible object with the body, he considers a tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๕. ถูกต้องโผฏฐัพพะทางกายแล้วใคร่ครวญโผฏฐัพพะอันเป็นที่ตั้งแห่งอุเบกขา",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 467,
+      "old": "tangibles (craving for tangibles",
+      "new": "tangible objects (craving for tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. ฆานายตนะ (อายตนะคือจมูก)",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 518,
+      "old": "Odour\n120/89, 123/91, 124/91, 128/94, 146/106, 310/283, 315/300, 324/320, 328/329, 348/364, 356/394, 360/433\nDivine odour",
+      "new": "Odor\n120/89, 123/91, 124/91, 128/94, 146/106, 310/283, 315/300, 324/320, 328/329, 348/364, 356/394, 360/433\nDivine odor",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "กลิ่น",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 563,
+      "old": "tangibles\n323/318, 356/389\nVolition regarding tangibles\n323/318\nPerception of tangibles\n323/318\nTangibles\n146/106, 310/283, 315/300, 324/320\nDivine tangibles",
+      "new": "tangible objects\n323/318, 356/389\nVolition regarding tangible objects\n323/318\nPerception of tangible objects\n323/318\nTangibles\n146/106, 310/283, 315/300, 324/320\nDivine tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "โผฏฐัพพตัณหา",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 25,
+      "old": "ssion as bhikkhus (Dī.Pā.A. 111/45).\n\n4. Aggañña Sutta\n\n[21]\n4.",
+      "new": "ssion as bhikkhus (Dī.Pā.A. 111/45).\n\n4. Aggañña Sutta\n\n[21]",
+      "defect": "A list number added at the end of the page that the Thai does not have",
+      "thai_evidence": "[๒๑] ๔. อัคคัญญสูตร (the Thai page ends with the header line; the English already gives 4. Aggañña Sutta above it)",
+      "basis": "a stray 4. after the folio repeats the header's number"
+    },
+    {
+      "pdf_page": 147,
+      "old": "south of the city.\n[43]\nBhikkhus, people h",
+      "new": "south of the city.\n[93]\nBhikkhus, people h",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๓] ภิกษุทั้งหลาย คนทั้งหลายได้ฟังว่า ‘ท่านผู้เจริญทั้งหลาย ทราบว่า",
+      "basis": "the paragraph numbers run 92, [93], 94; the number printed in the scan layer (43) is a misread"
+    },
+    {
+      "pdf_page": 218,
+      "old": "of the Requisites\n\n[142] Cunda, it is not t",
+      "new": "of the Requisites\n\n[182] Cunda, it is not t",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๘๑] จุนทะ ถ้าเพื่อนพรหมจารีแม้รูปอื่น พึงกล่าวธรรมในสงฆ์ ในการ",
+      "basis": "the paragraph numbers run 181, [182], 183; the number printed in the scan layer (142) is a misread"
+    },
+    {
+      "pdf_page": 222,
+      "old": "\n[6. Pāsādika\n144\n\n[146]\nCunda, it is possi",
+      "new": "\n[6. Pāsādika\n144\n\n[186]\nCunda, it is possi",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๖] จุนทะ เป็นไปได้ที่พวกอัญเดียรถีย์ปริพาชกพึงกล่าวอย่างนี้ว่า ‘พวก",
+      "basis": "the paragraph numbers run 185, [186], 187; the number printed in the scan layer (146) is a misread"
+    },
+    {
+      "pdf_page": 223,
+      "old": "nswering Questions\n[187] Cunda, it is possi",
+      "new": "nswering Questions\n[147] Cunda, it is possi",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๘๗] จุนทะ เป็นไปได้ที่พวกอัญเดียรถีย์ปริพาชก พึงกล่าวอย่างนี้ว่า",
+      "basis": "the paragraph numbers run 146, [147], 148; the number printed in the scan layer (187) is a misread"
+    },
+    {
+      "pdf_page": 224,
+      "old": "er that question.\n\n[148]\n\nCunda, for this r",
+      "new": "er that question.\n\n[188]\n\nCunda, for this r",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๘] จุนทะ ด้วยเหตุนี้ เพราะตถาคตเป็นกาลวาที๑ ภูตวาที๒ อตถวาที๓",
+      "basis": "the paragraph numbers run 187, [188], 189; the number printed in the scan layer (148) is a misread"
+    },
+    {
+      "pdf_page": 309,
+      "old": "does not let go.’\n\n[243]\nWho are the yakkha",
+      "new": "does not let go.’\n\n[283]\nWho are the yakkha",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๔๓] ยักษ์ มหายักษ์ เสนาบดียักษ์ มหาเสนาบดียักษ์ คือใคร",
+      "basis": "the paragraph numbers run 282, [283], 284; the number printed in the scan layer (243) is a misread"
+    },
+    {
+      "pdf_page": 315,
+      "old": "ation section\n237\n\n[249]\nMalicious persons,",
+      "new": "ation section\n237\n\n[289]\nMalicious persons,",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๔๙]",
+      "basis": "the paragraph numbers run 288, [289], 290; the number printed in the scan layer (249) is a misread"
+    },
+    {
+      "pdf_page": 38,
+      "old": "\n4. The 5 faculties\n4. The 4 powers\n6. Th",
+      "new": "\n4. The 5 faculties\n5. The 4 powers\n6. Th",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓.๒ ธรรมที่ควรสังคายนา ได้แก่ โพธิปักขิยธรรม ๓๗ ประการ คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 223,
+      "old": "147",
+      "new": "187",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๘๗] จุนทะ เป็นไปได้ที่พวกอัญเดียรถีย์ปริพาชก พึงกล่าวอย่างนี้ว่า",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 240,
+      "old": "a mark of a great man of the Great Man.\n24. Having teeth that are not separated. T",
+      "new": "a mark of a great man of the Great Man.\n25. Having teeth that are not separated. T",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๗. ลักขณ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 289,
+      "old": "se four grounds.”\n\n[264]\nWhen the Blessed O",
+      "new": "se four grounds.”\n\n[265]\nWhen the Blessed O",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๖๔] คหบดีบุตร มิตรมีความรักใคร่ เธอพึงทราบว่า เป็นมิตรมีใจดี โดย",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 367,
+      "old": "but fast knowledge)\n1. Practice that is p",
+      "new": "but fast knowledge)\n3. Practice that is p",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. ทุกชาปฏิปทา ทันธาภิญญา (ปฏิบัติลำบาก และรู้ได้ช้า)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 370,
+      "old": " yoke of existence)\n1. Disjunction from t",
+      "new": " yoke of existence)\n3. Disjunction from t",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. กามโยควิสังโยคะ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 418,
+      "old": "on (acting wrongly)\n4. Wrong livelihood (",
+      "new": "on (acting wrongly)\n5. Wrong livelihood (",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. มิจฉาทิฎฐิ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 419,
+      "old": "t of once-returning\n4. A non-returner\n6. ",
+      "new": "t of once-returning\n5. A non-returner\n6. ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑ ดูเทียบ องฺ.นวก. (แปล) ๒๓/๙/๔๔๘, อภิ.ปุ. (แปล) ๓๖/๒๐๗/๑๐๘",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 440,
+      "old": " (speaking falsely)\n4. Malicious speech (",
+      "new": " (speaking falsely)\n5. Malicious speech (",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๙. บุคคลหนึ่งจำอากาสกสิณ (กสิณคือความว่าง)ได้...",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 500,
+      "old": "nd pleasing to me.’\n4. A person harbors r",
+      "new": "nd pleasing to me.’\n5. A person harbors r",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. บุคคลย่อมผูกอาฆาตว่า ‘ผู้นี้ได้ทำสิ่งที่ไม่เป็นประโยชน์๒แก่เรา’",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 52,
+      "old": "2\n3\n1\n2\n",
+      "new": "",
+      "defect": "Page numbers listed at the start of a page that is not a contents page",
+      "thai_evidence": "[๔๘]",
+      "basis": "the Thai prints them after the titles they belong to; the text already holds them. Found by src/book_qa.py."
+    }
+  ]
+}

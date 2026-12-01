@@ -1,0 +1,821 @@
+{
+  "note": "Reviewed corrections to Volume 19 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 515,
+      "old": "(Mag पारिवारिक Saṃyutta) pages 72–77 in this volume.\n² See the detail in items 149–160 (Mag पारिवारिक Saṃyutta)",
+      "new": "(Maggasaṃyutta) pages 72–77 in this volume.\n² See the detail in items 149–160 (Maggasaṃyutta)",
+      "defect": "Devanagari letters left in the English",
+      "thai_evidence": "๑ ดูความพิสดารในข้อ ๑๓๙-๑๔๘ (มัคคสังยุต) หน้า ๗๒-๗๗ ในเล่มนี้",
+      "basis": "มัคคสังยุต is Maggasaṃyutta"
+    },
+    {
+      "pdf_page": 108,
+      "old": "Dutiยādipācīnaninnasuttapañcaka",
+      "new": "Dutiyādipācīnaninnasuttapañcaka",
+      "defect": "A Thai letter inside a Pali title",
+      "thai_evidence": "๑๔-๑๘. ทุติยาทิปาจีนนินนสุตตปัญจกะ",
+      "basis": "the Thai letter ย is the y of Dutiya"
+    },
+    {
+      "pdf_page": 215,
+      "old": "Dutiyเอกธัมมเปยยาลวรรค 1. Kalyāṇamittasutta\n53\n\n8. Dutiyเอกธัมมเปยยาลวรรค",
+      "new": "Dutiyaekadhammapeyyālavagga 1. Kalyāṇamittasutta\n53\n\n8. Dutiyaekadhammapeyyālavagga",
+      "defect": "Thai letters inside a Pali title",
+      "thai_evidence": "๘. ทุติยเอกธัมมเปยยาลวรรค ๑. กัลยาณมิตตสูตร",
+      "basis": "ทุติยเอกธัมมเปยยาลวรรค is Dutiyaekadhammapeyyālavagga"
+    },
+    {
+      "pdf_page": 657,
+      "old": "Veḷudvวรรค",
+      "new": "Veḷudvāravagga",
+      "defect": "Thai letters inside a Pali title",
+      "thai_evidence": "๑. เวฬุทวารวรรค ๕. ทุติยสารีปุตตสูตร",
+      "basis": "เวฬุทวารวรรค is Veḷudvāravagga"
+    },
+    {
+      "pdf_page": 295,
+      "old": "truction of suffering for one who practices them.”\nThe ninth, Ariyasutta, ends.\n10. Nibbidās",
+      "new": "truction of suffering for one who practices them.”\nThe ninth, Ariyasutta, ends.\n10. Nibbidāsutta\nOn the Things That Lead to Disenchantment\n[201] “Bhikkhus, these seven factors of enlightenment, when developed and cultivated, lead to utter disenchantment, to dispassion, to cessation, to calming, to direct knowledge, to awakening, to Nibbāna.\nWhat are the seven factors of enlightenment? They are:\n1. The mindfulness enlightenment factor and so on 7. The equanimity enlightenment factor.\nBhikkhus, these seven factors of enlightenment, when developed and cultivated, lead to utter disenchantment, to dispassion, to cessation, to calming, to direct knowledge, to awakening, to Nibbāna.”\nThe tenth, Nibbidāsutta, ends.\nThe second Gilānavagga ends.\n\n¹ Emancipating (niyyānika) means the dhamma that cuts the root of the round of rebirth, makes Nibbāna its object, and leads beings out of the round of rebirth. (Abhi.Saṃ.A. 83–100/98)",
+      "defect": "The model stopped (MAX_TOKENS) in the middle of the sutta title; the rest of the page was missing",
+      "thai_evidence": "๑๐. นิพพิทาสูตร ว่าด้วยธรรมที่เป็นไปเพื่อความเบื่อหน่าย [๒๐๑] ... นิพพิทาสูตรที่ ๑๐ จบ คิลานวรรคที่ ๒ จบ ๑ นิยยานิกธรรม หมายถึงธรรมที่ตัดมูลรากแห่งวัฏฏะ ...",
+      "basis": "the rest of the page is translated from the Thai page by hand, in the page's own wording for the repeated formula (the ninth sutta above gives the same text)"
+    },
+    {
+      "pdf_page": 16,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระภาคเกี่ยวกับกามคุณ ๕ พระองค์ตรัสตอบว่า ได้แก่ รูป เสียง กลิ่น รส",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 28,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ที่น่าปรารถนา ฯลฯ (๒) เสียง ฯลฯ (๓) กลิ่น ฯลฯ (๔) รส ฯลฯ (๕) โผฏฐัพพะ",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 281,
+      "old": "nothing further for this state of being.³’\nBhikkhu, they are called ‘factors of awakening’ because they lead to awakening. It is in this way.”\nThe fifth Bhikkhusutta is finished.\n1. Pabbata Vagga 5. Bhikkhusutta\n¹ Completed the celibate life means that the task of practice to completely destroy the taints of defilement is finished and perfected, with no task that must be done for oneself, but duties for others still remain. One who has completed this celibate life is called an asekha person. (Dī.Sī.A. 248/203)\n² What had to be done in this context means the duties regarding the 4 noble truths: namely, fully understanding suffering, abandoning the cause of suffering, realizing the cessation of suffering, and developing the noble eightfold path. (Dī.Sī.A. 248/203)\n³ There is nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore.³’\nBhikkhu, they are called ‘factors of awakening’ because they lead to awakening. It is in this way.”\nThe fifth Bhikkhusutta is finished.\n1. Pabbata Vagga 5. Bhikkhusutta\n¹ Completed the celibate life means that the task of practice to completely destroy the taints of defilement is finished and perfected, with no task that must be done for oneself, but duties for others still remain. One who has completed this celibate life is called an asekha person. (Dī.Sī.A. 248/203)\n² What had to be done in this context means the duties regarding the 4 noble truths: namely, fully understanding suffering, abandoning the cause of suffering, realizing the cessation of suffering, and developing the noble eightfold path. (Dī.Sī.A. 248/203)\n³ There is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สิ้นแล้ว อยู่จบพรหมจรรย์แล้ว๑ ทำกิจที่ควรทำ๒เสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 305,
+      "old": "nothing further for the sake of this state.’\n\nVenerable sir, that mindfulness enlightenment factor which I obtained, which I have developed and made much of, will lead me, who dwell for such a state, in such a manner that I will clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for the sake of this state’ and so on Venerable sir, that equanimity enlightenment factor which I obtained, which I have developed and made much of, will lead me, who dwell for such a state, in such a manner that I will clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for the sake of this state.’ Venerable sir, that path which I obtained, which I have developed and made much of, will lead me, who dwell for such a state, in such a manner that I will clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’\n\nVenerable sir, that mindfulness enlightenment factor which I obtained, which I have developed and made much of, will lead me, who dwell for such a state, in such a manner that I will clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore’ and so on Venerable sir, that equanimity enlightenment factor which I obtained, which I have developed and made much of, will lead me, who dwell for such a state, in such a manner that I will clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore.’ Venerable sir, that path which I obtained, which I have developed and made much of, will lead me, who dwell for such a state, in such a manner that I will clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 306,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘ชาติสินแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสริจแล้ว ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 376,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 432,
+      "old": "no other work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 490,
+      "old": "nothing further for the sake of this state”’?”\n\n“Venerable sir, our teachings have the Blessed One as their foundation, and so on.¹\n\n“Bhikkhus, by having developed and cultivated one faculty, a bhikkhu whose taints are destroyed declares arahantship: ‘I clearly know: “Birth is ended, the celibate life completed, what should be done is done, there is nothing further for the sake of this state”.’\n\nWhat is that one faculty?\n\nIt is the faculty of wisdom. Faith that accords with wisdom, energy that accords with wisdom, mindfulness that accords with wisdom, and concentration that accords with wisdom are firmly established for a wise noble disciple.\n\nBy having developed and cultivated this one faculty, a bhikkhu whose taints are destroyed declares arahantship: ‘I clearly know: “Birth is ended, the celibate life completed, what should be done is done, there is nothing further for the sake of this state”.’”\n\nThe first Pubbārāma Sutta the fifth ends.\n\n6. Dutiayapubbārāma Sutta\nDiscourse on the Dhamma Teaching at Pubbārāma, the Second\n[516] The opening story is like the fifth discourse.\n\n“Bhikkhus, by having developed and cultivated how many faculties does a bhikkhu whose taints are destroyed declare arahantship: ‘I clearly know: “Birth is ended, the celibate life completed, what should be done is done, there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore”’?”\n\n“Venerable sir, our teachings have the Blessed One as their foundation, and so on.¹\n\n“Bhikkhus, by having developed and cultivated one faculty, a bhikkhu whose taints are destroyed declares arahantship: ‘I clearly know: “Birth is ended, the celibate life completed, what should be done is done, there is no other task for the sake of this state anymore”.’\n\nWhat is that one faculty?\n\nIt is the faculty of wisdom. Faith that accords with wisdom, energy that accords with wisdom, mindfulness that accords with wisdom, and concentration that accords with wisdom are firmly established for a wise noble disciple.\n\nBy having developed and cultivated this one faculty, a bhikkhu whose taints are destroyed declares arahantship: ‘I clearly know: “Birth is ended, the celibate life completed, what should be done is done, there is no other task for the sake of this state anymore”.’”\n\nThe first Pubbārāma Sutta the fifth ends.\n\n6. Dutiayapubbārāma Sutta\nDiscourse on the Dhamma Teaching at Pubbārāma, the Second\n[516] The opening story is like the fifth discourse.\n\n“Bhikkhus, by having developed and cultivated how many faculties does a bhikkhu whose taints are destroyed declare arahantship: ‘I clearly know: “Birth is ended, the celibate life completed, what should be done is done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 493,
+      "old": "no further work for the sake of this state.’”\nThen, many bhikkhus approached the Blessed One where he was staying, paid homage to him, sat down in an appropriate place, and said this to the Blessed One:\n“Venerable sir, the Venerable Piṇḍolabhāradvāja declared arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no further work for the sake of this state.”’ Having seen what beneficial power did the Venerable Piṇḍolabhāradvāja declare arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no further work for the sake of this state”’?”\nThe Blessed One said, “Bhikkhus, the bhikkhu Piṇḍolabhāradvāja declared arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no further work for the sake of this state,”’ because of 3 faculties that the bhikkhu Piṇḍolabhāradvāja developed and cultivated.\nWhat are the 3 faculties? They are:\n1. The faculty of faith\n2. The faculty of concentration\n3. The faculty of wisdom\nThe bhikkhu Piṇḍolabhāradvāja declared arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\nThen, many bhikkhus approached the Blessed One where he was staying, paid homage to him, sat down in an appropriate place, and said this to the Blessed One:\n“Venerable sir, the Venerable Piṇḍolabhāradvāja declared arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no other task for the sake of this state anymore.”’ Having seen what beneficial power did the Venerable Piṇḍolabhāradvāja declare arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no other task for the sake of this state anymore”’?”\nThe Blessed One said, “Bhikkhus, the bhikkhu Piṇḍolabhāradvāja declared arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no other task for the sake of this state anymore,”’ because of 3 faculties that the bhikkhu Piṇḍolabhāradvāja developed and cultivated.\nWhat are the 3 faculties? They are:\n1. The faculty of faith\n2. The faculty of concentration\n3. The faculty of wisdom\nThe bhikkhu Piṇḍolabhāradvāja declared arahantship: ‘I clearly know: “Birth is ended, the celibate life has been lived, what was to be done is done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 494,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พยากรณ์อรหัตตผลว่า ‘เรารู้ชัดว่า ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 65,
+      "old": "mind-objects, who is ardent, possesses mindfulness and clear comprehension, can dispel covetousness and mental pain, and possesses the perception of repulsiveness, is said to have undertaken the foundations of mindfulness.\nIn the Dutiyarahogatasutta, the content is identical, differing only in that the Venerable Anuruddha replied that one who contemplates the body, feeling, mind, and mind-objects",
+      "new": "mental phenomena, who is ardent, possesses mindfulness and clear comprehension, can dispel covetousness and mental pain, and possesses the perception of repulsiveness, is said to have undertaken the foundations of mindfulness.\nIn the Dutiyarahogatasutta, the content is identical, differing only in that the Venerable Anuruddha replied that one who contemplates the body, feeling, mind, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "หมวดธรรมเท่านั้น คือ เปลี่ยนจากอริยมรรคมีองค์ ๘ มาเป็นอิทธิบาท ๔ ประการ",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 283,
+      "old": "mental object with the mind, is not fascinated, does not delight, and does not give rise to lust. His body remains steady, and his internally steady mind is well settled and well freed. Moreover, having cognized an unpleasing mental object with the mind, he is not abashed, his mind is unattached, he is not distressed, his heart has no ill will, and both his body remains steady and his internally steady mind is well settled and well freed.\nBecause a bhikkhu, having seen a form with the eye, has a steady body, and has an internally steady mind well settled and well freed in both pleasing and unpleasing forms; hearing a sound with the ear, and so on smelling an odor with the nose ... tasting a flavor with the tongue ... experiencing a tangible with the body ... cognizing a mental object",
+      "new": "mental phenomenon with the mind, is not fascinated, does not delight, and does not give rise to lust. His body remains steady, and his internally steady mind is well settled and well freed. Moreover, having cognized an unpleasing mental phenomenon with the mind, he is not abashed, his mind is unattached, he is not distressed, his heart has no ill will, and both his body remains steady and his internally steady mind is well settled and well freed.\nBecause a bhikkhu, having seen a form with the eye, has a steady body, and has an internally steady mind well settled and well freed in both pleasing and unpleasing forms; hearing a sound with the ear, and so on smelling an odor with the nose ... tasting a flavor with the tongue ... experiencing a tangible with the body ... cognizing a mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้เห็นรูปที่น่าชอบใจทางตาแล้ว ไม่หลงใหล ไม่เพลิด",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 388,
+      "old": "mind-objects in mind-objects, ardent, clearly comprehending, mindful, getting rid of covetousness and mental pain in the world. When he dwells contemplating mind-objects in mind-objects, fever in the body with mind-objects",
+      "new": "mental phenomena in mental phenomena, ardent, clearly comprehending, mindful, getting rid of covetousness and mental pain in the world. When he dwells contemplating mental phenomena in mental phenomena, fever in the body with mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 409,
+      "old": "mind-objects in mind-objects",
+      "new": "mental phenomena in mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในพระธรรมวินัยนี้",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 410,
+      "old": "mind-objects in mind-objects",
+      "new": "mental phenomena in mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "พระสัทธรรมจึงเสื่อม และเพราะสติปัฏฐาน ๔ ประการที่บุคคลเจริญ ทำให้มากแล้ว",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 675,
+      "old": "a learned noble disciple is endowed, after death, he will be reborn in a good destination, a heavenly world, such unwavering faith in the Dhamma belongs to that noble disciple: ‘The Dhamma is well expounded by the Blessed One and so on to be personally realized by the wise.’\n3. With whatever lack of faith in the Saṅgha endowed with which, after death, he would be reborn in the plane of misery, a bad destination, perdition, hell, such lack of faith in the Saṅgha does not belong to that ordinary person. But with whatever unwavering faith in the Saṅgha a learned noble disciple",
+      "new": "an instructed noble disciple is endowed, after death, he will be reborn in a good destination, a heavenly world, such unwavering faith in the Dhamma belongs to that noble disciple: ‘The Dhamma is well expounded by the Blessed One and so on to be personally realized by the wise.’\n3. With whatever lack of faith in the Saṅgha endowed with which, after death, he would be reborn in the plane of misery, a bad destination, perdition, hell, such lack of faith in the Saṅgha does not belong to that ordinary person. But with whatever unwavering faith in the Saṅgha an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ส่วนอริยสาวกผู้ได้สดับ",
+      "basis": "the other volumes render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 705,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "คหบดี พระอริยสาวกผู้ได้สดับ ประกอบด้วยธรรม ๔ ประการนี้ ย่อมไม่สะดุ้ง",
+      "basis": "the other volumes render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 788,
+      "old": "mind-objects, directly cognizes only unpleasant mind-objects, does not directly cognize pleasant mind-objects",
+      "new": "mental phenomena, directly cognizes only unpleasant mental phenomena, does not directly cognize pleasant mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่น่าใคร่ รู้แจ้งได้เฉพาะธรรมารมณ์ที่ไม่น่าพอใจ ไม่รู้แจ้งธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 828,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 837,
+      "old": "Mental object",
+      "new": "Mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมเป็นที่ตั้งแห่งความเบาใจ",
+      "basis": "mental phenomena is the form chosen for Volume 18 and used in most places"
+    },
+    {
+      "pdf_page": 61,
+      "old": "Nipphidasutta: Discourse on the Dhamma that Leads to Disenchantment, having contents similar to the Nipphida",
+      "new": "Nibbidāsutta: Discourse on the Dhamma that Leads to Disenchantment, having contents similar to the Nipphida",
+      "defect": "Nibbidā misspelled Nipphidā",
+      "thai_evidence": "๔. นิพพิทาสูตร ว่าด้วยธรรมที่เป็นเพื่อความเบื่อหน่าย มีเนื้อหาเหมือน",
+      "basis": "นิพพิทา is nibbidā, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 541,
+      "old": "Nipphidāsutta\nOn the Dhamma That Leads to Disenchantment\n[816]\n“Bhikkhus, these four bases for spiritual power, when developed and cultivated, lead to utter disenchantment, to dispassion, to cessation, to tranquilization, to direct knowledge, to awakening, and to Nibbāna.\nWhich four bases for spiritual power?\nThat is, a bhikkhu in this Dhamma and Vinaya:\n1. Develops the basis for spiritual power accompanied by concentration of desire and volitional formations of striving.\n2. Develops the basis for spiritual power accompanied by concentration of energy and volitional formations of striving.\n3. Develops the basis for spiritual power accompanied by concentration of mind and volitional formations of striving.\n4. Develops the basis for spiritual power accompanied by concentration of investigation and volitional formations of striving.\nBhikkhus, these four bases for spiritual power, when developed and cultivated, lead to utter disenchantment, to dispassion, to cessation, to tranquilization, to direct knowledge, to awakening, and to Nibbāna.”\nThe fourth discourse, the Nipphidā Sutta, ends.\n1. Cāpālavagga 4. Nipphidā",
+      "new": "Nibbidāsutta\nOn the Dhamma That Leads to Disenchantment\n[816]\n“Bhikkhus, these four bases for spiritual power, when developed and cultivated, lead to utter disenchantment, to dispassion, to cessation, to tranquilization, to direct knowledge, to awakening, and to Nibbāna.\nWhich four bases for spiritual power?\nThat is, a bhikkhu in this Dhamma and Vinaya:\n1. Develops the basis for spiritual power accompanied by concentration of desire and volitional formations of striving.\n2. Develops the basis for spiritual power accompanied by concentration of energy and volitional formations of striving.\n3. Develops the basis for spiritual power accompanied by concentration of mind and volitional formations of striving.\n4. Develops the basis for spiritual power accompanied by concentration of investigation and volitional formations of striving.\nBhikkhus, these four bases for spiritual power, when developed and cultivated, lead to utter disenchantment, to dispassion, to cessation, to tranquilization, to direct knowledge, to awakening, and to Nibbāna.”\nThe fourth discourse, the Nipphidā Sutta, ends.\n1. Cāpālavagga 4. Nipphidā",
+      "defect": "Nibbidā misspelled Nipphidā",
+      "thai_evidence": "๔. นิพพิทาสูตร",
+      "basis": "นิพพิทา is nibbidā, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 61,
+      "old": "Nipphida",
+      "new": "Nibbidā",
+      "defect": "Nibbidā misspelled Nipphidā",
+      "thai_evidence": "๔. นิพพิทาสูตร ว่าด้วยธรรมที่เป็นเพื่อความเบื่อหน่าย มีเนื้อหาเหมือน",
+      "basis": "นิพพิทา is nibbidā, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 541,
+      "old": "Nipphidā Sutta, ends.\n1. Cāpālavagga 4. Nipphidā",
+      "new": "Nibbidā Sutta, ends.\n1. Cāpālavagga 4. Nibbidā",
+      "defect": "Nibbidā misspelled Nipphidā",
+      "thai_evidence": "๔. นิพพิทาสูตร",
+      "basis": "นิพพิทา is nibbidā, as the volume spells it on its other pages"
+    },
+    {
+      "pdf_page": 28,
+      "old": "xiety; (5) doubt, indecision.\n4. Upādānakkhandhasutta: On the aggregates of clinging, havin",
+      "new": "xiety; (5) doubt, indecision.\n8. Upādānakkhandhasutta: On the aggregates of clinging, havin",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 32,
+      "old": "for the cessation of craving.\n4. Nibbedhabhāgiyasutta: On the Way That Leads to Penetration",
+      "new": "for the cessation of craving.\n8. Nibbedhabhāgiyasutta: On the Way That Leads to Penetration",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 61,
+      "old": " four bases of psychic power.\n4. Buddhasutta: Discourse on the Cause That Makes One the Ara",
+      "new": " four bases of psychic power.\n8. Buddhasutta: Discourse on the Cause That Makes One the Ara",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 85,
+      "old": "Dhammacakkappavattana Vagga.\n\n4. Loka Sutta: On the Tathāgata being a noble one in the worl",
+      "new": "Dhammacakkappavattana Vagga.\n\n8. Loka Sutta: On the Tathāgata being a noble one in the worl",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 111,
+      "old": "varaṇasutta\nAbout Hindrances\n\n4. Upādānakkhandhasutta\nAbout Aggregates of Clinging\n\n9. Oram",
+      "new": "varaṇasutta\nAbout Hindrances\n\n8. Upādānakkhandhasutta\nAbout Aggregates of Clinging\n\n9. Oram",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 112,
+      "old": "e Ridgepole of a Gabled House\n4. Upavāṇasutta\nOn the Venerable Upavāṇa\n9. Paṭhamauppannasut",
+      "new": "e Ridgepole of a Gabled House\n8. Upavāṇasutta\nOn the Venerable Upavāṇa\n9. Paṭhamauppannasut",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 119,
+      "old": "On the perception of non-self\n4. Pahānasutta\nOn the perception of abandoning\n9. Virāgasutta",
+      "new": "On the perception of non-self\n8. Pahānasutta\nOn the perception of abandoning\n9. Virāgasutta",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 127,
+      "old": "ics and Brahmins, Discourse 2\n4. Daṭṭhabba Sutta\nOn Seeing the Faculties in Various Dhammas",
+      "new": "ics and Brahmins, Discourse 2\n8. Daṭṭhabba Sutta\nOn Seeing the Faculties in Various Dhammas",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 150,
+      "old": "Lead to Having Diverse Wisdom\n4. Sīghapaññā Sutta\nOn the Qualities That Lead to Having Quic",
+      "new": "Lead to Having Diverse Wisdom\n8. Sīghapaññā Sutta\nOn the Qualities That Lead to Having Quic",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 262,
+      "old": "\n6. Khīla Sutta\n7. Mala Sutta\n4. Nīgha Sutta\n9. Vedanā Sutta\n10. Taṇhā Sutta\n11. Tasinā Sut",
+      "new": "\n6. Khīla Sutta\n7. Mala Sutta\n8. Nīgha Sutta\n9. Vedanā Sutta\n10. Taṇhā Sutta\n11. Tasinā Sut",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 316,
+      "old": "asikāra Sutta\n7. Vuddhi Sutta\n4. Āvaraṇanīvaraṇa Sutta\n9. Rukkha Sutta\n10. Nīvaraṇa Sutta",
+      "new": "asikāra Sutta\n7. Vuddhi Sutta\n8. Āvaraṇanīvaraṇa Sutta\n9. Rukkha Sutta\n10. Nīvaraṇa Sutta",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 370,
+      "old": "ta\n6. Khīlasutta\n7. Malasutta\n4. Nīghasutta\n9. Vedanāsutta\n10. Taṇhāsutta\n11. Tasināsutta\n\n",
+      "new": "ta\n6. Khīlasutta\n7. Malasutta\n8. Nīghasutta\n9. Vedanāsutta\n10. Taṇhāsutta\n11. Tasināsutta\n\n",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 416,
+      "old": ". Padesasutta\n7. Samattasutta 4. Lokasutta\n9. Sirivaḍḍhasutta 10. Mānadinnasutta\n\n¹ See the",
+      "new": ". Padesasutta\n7. Samattasutta 8. Lokasutta\n9. Sirivaḍḍhasutta 10. Mānadinnasutta\n\n¹ See the",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 441,
+      "old": "ta\n6. Khīlasutta\n7. Malasutta\n4. Nīghasutta\n9. Vedanāsutta\n10. Taṇhāsutta\n11. Tasināsutta\n\n",
+      "new": "ta\n6. Khīlasutta\n7. Malasutta\n8. Nīghasutta\n9. Vedanāsutta\n10. Taṇhāsutta\n11. Tasināsutta\n\n",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 506,
+      "old": "sutta\n7. Sahampatibrahmasutta\n4. Sūkarakhatasutta\n9. Paṭhamauppādasutta\n10. Dutiyauppādasut",
+      "new": "sutta\n7. Sahampatibrahmasutta\n8. Sūkarakhatasutta\n9. Paṭhamauppādasutta\n10. Dutiyauppādasut",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 588,
+      "old": "ta\n6. Khīlasutta\n7. Malasutta\n4. Nīghasutta\n9. Vedanāsutta\n10. Taṇhāsutta\n11. Tasināsutta\n\n",
+      "new": "ta\n6. Khīlasutta\n7. Malasutta\n8. Nīghasutta\n9. Vedanāsutta\n10. Taṇhāsutta\n11. Tasināsutta\n\n",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 611,
+      "old": "\n6. Vassikasutta\n7. Rājāsutta\n4. Candimasutta\n9. Suriyasutta\n10. Vatthasutta\n\n¹ See the det",
+      "new": "\n6. Vassikasutta\n7. Rājāsutta\n8. Candimasutta\n9. Suriyasutta\n10. Vatthasutta\n\n¹ See the det",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 709,
+      "old": "\n7. Dutiya-anāthapiṇḍikasutta\n4. Paṭhamabhayaverūpasantasutta\n9. Dutiyabhayaverūpasantasutt",
+      "new": "\n7. Dutiya-anāthapiṇḍikasutta\n8. Paṭhamabhayaverūpasantasutta\n9. Dutiyabhayaverūpasantasutt",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 820,
+      "old": "saṃyutta\n7. Iddhipādasaṃyutta\n4. Anuruddhasaṃyutta\n9. Jhānasaṃyutta\n10. Ānāpānasaṃyutta\n11.",
+      "new": "saṃyutta\n7. Iddhipādasaṃyutta\n8. Anuruddhasaṃyutta\n9. Jhānasaṃyutta\n10. Ānāpānasaṃyutta\n11.",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 481,
+      "old": "Upapaṭipāṭika",
+      "new": "Uppaṭipāṭika",
+      "defect": "Sutta name misspelled",
+      "thai_evidence": "๔. สุขินทริยวรรค ๑๐. อุปปฏิปาฏิกสูตร",
+      "basis": "อุปปฏิปาฏิกสูตร is Uppaṭipāṭikasutta. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 54,
+      "old": "Uppāṭika",
+      "new": "Uppaṭipāṭika",
+      "defect": "Sutta name misspelled",
+      "thai_evidence": "๑๐. อุปปฏิปาฏิกสูตร ว่าด้วยอินทรีย์ที่เกิดสับลำดับกัน คือ ทรงแสดง",
+      "basis": "อุปปฏิปาฏิกสูตร is Uppaṭipāṭikasutta. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 130,
+      "old": "Upapaṭipāṭika",
+      "new": "Uppaṭipāṭika",
+      "defect": "Sutta name misspelled",
+      "thai_evidence": "๑๐. อุปปฏิปาฏิกสูตร",
+      "basis": "อุปปฏิปาฏิกสูตร is Uppaṭipāṭikasutta. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 483,
+      "old": "Upapaṭipāṭika Sutta, ends.\nThe fourth chapter, Sukhindriyavagga, ends.\nThe collection of discourses in this chapter is:\nSaṃyutta]\n4. Sukhindriyavagga 10. Upapaṭipāṭika Sutta\n1. Suddhika Sutta\n2. Sotāpanna Sutta\n3. Arahanta Sutta\n4. Paṭhamasamaṇabrāhmaṇa Sutta\n5. Dutiyasamaṇabrāhmaṇa Sutta\n6. Paṭhamavibhaṅga Sutta\n7. Dutiyavibhaṅga Sutta\n8. Tatiyavibhaṅga Sutta\n9. Kaṭṭhopama Sutta\n10. Upapaṭipāṭika",
+      "new": "Uppaṭipāṭika Sutta, ends.\nThe fourth chapter, Sukhindriyavagga, ends.\nThe collection of discourses in this chapter is:\nSaṃyutta]\n4. Sukhindriyavagga 10. Uppaṭipāṭika Sutta\n1. Suddhika Sutta\n2. Sotāpanna Sutta\n3. Arahanta Sutta\n4. Paṭhamasamaṇabrāhmaṇa Sutta\n5. Dutiyasamaṇabrāhmaṇa Sutta\n6. Paṭhamavibhaṅga Sutta\n7. Dutiyavibhaṅga Sutta\n8. Tatiyavibhaṅga Sutta\n9. Kaṭṭhopama Sutta\n10. Uppaṭipāṭika",
+      "defect": "Sutta name misspelled",
+      "thai_evidence": "อุปปฏิปาฏิกสูตรที่ ๑๐ จบ",
+      "basis": "อุปปฏิปาฏิกสูตร is Uppaṭipāṭikasutta. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 803,
+      "old": "magadhañña",
+      "new": "makadhañña",
+      "defect": "Vagga name invented from the Thai (magadha for makadha)",
+      "thai_evidence": "๗. ปฐมอามกธัญญเปยยาลวรรค ๔. สุราเมรยสูตร",
+      "basis": "อามกธัญญ is āmakadhañña (raw grain). Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 812,
+      "old": "magadhañña",
+      "new": "makadhañña",
+      "defect": "Vagga name invented from the Thai (magadha for makadha)",
+      "thai_evidence": "๑๐. จตุตถอามกธัญญเปยยาลาวรรค",
+      "basis": "อามกธัญญ is āmakadhañña (raw grain). Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 808,
+      "old": "magadhañña",
+      "new": "makadhañña",
+      "defect": "Vagga name invented from the Thai (magadha for makadha)",
+      "thai_evidence": "ทุติยอามกธัญญเปยยาลวรรคที่ ๘ จบ",
+      "basis": "อามกธัญญ is āmakadhañña (raw grain). Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 813,
+      "old": "magadhañña",
+      "new": "makadhañña",
+      "defect": "Vagga name invented from the Thai (magadha for makadha)",
+      "thai_evidence": "๑๐. จตุตถอามกธัญญเปยยาลวรรค ๖-๑๑. เฉทนาทิสูตร",
+      "basis": "อามกธัญญ is āmakadhañña (raw grain). Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 158,
+      "old": "magadhaññapeyyālavagga\nThe third chapter on repetitions concerning raw grain\n1. Naccagītasutta\nOn beings who refrain from dancing, singing, and so on\n2. Uccālayanasutta\nOn beings who refrain from high and large beds\n3. Jātarūparajatasutta\nOn beings who refrain from accepting gold and silver\n4. Āmagadhañña",
+      "new": "makadhaññapeyyālavagga\nThe third chapter on repetitions concerning raw grain\n1. Naccagītasutta\nOn beings who refrain from dancing, singing, and so on\n2. Uccālayanasutta\nOn beings who refrain from high and large beds\n3. Jātarūparajatasutta\nOn beings who refrain from accepting gold and silver\n4. Āmakadhañña",
+      "defect": "Vagga name invented from the Thai (magadha for makadha)",
+      "thai_evidence": "๙. ตติยอามกธัญญเปยยาลวรรค",
+      "basis": "อามกธัญญ is āmakadhañña (raw grain). Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 92,
+      "old": "magadhaññapeyyālavagga, Tatiyāmagadhaññapeyyālavagga, and Catutthāmagadhaññapeyyālavagga\nAll three of these vaggas are similar in character to the Paṭhamāmagadhaññapeyyālavagga, containing a total of 31 suttas. The title of each sutta is established according to the categories of various beings, such as the Pāṇātipātasutta, which deals with beings who refrain from killing living beings, and the Adinnādānasutta, which deals with beings who refrain from taking what is not given. Each sutta is taught in brief, having similes and groups of dhammas similar to those in the Aññatarasutta of the Paṭhamāmagadhaññapeyyālavagga.\n\n12.11 Pañcagatipeyyālavagga\nPañcagatipeyyālavagga translates as the section on the repetitive text regarding the five destinies, meaning the abbreviated suttas concerning the 5 destinies: humans, hell, the animal realm, the realm of hungry ghosts, and devas. The vagga title is established according to the main essence of all 30 suttas in this vagga. The title of each sutta is established according to the category of beings passing away from one destiny to be born in various destinies, revolving and cycling until all 5 destinies are complete, such as the Manussacutinirayasutta, dealing with beings who, passing away from humanity, are born in hell, and the Manussacutitiracchānasutta, dealing with beings who, passing away from humanity, are born in the animal realm. Each sutta is taught in brief, having similes and groups of dhammas similar to those in the Aññatarasutta of the Paṭhamāmagadhañña",
+      "new": "makadhaññapeyyālavagga, Tatiyāmakadhaññapeyyālavagga, and Catutthāmakadhaññapeyyālavagga\nAll three of these vaggas are similar in character to the Paṭhamāmakadhaññapeyyālavagga, containing a total of 31 suttas. The title of each sutta is established according to the categories of various beings, such as the Pāṇātipātasutta, which deals with beings who refrain from killing living beings, and the Adinnādānasutta, which deals with beings who refrain from taking what is not given. Each sutta is taught in brief, having similes and groups of dhammas similar to those in the Aññatarasutta of the Paṭhamāmakadhaññapeyyālavagga.\n\n12.11 Pañcagatipeyyālavagga\nPañcagatipeyyālavagga translates as the section on the repetitive text regarding the five destinies, meaning the abbreviated suttas concerning the 5 destinies: humans, hell, the animal realm, the realm of hungry ghosts, and devas. The vagga title is established according to the main essence of all 30 suttas in this vagga. The title of each sutta is established according to the category of beings passing away from one destiny to be born in various destinies, revolving and cycling until all 5 destinies are complete, such as the Manussacutinirayasutta, dealing with beings who, passing away from humanity, are born in hell, and the Manussacutitiracchānasutta, dealing with beings who, passing away from humanity, are born in the animal realm. Each sutta is taught in brief, having similes and groups of dhammas similar to those in the Aññatarasutta of the Paṭhamāmakadhañña",
+      "defect": "Vagga name invented from the Thai (magadha for makadha)",
+      "thai_evidence": "๑๒.๘-๑๒.๑๐ ทุติยอามกธัญญเปยยาลวรรค ตติยอามกธัญญเปยยาลวรรค",
+      "basis": "อามกธัญญ is āmakadhañña (raw grain). Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 468,
+      "old": "4. The body faculty",
+      "new": "5. The body faculty",
+      "defect": "List number copied from a misread scan digit (๔ for ๕)",
+      "thai_evidence": "๔. กายินทรีย์",
+      "basis": "the faculties run 1, 2, 3, 4, then the body faculty, then 6. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 613,
+      "old": "1. ... enters the third jhāna",
+      "new": "3. ... enters the third jhāna",
+      "defect": "List number copied from a misread scan digit (๑ for ๓)",
+      "thai_evidence": "๑. ... บรรลุตติยฌาน ฯลฯ",
+      "basis": "the list reads 2, then the third jhāna, then 4. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 769,
+      "old": "The second Koṭigāma Sutta, the second, is finished.",
+      "new": "The second Koṭigāma Sutta is finished.",
+      "defect": "A word repeated",
+      "thai_evidence": "ทุติยโกฏิคามสูตรที่ ๒ จบ",
+      "basis": "the Thai gives the second sutta once. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 657,
+      "old": "6. Right effort\n4. Right concentration",
+      "new": "6. Right effort\n8. Right concentration",
+      "defect": "List number copied from a misread scan digit (๔ for ๘)",
+      "thai_evidence": "๔. สัมมาสมาธิ",
+      "basis": "right concentration is the eighth factor. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 657,
+      "old": "\n\n1. The fifth Dutiyasārīputta Sutta ends.",
+      "new": "\n\nThe fifth Dutiyasārīputta Sutta ends.",
+      "defect": "A number added that the Thai does not have",
+      "thai_evidence": "ทุติยสารีปุตตสูตรที่ ๕ จบ",
+      "basis": "the Thai line is ทุติยสารีปุตตสูตรที่ ๕ จบ with no number. Found in the independent sample review of Volume 19 and checked against the Thai."
+    },
+    {
+      "pdf_page": 421,
+      "old": "n the world.\n2. Contemplates feeling in feelings, and so on.\n4.",
+      "new": "n the world.\n2. Contemplates feeling in feelings, and so on.",
+      "defect": "A list number added at the end of the page that the Thai does not have",
+      "thai_evidence": "๒. พิจารณาเห็นเวทนาในเวทนาทั้งหลาย ฯลฯ (the Thai page ends after item 2; item 3 starts the next page; the 4 comes from the running header 4. อนนุสสุตวรรค)",
+      "basis": "the stray 4. is the running header's vagga number leaking into the text"
+    },
+    {
+      "pdf_page": 195,
+      "old": " the Farther Shore\n[14]\nThe setting was in",
+      "new": " the Farther Shore\n[34]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 33, [34], 35; the number printed in the scan layer (14) is a misread"
+    },
+    {
+      "pdf_page": 198,
+      "old": "erson, Discourse 2\n[34]\nThe story arose in",
+      "new": "erson, Discourse 2\n[38]\nThe story arose in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๗] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 37, [38], 39; the number printed in the scan layer (34) is a misread"
+    },
+    {
+      "pdf_page": 263,
+      "old": "tta\nOn the Floods\n\n[176]\nThe story arose in",
+      "new": "tta\nOn the Floods\n\n[172]\nThe story arose in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๗๖] เรื่องเกิดขึ้นที่กรุงสาวัตถึ",
+      "basis": "the paragraph numbers run 171, [172], 173; the number printed in the scan layer (176) is a misread"
+    },
+    {
+      "pdf_page": 271,
+      "old": "imavanta Mountain\n\n[142]\nThe story arose at",
+      "new": "imavanta Mountain\n\n[182]\nThe story arose at",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๒] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 181, [182], 183; the number printed in the scan layer (142) is a misread"
+    },
+    {
+      "pdf_page": 281,
+      "old": "ctors of Awakening\n[146]\nThe setting was in",
+      "new": "ctors of Awakening\n[186]\nThe setting was in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๖] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 185, [186], 187; the number printed in the scan layer (146) is a misread"
+    },
+    {
+      "pdf_page": 290,
+      "old": "erson, Discourse 1\n[145] At one time the Bl",
+      "new": "erson, Discourse 1\n[195] At one time the Bl",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๕] สมัยหนึ่ง พระผู้มีพระภาคประทับอยู่ ณ พระเวฬุวัน สถานที่ให้",
+      "basis": "the paragraph numbers run 194, [195], 196; the number printed in the scan layer (145) is a misread"
+    },
+    {
+      "pdf_page": 293,
+      "old": "e Farther Shore\n7.\n[194]\n“Bhikkhus, these 7",
+      "new": "e Farther Shore\n7.\n[198]\n“Bhikkhus, these 7",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๙๔] “ภิกษุทั้งหลาย โพชฌงค์ ๗ ประการนี้ที่บุคคลเจริญ ทำให้มากแล้ว",
+      "basis": "the paragraph numbers run 197, [198], 199; the number printed in the scan layer (194) is a misread"
+    },
+    {
+      "pdf_page": 318,
+      "old": "Māra Sutta\nOn Māra\n[664]\n“Bhikkhus, I will ",
+      "new": "Māra Sutta\nOn Māra\n[224]\n“Bhikkhus, I will ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๖๔] “ภิกษุทั้งหลาย เราจักแสดงทางสำหรับย่ำยีมารและกองทัพมารแก่",
+      "basis": "the paragraph numbers run 223, [224], 225; the number printed in the scan layer (664) is a misread"
+    },
+    {
+      "pdf_page": 320,
+      "old": "on Who Is Not Poor\n[224] The setting was Sā",
+      "new": "on Who Is Not Poor\n[228] The setting was Sā",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๒๗] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 227, [228], 229; the number printed in the scan layer (224) is a misread"
+    },
+    {
+      "pdf_page": 348,
+      "old": "out Prince Abhaya\n\n[637] Thus have I heard:",
+      "new": "out Prince Abhaya\n\n[237] Thus have I heard:",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๓๗] ข้าพเจ้าได้สดับมาอย่างนี้",
+      "basis": "the paragraph numbers run 236, [237], 238; the number printed in the scan layer (637) is a misread"
+    },
+    {
+      "pdf_page": 358,
+      "old": "on of Impermanence\n[652]\n“Bhikkhus, the per",
+      "new": "on of Impermanence\n[252]\n“Bhikkhus, the per",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๕๒] “ภิกษุทั้งหลาย อนิจจสัญญา(ความหมายรู้ความไม่เที่ยง) ที่บุคคล",
+      "basis": "the paragraph numbers run 251, [252], 253; the number printed in the scan layer (652) is a misread"
+    },
+    {
+      "pdf_page": 408,
+      "old": "of the True Dhamma\n[288]\nThe introductory s",
+      "new": "of the True Dhamma\n[388]\nThe introductory s",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๘๘] ต้นเรื่องนี้เหมือนสูตรแรก",
+      "basis": "the paragraph numbers run 387, [388], 389; the number printed in the scan layer (288) is a misread"
+    },
+    {
+      "pdf_page": 421,
+      "old": "it of Arahantship\n\n[406]\nThe story arose in",
+      "new": "it of Arahantship\n\n[402]\nThe story arose in",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๐๖] เรื่องเกิดขึ้นที่กรุงสาวัตถี",
+      "basis": "the paragraph numbers run 401, [402], 403; the number printed in the scan layer (406) is a misread"
+    },
+    {
+      "pdf_page": 455,
+      "old": "Brief, Discourse 1\n[442]\n“Bhikkhus, these a",
+      "new": "Brief, Discourse 1\n[482]\n“Bhikkhus, these a",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๔๒] “ภิกษุทั้งหลาย อินทรีย์ ๕ ประการนี้",
+      "basis": "the paragraph numbers run 481, [482], 483; the number printed in the scan layer (442) is a misread"
+    },
+    {
+      "pdf_page": 473,
+      "old": "tta\nOn the Arahant\n[463]\n“Bhikkhus, there a",
+      "new": "tta\nOn the Arahant\n[503]\n“Bhikkhus, there a",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๖๓] “ภิกษุทั้งหลาย อินทรีย์ ๕ ประการนี้",
+      "basis": "the paragraph numbers run 502, [503], 504; the number printed in the scan layer (463) is a misread"
+    },
+    {
+      "pdf_page": 492,
+      "old": "scourse the Fourth\n[514]\nOriginating story ",
+      "new": "scourse the Fourth\n[518]\nOriginating story ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๕๑๔] ต้นเรื่องเหมือนสูตรที่ ๕",
+      "basis": "the paragraph numbers run 517, [518], 519; the number printed in the scan layer (514) is a misread"
+    },
+    {
+      "pdf_page": 546,
+      "old": "e Bases of Success\n[421]\n“Bhikkhus, the eye",
+      "new": "e Bases of Success\n[821]\n“Bhikkhus, the eye",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๒๑] “ภิกษุทั้งหลาย จักษุเกิดขึ้นแล้ว ญาณเกิดขึ้นแล้ว ปัญญาเกิดขึ้น",
+      "basis": "the paragraph numbers run 820, [821], 822; the number printed in the scan layer (421) is a misread"
+    },
+    {
+      "pdf_page": 564,
+      "old": "hmins, Discourse 1\n[428]\n“Bhikkhus, whateve",
+      "new": "hmins, Discourse 1\n[828]\n“Bhikkhus, whateve",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๒๘] “ภิกษุทั้งหลาย สมณะหรือพราหมณ์เหล่าใดเหล่าหนึ่งในอดีตกาล",
+      "basis": "the paragraph numbers run 827, [828], 829; the number printed in the scan layer (428) is a misread"
+    },
+    {
+      "pdf_page": 605,
+      "old": "old Psychic Powers\n[410]\nThe Venerable Anur",
+      "new": "old Psychic Powers\n[910]\nThe Venerable Anur",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๑๐] ท่านพระอนุรุทธะกล่าวว่า “ผู้มีอายุทั้งหลาย อนึ่ง ผมแสดงฤทธิ์",
+      "basis": "the paragraph numbers run 909, [910], 911; the number printed in the scan layer (410) is a misread"
+    },
+    {
+      "pdf_page": 632,
+      "old": "yan Named Mahānāma\n[948]\nAt one time, the V",
+      "new": "yan Named Mahānāma\n[988]\nAt one time, the V",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๙๔๘] สมัยหนึ่ง ท่านพระโลมสกังภิยะอยู่ที่นิโครธาราม เขตกรุงกบิลพัสดุ์",
+      "basis": "the paragraph numbers run 987, [988], 989; the number printed in the scan layer (948) is a misread"
+    },
+    {
+      "pdf_page": 724,
+      "old": "meness, the Second\n[1034]\n“Bhikkhus, there a",
+      "new": "meness, the Second\n[1038]\n“Bhikkhus, there a",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๐๓๔] “ภิกษุทั้งหลาย ห้วงบุญกุศลนำสุขมาให้ ๔ ประการนี้",
+      "basis": "the paragraph numbers run 1037, [1038], 1039; the number printed in the scan layer (1034) is a misread"
+    },
+    {
+      "pdf_page": 758,
+      "old": "\nOn the Tathāgatas\n[1042]\n“Bhikkhus, vision ",
+      "new": "\nOn the Tathāgatas\n[1082]\n“Bhikkhus, vision ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๐๔๒] “ภิกษุทั้งหลาย จักษุเกิดขึ้นแล้ว ญาณเกิดขึ้นแล้ว ปัญญาเกิดขึ้น",
+      "basis": "the paragraph numbers run 1081, [1082], 1083; the number printed in the scan layer (1042) is a misread"
+    },
+    {
+      "pdf_page": 772,
+      "old": "e One in the World\n[1048] “Bhikkhus, there a",
+      "new": "e One in the World\n[1098] “Bhikkhus, there a",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๐๔๘] “ภิกษุทั้งหลาย อริยสัจ ๔ ประการนี้",
+      "basis": "the paragraph numbers run 1097, [1098], 1099; the number printed in the scan layer (1048) is a misread"
+    },
+    {
+      "pdf_page": 357,
+      "old": "8. Nirodhavagga\n8. Section on Cessation",
+      "new": "8. Nirodhavagga\nSection on Cessation",
+      "defect": "A number added to a section subtitle that the Thai does not number",
+      "thai_evidence": "๘. นิโรธวรรค ๔. อนภิรติสูตร",
+      "basis": "the Thai gives the number once, on the vagga title; the subtitle is หมวดว่าด้วยความดับ"
+    },
+    {
+      "pdf_page": 67,
+      "old": "sing another's mind\n8. Ṭhānasutta: On the",
+      "new": "sing another's mind\n5. Ṭhānasutta: On the",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔.๒ ทูติยวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 146,
+      "old": "9. Paṭhamasaraṇānisakkasutta\nOn the Sakyan Named Saraṇāni, Discourse 1\n5. Dutiyasaraṇānisakkasutta\nOn the Sakyan Named Saraṇāni, Discourse 2\n6. Paṭhama-anāthapiṇḍikasutta\nOn Anāthapiṇḍika the Householder, Discourse 1\n7. Dutiya-anāthapiṇḍikasutta\nOn Anāthapiṇḍika the Householder, Discourse 2\n9",
+      "new": "4. Paṭhamasaraṇānisakkasutta\nOn the Sakyan Named Saraṇāni, Discourse 1\n5. Dutiyasaraṇānisakkasutta\nOn the Sakyan Named Saraṇāni, Discourse 2\n6. Paṭhama-anāthapiṇḍikasutta\nOn Anāthapiṇḍika the Householder, Discourse 1\n7. Dutiya-anāthapiṇḍikasutta\nOn Anāthapiṇḍika the Householder, Discourse 2\n8",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๙. ทูติยเทวจาริกสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 147,
+      "old": "of the falling rain\n7. Kāḷigodhasutta\nAbo",
+      "new": "of the falling rain\n9. Kāḷigodhasutta\nAbo",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๐. นันทกลิจฉวิสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 149,
+      "old": " Sick Lay Follower\n\n4. Sotāpattiphala Sut",
+      "new": " Sick Lay Follower\n\n5. Sotāpattiphala Sut",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๒. วัสสังรุตถสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 153,
+      "old": "lly Enlightened One\n9. Arahantasutta\nAbou",
+      "new": "lly Enlightened One\n4. Arahantasutta\nAbou",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๒. ทุติยโกฏิคามสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 350,
+      "old": "Mettāsahagata Sutta\n4. Saṅgārava Sutta \n6",
+      "new": "Mettāsahagata Sutta\n5. Saṅgārava Sutta \n6",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑.",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 364,
+      "old": "r sensual pleasures\n6. The search for exi",
+      "new": "r sensual pleasures\n2. The search for exi",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๒. เอสนาวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 434,
+      "old": "414",
+      "new": "415",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "พระสุตตันตปิฎก สังยุตตนิกาย มหาวารวรรค [๓. สติปัฏฐาน",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 516,
+      "old": "sutta\n4. Bhavasutta\n4. Dukkhatāsutta\n6. K",
+      "new": "sutta\n4. Bhavasutta\n5. Dukkhatāsutta\n6. K",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๔. อินทริย",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 517,
+      "old": "st for the formless\n1. Conceit\n4. Restles",
+      "new": "st for the formless\n3. Conceit\n4. Restles",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๗. โอฆวรรค ๑-๑๐. โอฆาทิสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 611,
+      "old": "asutta\n4. Mūlasutta\n4. Sārasutta\n6. Vassi",
+      "new": "asutta\n4. Mūlasutta\n5. Sārasutta\n6. Vassi",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. สงัดจากกามและอกุศลธรรมทั้งหลายแล้ว บรรลุปฐมฌานที่มีวิตก",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 728,
+      "old": "e Dhamma and so on.\n1. Is endowed with un",
+      "new": "e Dhamma and so on.\n3. Is endowed with un",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๑๑.โสตาปัตติ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 772,
+      "old": "truth of suffering,\n6. The noble truth of",
+      "new": "truth of suffering,\n2. The noble truth of",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "[๑๖. สัจจ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 795,
+      "old": "utta 2. Papātasutta\n1. Mahāpariḷāhasutta ",
+      "new": "utta 2. Papātasutta\n3. Mahāpariḷāhasutta ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๕. ปปาตวรรค ๑๐. ทุติยสิเนรุปัพพตราชสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    }
+  ]
+}

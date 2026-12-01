@@ -1,0 +1,1917 @@
+{
+  "note": "Reviewed corrections to Volume 27 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 48,
+      "old": "Samuddh结点ajātaka",
+      "new": "Samuddajātaka",
+      "defect": "A foreign-script fragment left inside a title",
+      "thai_evidence": "๖. สมุททชาดก",
+      "basis": "the title is Samudda; the draft put a Chinese fragment in it"
+    },
+    {
+      "pdf_page": 102,
+      "old": "Maṇicorลjātaka",
+      "new": "Maṇicorajātaka",
+      "defect": "A foreign-script fragment left inside a title",
+      "thai_evidence": "๔. มณิโจรชาดก",
+      "basis": "the title is Maṇicora; the draft kept a Thai letter"
+    },
+    {
+      "pdf_page": 391,
+      "old": "Kukkวรรค",
+      "new": "Kukkuvagga",
+      "defect": "A foreign-script fragment left inside a title",
+      "thai_evidence": "๑. กุกกุวรรค",
+      "basis": "the section is Kukkuvagga; the draft kept the Thai word วรรค"
+    },
+    {
+      "pdf_page": 562,
+      "old": "os力の/king of fish-eagles",
+      "new": "king of fish-eagles",
+      "defect": "A foreign-script fragment left inside a title",
+      "thai_evidence": "(พญานกออกบันลือสีหนาทว่า)",
+      "basis": "the Thai names the king of the ออก bird; the draft left a Japanese fragment before the rendering the volume uses elsewhere"
+    },
+    {
+      "pdf_page": 610,
+      "old": "Sīvirāชาjātaka",
+      "new": "Sīvirājajātaka",
+      "defect": "A foreign-script fragment left inside a title",
+      "thai_evidence": "๓. สีวิราชชาดก (๔๙๙)",
+      "basis": "the title is Sīvirājajātaka; the draft kept the Thai letters ชา"
+    },
+    {
+      "pdf_page": 89,
+      "old": "Āsiṃsavagga: The Chapter on Hope",
+      "new": "6. Āsiṃsavagga: The Chapter on Hope",
+      "defect": "List number of a chapter title lost",
+      "thai_evidence": "๖. อาสิงสวรรค หมวดว่าด้วยความหวัง (page image)",
+      "basis": "the Thai page prints the chapter as number 6; the scan lost the number"
+    },
+    {
+      "pdf_page": 114,
+      "old": "4. Kokilavagga\n1. Kokilajātaka",
+      "new": "4. Kokilavagga\nSection on the Cuckoo Chicks\n1. Kokilajātaka",
+      "defect": "Subtitle of a chapter missing",
+      "thai_evidence": "๔. โกกิลวรรค หมวดว่าด้วยลูกนกดุเหว่า",
+      "basis": "the draft dropped the subtitle line the Thai prints under the chapter title"
+    },
+    {
+      "pdf_page": 122,
+      "old": "On Those Who Sleep and Those Who Are Awake\n11. Parantapa Jātaka",
+      "new": "On Those Who Sleep and Those Who Are Awake\n10. Kummāsapiṇḍi Jātaka\nOn the Benefits of Offering Kummāsa Cakes\n11. Parantapa Jātaka",
+      "defect": "A numbered item missing from the English",
+      "thai_evidence": "๑๐.กุมมาสปิณฑิชาดก ว่าด้วยอานิสงส์ถวายขนมกุมมาส",
+      "basis": "the Thai lists story 10 between 9 and 11; the draft skipped it"
+    },
+    {
+      "pdf_page": 85,
+      "old": "Foreword\n1\n1\n2\n2\n2\n3\n3\n3\n4\n\n[1]\nIntroduction",
+      "new": "Table of Contents\nForeword\n[1]\nIntroduction",
+      "defect": "Page title last and page numbers lifted to the top",
+      "thai_evidence": "สารบัญ / คำปรารภ [๑] / บทนำ [๗] (page image)",
+      "basis": "the Thai page prints the title สารบัญ at the top; the scan and the draft put it last, and the draft lifted the page numbers of the first rows above the foreword line"
+    },
+    {
+      "pdf_page": 85,
+      "old": "On Prince Gāmaṇi\nTable of Contents",
+      "new": "On Prince Gāmaṇi",
+      "defect": "Page title placed at the end",
+      "thai_evidence": "สารบัญ is the title at the top of the page",
+      "basis": "the Thai page prints the title สารบัญ at the top; the scan and the draft put it last, and the draft lifted the page numbers of the first rows above the foreword line"
+    },
+    {
+      "pdf_page": 358,
+      "old": "1. Vaṇṇārohātaka",
+      "new": "1. Vaṇṇārohajātaka",
+      "defect": "Title cut short",
+      "thai_evidence": "๑. วัณณาโรหชาดก",
+      "basis": "the title is Vaṇṇāroha plus jātaka; the draft dropped the syllable ja"
+    },
+    {
+      "pdf_page": 358,
+      "old": "4. Khajopanakkajātaka",
+      "new": "4. Khajjopanakajātaka",
+      "defect": "Name misspelt",
+      "thai_evidence": "๔. ขัขโชปนกชาดก",
+      "basis": "the Thai title is Khajjopanaka (the firefly)"
+    },
+    {
+      "pdf_page": 87,
+      "old": " the Inferior Horse\n4. Tittha Jātaka: On ",
+      "new": " the Inferior Horse\n5. Tittha Jātaka: On ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. กุรุงควรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 96,
+      "old": "of master Kalaṇḍuka\n4. Biḷāravattajātaka\n",
+      "new": "of master Kalaṇḍuka\n8. Biḷāravattajātaka\n",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๓. กุสนาฬิวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 167,
+      "old": "smell, and taste",
+      "new": "odor, and taste",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๑ กิมปักกะ คือ ผลไม้มีพิษชนิดหนึ่งมีสีกลิ่นและรสน่ารับประทาน (ขุ.ชา.อ. ๒/๘๕/๑๗๔)",
+      "basis": "odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 173,
+      "old": "7. Nāmasiddhijātaka\n4. Kūṭavāṇijajātaka\n9",
+      "new": "7. Nāmasiddhijātaka\n8. Kūṭavāṇijajātaka\n9",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๐. ลิตตวรรค ๑๐. อสาตรูปชาดก (๑๐๐)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 269,
+      "old": "96",
+      "new": "76",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๗๔]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 315,
+      "old": "169",
+      "new": "129",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๖๙]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 356,
+      "old": "236",
+      "new": "136",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๕. ปัญจก",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 373,
+      "old": "92",
+      "new": "72",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๗๑]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 447,
+      "old": "46",
+      "new": "86",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๖]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 463,
+      "old": "mental object of a fool.\n[55]\nThe anger that has arisen, causing an enemy intent on suffering to rejoice,\nhas arisen in me, and it has not subsided at all,\nbecause anger is the mental object of a fool.\n[56]\nFurthermore, when anger arises,\na person does not perceive their own welfare.\nThat anger has arisen in me, and it has not subsided at all,\nbecause anger is the mental object",
+      "new": "mental phenomenon of a fool.\n[55]\nThe anger that has arisen, causing an enemy intent on suffering to rejoice,\nhas arisen in me, and it has not subsided at all,\nbecause anger is the mental phenomenon of a fool.\n[56]\nFurthermore, when anger arises,\na person does not perceive their own welfare.\nThat anger has arisen in me, and it has not subsided at all,\nbecause anger is the mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 525,
+      "old": "160",
+      "new": "120",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๑๙] กาม อาตมากล่าวว่า เป็นเบ็ด",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 615,
+      "old": "42",
+      "new": "82",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๗๗]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 645,
+      "old": "256",
+      "new": "246",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๔๕]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 661,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๑ คันธารมณ์ อารมณ์ที่เกิดแต่กลิ่น รสารมณ์ อารมณ์ที่เกิดแต่รส วัตถุกาม วัตถุที่น่าใคร่ น่าปรารถนา",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 710,
+      "old": " self-restraint 1.\n[264]\nMother and father ",
+      "new": " self-restraint 1.\n[269]\nMother and father ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๖. ติงสติ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 719,
+      "old": "923",
+      "new": "323",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๒๒]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 766,
+      "old": "216",
+      "new": "236",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "พระสุตตันตปิฎก ขุททกนิกาย ชาดก [๑๗. จัตตาลีส",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 776,
+      "old": "Odour",
+      "new": "Odor",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "",
+      "basis": "the book spells odor. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 56,
+      "old": "6. Kumbhiyajātaka: The Bodhisatta was reborn as a leader of a caravan of wagons. Leading his followers to travel for trade in another city, he forbade his followers from consuming anything they saw along the way. The followers who obeyed survived; those who did not obey died.",
+      "new": "6. Gumbiyajātaka: The Bodhisatta was reborn as a leader of a caravan of wagons. Leading his followers to travel for trade in another city, he forbade his followers from consuming anything they saw along the way. The followers who obeyed survived; those who did not obey died.",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 118,
+      "old": "6. Kumbhiyajātaka: On the Yakkha Kumbhiya",
+      "new": "6. Gumbiyajātaka: On the Yakkha Gumbiya",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 347,
+      "old": "2. Vaṇṇārohavagga 6. Kumbhiyajātaka (366)",
+      "new": "2. Vaṇṇārohavagga 6. Gumbiyajātaka (366)",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 347,
+      "old": "On the Yakkha Kumbhiya",
+      "new": "On the Yakkha Gumbiya",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 347,
+      "old": "The yakkha Kumbhiya, when seeking prey, placed poison having the color, taste, and smell of honey in the forest.",
+      "new": "The yakkha Gumbiya, when seeking prey, placed poison having the color, taste, and smell of honey in the forest.",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 347,
+      "old": "The sixth, the Kumbhiyajātaka, is finished.",
+      "new": "The sixth, the Gumbiyajātaka, is finished.",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 777,
+      "old": "Kumbhiya, yakkha",
+      "new": "Gumbiya, yakkha",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 814,
+      "old": "Kumbhiya yakkha 84/215",
+      "new": "Gumbiya yakkha 84/215",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก / ยักษ์คุมพิยะ",
+      "basis": "the Thai name is Gumbiya (Jātaka 366), as the draft spells it on page 358"
+    },
+    {
+      "pdf_page": 234,
+      "old": "5. Kaccaphajātaka",
+      "new": "5. Kacchapajātaka",
+      "defect": "Name misspelt",
+      "thai_evidence": "๕. กัจฉปชาดก",
+      "basis": "the title is Kacchapa"
+    },
+    {
+      "pdf_page": 13,
+      "old": "1. Kukkavagga 10 jātaka stories",
+      "new": "1. Kukkuvagga 10 jātaka stories",
+      "defect": "Name misspelt",
+      "thai_evidence": "กุกกุวรรค",
+      "basis": "the vagga is Kukkuvagga"
+    },
+    {
+      "pdf_page": 387,
+      "old": "1. Kukkavagga",
+      "new": "1. Kukkuvagga",
+      "defect": "Name misspelt",
+      "thai_evidence": "กุกกุวรรค",
+      "basis": "the vagga is Kukkuvagga"
+    },
+    {
+      "pdf_page": 699,
+      "old": "Your hands and feet are leprous, your head is even more leprous than that; your body is spotted and full of ringworm.",
+      "new": "Your hands and feet are mottled, your head even more mottled than that; your body is spotted and full of ringworm.",
+      "defect": "A diagnosis the Thai does not give",
+      "thai_evidence": "มือและเท้าของเจ้าก็ด่าง ศีรษะยิ่งด่างกว่านั้น",
+      "basis": "ด่าง means mottled or patchy, not leprous"
+    },
+    {
+      "pdf_page": 403,
+      "old": "Stretched tight by branch and creeper like a lute string,\nthe troop of monkeys crossed over by treading with their feet in safety.",
+      "new": "I, stretched tight by branch and creeper like a lute string,\nlet the troop of monkeys cross over in safety, treading on me with their feet.",
+      "defect": "Subject of the verse dropped",
+      "thai_evidence": "ข้าพเจ้านั้น ถูกกิ่งไม้และเถาวัลย์ขึงอยู่เหมือนสายพิณ พวกลิงใช้เท้าเหยียบข้ามไปโดยสวัสดี",
+      "basis": "the speaker is the one stretched; the monkeys cross over him"
+    },
+    {
+      "pdf_page": 403,
+      "old": "May I have brought happiness",
+      "new": "May I bring happiness",
+      "defect": "A wish put in the past tense",
+      "thai_evidence": "ขอข้าพเจ้าได้นำความสุข มาให้แก่ฝูงลิง",
+      "basis": "a wish takes the present: may I bring happiness"
+    },
+    {
+      "pdf_page": 73,
+      "old": "6. Cūḷahaṃsajātaka: The Bodhisatta was reborn as a king of golden geese. He was caught in a hunter's snare, but the goose commander-in-chief would not flee. The hunter was filled with faith and so agreed to let him go, but both geese advised him to take them to present to the king. The Bodhisatta taught the Dhamma to the king. The king was pleased and bestowed wealth and rank upon the hunter.",
+      "new": "6. Cūḷahaṃsajātaka: The Bodhisatta was reborn as a king of golden swans. He was caught in a hunter's snare, but the swan commander-in-chief would not flee. The hunter was filled with faith and so agreed to let him go, but both swans advised him to take them to present to the king. The Bodhisatta taught the Dhamma to the king. The king was pleased and bestowed wealth and rank upon the hunter.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 223,
+      "old": "Wild geese, cranes, peacocks,",
+      "new": "Wild swans, cranes, peacocks,",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 188,
+      "old": "The brahmin woman seized the golden goose king and thereby lost the gold.",
+      "new": "The brahmin woman seized the golden swan king and thereby lost the gold.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "(The goose general Sumukha said:)",
+      "new": "(The swan general Sumukha said:)",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "(Having heard this, the hunter was inspired with faith, and intending to release the royal goose caught in the snare, said:)",
+      "new": "(Having heard this, the hunter was inspired with faith, and intending to release the royal swan caught in the snare, said:)",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "I agree to release your companion; let the royal goose follow you.",
+      "new": "I agree to release your companion; let the royal swan follow you.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "(The goose general Sumukha looked at the Bodhisatta with a delighted mind, and so expressed appreciation to the hunter:)",
+      "new": "(The swan general Sumukha looked at the Bodhisatta with a delighted mind, and so expressed appreciation to the hunter:)",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "Hunter, today, just as I rejoice seeing the royal goose, supreme among birds,",
+      "new": "Hunter, today, just as I rejoice seeing the royal swan, supreme among birds,",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "(The royal goose asked the king:)",
+      "new": "(The royal swan asked the king:)",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 627,
+      "old": "Royal goose, I am well, secure, and happy.",
+      "new": "Royal swan, I am well, secure, and happy.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 57,
+      "old": "10. Palāsajātaka: The Bodhisatta was reborn as a royal golden goose. He warned the Palāsa deity to uproot the banyan tree from his vimāna, but the Palāsa deity did not believe him. Later, when the banyan tree was fully grown, it also destroyed the deity’s vimāna, causing distress to that deity.",
+      "new": "10. Palāsajātaka: The Bodhisatta was reborn as a royal golden swan. He warned the Palāsa deity to uproot the banyan tree from his vimāna, but the Palāsa deity did not believe him. Later, when the banyan tree was fully grown, it also destroyed the deity’s vimāna, causing distress to that deity.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 532,
+      "old": "(The king invited the Bodhisatta goose king, saying:)",
+      "new": "(The king invited the Bodhisatta swan king, saying:)",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 532,
+      "old": "Perch right here on this golden stool, king of geese.",
+      "new": "Perch right here on this golden stool, king of swans.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 70,
+      "old": "3. Javanahaṁsa Jātaka: The Bodhisatta was born as a fast-flying goose capable of racing in speed with the sun, but seeing that it was of no benefit, he went to the city of Benares to teach the Dhamma to the king.",
+      "new": "3. Javanahaṁsa Jātaka: The Bodhisatta was born as a fast-flying swan capable of racing in speed with the sun, but seeing that it was of no benefit, he went to the city of Benares to teach the Dhamma to the king.",
+      "defect": "หงส์ rendered as goose",
+      "thai_evidence": "หงส์",
+      "basis": "หงส์ is rendered swan in 49 places of the volume"
+    },
+    {
+      "pdf_page": 139,
+      "old": "[15]\nMother Kharādiyā, we are unable to instruct that deer\npossessing eight hooves, with horns twisted from base to tip,\nwho neglected admonition for seven whole days.",
+      "new": "[15]\nMother Kharādiyā, I am unable to instruct that deer\npossessing eight hooves, with horns twisted from base to tip,\nwho neglected admonition for seven whole days.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 141,
+      "old": "[21]\nHey, maruean tree, that you release the maruean fruit to fall and roll,\nthe deer already knows. We will go to another maruean tree.\nWe do not like your fruit.",
+      "new": "[21]\nHey, maruean tree, that you release the maruean fruit to fall and roll,\nthe deer already knows. I will go to another maruean tree.\nI do not like your fruit.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 146,
+      "old": "[32]\nYour voice is indeed pleasant and captivating, and your back is beautiful.\nYour neck is just like the color of lapis lazuli, and your tail-fan is a fathom long.\nWe will not give our daughter to you, because of the dancing with outspread tail.",
+      "new": "[32]\nYour voice is indeed pleasant and captivating, and your back is beautiful.\nYour neck is just like the color of lapis lazuli, and your tail-fan is a fathom long.\nI will not give my daughter to you, because of the dancing with outspread tail.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 146,
+      "old": "[34]\nCold, heat, and being caught in the net\ndo not oppress us to suffer\nlike the matter of the female fish misunderstanding us as taking delight in another female fish.",
+      "new": "[34]\nCold, heat, and being caught in the net\ndo not oppress me to suffer\nlike the matter of the female fish misunderstanding me as taking delight in another female fish.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 153,
+      "old": "[50]\nA sacrificial offering was vowed by me with 1,000 foolish people.\nNow, those who do not practice the Dhamma are many.\nWe will offer the sacrifice.",
+      "new": "[50]\nA sacrificial offering was vowed by me with 1,000 foolish people.\nNow, those who do not practice the Dhamma are many.\nI will offer the sacrifice.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 155,
+      "old": "[54]\nThis tree is not difficult for people to climb, and it is not far from the village.\nBecause of these two reasons, we can know that this tree has bad fruit.",
+      "new": "[54]\nThis tree is not difficult for people to climb, and it is not far from the village.\nBecause of these two reasons, I can know that this tree has bad fruit.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 157,
+      "old": "[59]\nWhen you beat a drum, go ahead and beat it, but do not beat it excessively.\nFor beating it excessively brings ruin.\nA full hundred in wealth that we gained by beating the drum\nhas been lost because you beat it excessively.",
+      "new": "[59]\nWhen you beat a drum, go ahead and beat it, but do not beat it excessively.\nFor beating it excessively brings ruin.\nA full hundred in wealth that I gained by beating the drum\nhas been lost because you beat it excessively.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 159,
+      "old": "[64]\nDo not rejoice that this woman desires us;\ndo not be sorrowful that this woman does not desire us.\nThe nature of women is difficult to know, like a fish swimming in water.",
+      "new": "[64]\nDo not rejoice that this woman desires me;\ndo not be sorrowful that this woman does not desire me.\nThe nature of women is difficult to know, like a fish swimming in water.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 161,
+      "old": "[69]\nThat poison which has been vomited out is exceedingly repulsive.\nIt is better for us to die than to suck back\nthe poison that has been vomited out for the sake of having life.",
+      "new": "[69]\nThat poison which has been vomited out is exceedingly repulsive.\nIt is better for me to die than to suck back\nthe poison that has been vomited out for the sake of having life.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 172,
+      "old": "[98]\nOrdinarily, a wise person (a clever person) is good,\nbut a person named Atipaṇḍita (Overly Clever) is not good at all.\nWe were burned a little by fire because of our son named Atipaṇḍita.",
+      "new": "[98]\nOrdinarily, a wise person (a clever person) is good,\nbut a person named Atipaṇḍita (Overly Clever) is not good at all.\nI was burned a little by fire because of my son named Atipaṇḍita.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 186,
+      "old": "[131]\nFriendly relations with anyone who is a fool\nbecome flawed because of not receiving things.\nTherefore, I have brought half a māna¹ of empty husks, thinking:\nMay our friendly relations not be broken at all.\nMay this friendship of ours endure.",
+      "new": "[131]\nFriendly relations with anyone who is a fool\nbecome flawed because of not receiving things.\nTherefore, I have brought half a māna¹ of empty husks, thinking:\nMay my friendly relations not be broken at all.\nMay this friendship of ours endure.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 191,
+      "old": "[144]\nUnrighteous fire, that we worshipped you with that tail was quite enough.\nToday there is no meat for you who like meat.\nMay the venerable sir take only the tail.",
+      "new": "[144]\nUnrighteous fire, that I worshipped you with that tail was quite enough.\nToday there is no meat for you who like meat.\nMay the venerable sir take only the tail.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 191,
+      "old": "[145]\nDear Rādha, you still do not know\nabout how many people have not yet come in the first watch.\nYou babble foolishly on your own,\nsince Mother Kosiyāyanī has lost all affection for our father.",
+      "new": "[145]\nDear Rādha, you still do not know\nabout how many people have not yet come in the first watch.\nYou babble foolishly on your own,\nsince Mother Kosiyāyanī has lost all affection for my father.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 194,
+      "old": "[1]\nKing Mallika overcomes the hard with hardness,\novercomes the gentle with gentleness,\novercomes the good with goodness, overcomes the not good with not goodness.\nSuch is this king, charioteer.\nYou should yield the way to our king.",
+      "new": "[1]\nKing Mallika overcomes the hard with hardness,\novercomes the gentle with gentleness,\novercomes the good with goodness, overcomes the not good with not goodness.\nSuch is this king, charioteer.\nYou should yield the way to my king.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 201,
+      "old": "[22]\nKnowing of any person, \"This one is equal to us in virtue, wisdom, and learning,\"\none should make friendship with just such a person,\nfor association with virtuous people is truly happiness.",
+      "new": "[22]\nKnowing of any person, \"This one is equal to me in virtue, wisdom, and learning,\"\none should make friendship with just such a person,\nfor association with virtuous people is truly happiness.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 201,
+      "old": "[23]\nThere is nothing more vile than intimacy with a bad person.\nBecause this fire, satisfied by us with ghee and milk-rice,\nstill burned down the leaf hut that was so difficult for us to build.",
+      "new": "[23]\nThere is nothing more vile than intimacy with a bad person.\nBecause this fire, satisfied by me with ghee and milk-rice,\nstill burned down the leaf hut that was so difficult for me to build.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 202,
+      "old": "[25]\nO one named Susīma, these black elephants with white tusks of yours, over 100 of them, adorned with nets of gold—\nKing Susīma, do you still recall the actions of your father and your grandfather, that you say:\nWe will give those elephants to other brahmins, your majesty?",
+      "new": "[25]\nO one named Susīma, these black elephants with white tusks of yours, over 100 of them, adorned with nets of gold—\nKing Susīma, do you still recall the actions of your father and your grandfather, that you say:\nI will give those elephants to other brahmins, your majesty?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 202,
+      "old": "[26] Here, my dear young man, these black elephants with white tusks of ours, over 100 of them, adorned with nets of gold—\nI still recall the actions of father and grandfather, therefore I say: We will give those elephants to other brahmins.",
+      "new": "[26] Here, my dear young man, these black elephants with white tusks of ours, over 100 of them, adorned with nets of gold—\nI still recall the actions of father and grandfather, therefore I say: I will give those elephants to other brahmins.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 207,
+      "old": "[45]\nO father, that ascetic stands leaning against a palmyra palm tree.\nOur hermitage also exists; let us give him the hermitage so that he may dwell here.",
+      "new": "[45]\nO father, that ascetic stands leaning against a palmyra palm tree.\nmy hermitage also exists; let me give him the hermitage so that he may dwell here.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 208,
+      "old": "[46]\nDear child, do not call it in.\nHaving come in, it might destroy our hermitage.\nThe appearance of a virtuous brahmin is not like that.",
+      "new": "[46]\nDear child, do not call it in.\nHaving come in, it might destroy my hermitage.\nThe appearance of a virtuous brahmin is not like that.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 227,
+      "old": "[115]\nEnough of the mangoes, the rose apples,\nand the jackfruits that you saw on the other shore of the ocean.\nOur cluster figs are better.",
+      "new": "[115]\nEnough of the mangoes, the rose apples,\nand the jackfruits that you saw on the other shore of the ocean.\nmy cluster figs are better.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 227,
+      "old": "[116]\nYour body is large in vain,\nbut your wisdom does not match your body at all.\nLook here, crocodile, you have been tricked by us.\nNow you may go as you please.",
+      "new": "[116]\nYour body is large in vain,\nbut your wisdom does not match your body at all.\nLook here, crocodile, you have been tricked by me.\nNow you may go as you please.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 230,
+      "old": "[128]\nWhen the king remembered us so as to send the crow's flesh,\nswan's flesh, crane's flesh, or peacock's flesh,\nwhich we had presented to him, why would he not remember us then?\nNot remembering us at all would be vile.",
+      "new": "[128]\nWhen the king remembered me so as to send the crow's flesh,\nswan's flesh, crane's flesh, or peacock's flesh,\nwhich I had presented to him, why would he not remember me then?\nNot remembering me at all would be vile.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 236,
+      "old": "[150]\nWe also have such a person, and he is present here. One who is endowed with every good quality is hard to find. Therefore, we favor patience.",
+      "new": "[150]\nI also have such a person, and he is present here. One who is endowed with every good quality is hard to find. Therefore, I favor patience.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 237,
+      "old": "[154]\nWe will not kill you with our foot, tusk, or trunk; we will kill you with dung.\nLet you, a worm in rotten dung, be killed by what is rotten!",
+      "new": "[154]\nI will not kill you with my foot, tusk, or trunk; I will kill you with dung.\nLet you, a worm in rotten dung, be killed by what is rotten!",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 239,
+      "old": "[159]\nThe banners for our chariots are numerous, not few in number;\neven the troops and mounts are beyond reckoning;\nit is hard for any enemy to overcome and crush them,\njust as it is hard for a flock of crows to fly across the great ocean.\nMoreover, this army of ours is hard for any other army to overcome and crush,\njust as a mountain cannot be shaken by the wind.\nToday, we who possess such power,\nare hard for a king such as you to overcome and crush.",
+      "new": "[159]\nThe banners for my chariots are numerous, not few in number;\neven the troops and mounts are beyond reckoning;\nit is hard for any enemy to overcome and crush them,\njust as it is hard for a flock of crows to fly across the great ocean.\nMoreover, this army of ours is hard for any other army to overcome and crush,\njust as a mountain cannot be shaken by the wind.\nToday, I who possess such power,\nare hard for a king such as you to overcome and crush.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 250,
+      "old": "[198]\nFather Sālaka the monkey, you are my only child,\nand you will have mastery over the wealth in my family.\nCome down from the tree. Come, my child,\nwe will both return home right now.",
+      "new": "[198]\nFather Sālaka the monkey, you are my only child,\nand you will have mastery over the wealth in my family.\nCome down from the tree. Come, my child,\nI will both return home right now.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 259,
+      "old": "[31]\nJust as hair and beard that have been cut off grow again and again,\nmay your nose grow in that way.\nWe ask you for a lotus; please give one to us.",
+      "new": "[31]\nJust as hair and beard that have been cut off grow again and again,\nmay your nose grow in that way.\nI ask you for a lotus; please give one to me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 259,
+      "old": "[32]\nJust as seeds stored in autumn, having been sown in the field, grow,\nmay your nose grow in that way.\nWe ask you for a lotus; please give one to us.",
+      "new": "[32]\nJust as seeds stored in autumn, having been sown in the field, grow,\nmay your nose grow in that way.\nI ask you for a lotus; please give one to me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 277,
+      "old": "[111]\nEven though we would be an ascetic carrying an alms bowl to make a living,\nthat very kind of livelihood is still better than seeking by unrighteous means.\n",
+      "new": "[111]\nEven though I would be an ascetic carrying an alms bowl to make a living,\nthat very kind of livelihood is still better than seeking by unrighteous means.\n",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 279,
+      "old": "[119]\nWe shall undertake the virtue that the wise endorse\nas that which is safe in the world,\nwhich is the reason one who has virtue is called\none who engages in the practice of a noble one.",
+      "new": "[119]\nI shall undertake the virtue that the wise endorse\nas that which is safe in the world,\nwhich is the reason one who has virtue is called\none who engages in the practice of a noble one.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 282,
+      "old": "[132]\nWe have seen for a long time\npeople who assemble, speak falsely, and praise one another,\nnamely, a crow eating food that someone vomited up, and a jackal eating a corpse.",
+      "new": "[132]\nI have seen for a long time\npeople who assemble, speak falsely, and praise one another,\nnamely, a crow eating food that someone vomited up, and a jackal eating a corpse.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 291,
+      "old": "[17]\nWhat is called a secret place for doing an evil deed does not exist in the world.\nEven trees growing in a forest are still seen by people.\nA fool imagines, \"We have done that evil deed in a secret place.\"",
+      "new": "[17]\nWhat is called a secret place for doing an evil deed does not exist in the world.\nEven trees growing in a forest are still seen by people.\nA fool imagines, \"I have done that evil deed in a secret place.\"",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 296,
+      "old": "[37]\nWe do not desire the earth bounded by the oceans,\nsurrounded by the sea like an earring, together with blame.\nMay you know this, Minister Sayha.",
+      "new": "[37]\nI do not desire the earth bounded by the oceans,\nsurrounded by the sea like an earring, together with blame.\nMay you know this, Minister Sayha.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 296,
+      "old": "[39]\nEven if we were a renunciant living by holding a bowl,\nthat very livelihood would still be better than unrighteous searching.",
+      "new": "[39]\nEven if I were a renunciant living by holding a bowl,\nthat very livelihood would still be better than unrighteous searching.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 296,
+      "old": "[40]\nEven if we were a renunciant living by holding a bowl,\nnot harming others in the world,\nthat very livelihood would still be better than exercising kingship.",
+      "new": "[40]\nEven if I were a renunciant living by holding a bowl,\nnot harming others in the world,\nthat very livelihood would still be better than exercising kingship.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 311,
+      "old": "[113]\nPreviously, whatever food and water we received from the royal court,\nnow that food and water goes only to the monkey ¹. Brother Rādha,\nlet us return to the forest, for King Dhanañjaya no longer honors us.\n\n¹ Paraphrased from the Pali word sākhamiga, which translates as a beast that stays on tree branches.",
+      "new": "[113]\nPreviously, whatever food and water I received from the royal court,\nnow that food and water goes only to the monkey ¹. Brother Rādha,\nlet me return to the forest, for King Dhanañjaya no longer honors me.\n\n¹ Paraphrased from the Pali word sākhamiga, which translates as a beast that stays on tree branches.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 312,
+      "old": "[115]\nBrother Rādha, you are indeed a wise person who knows future benefits.\nHow shall we see the wicked monkey expelled from the royal family?",
+      "new": "[115]\nBrother Rādha, you are indeed a wise person who knows future benefits.\nHow shall I see the wicked monkey expelled from the royal family?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 323,
+      "old": "[166]\nEnough of mangoes, rose apples, and jackfruits\nfor which one must cross to the other side of the ocean to eat. Our cluster figs are better.",
+      "new": "[166]\nEnough of mangoes, rose apples, and jackfruits\nfor which one must cross to the other side of the ocean to eat. my cluster figs are better.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 326,
+      "old": "[182]\nMinister Nārada, pleasant places\nthat bring success exist; groves of trees that delight the heart also exist;\nyet the well-spoken words of Kappa the ascetic\nbring us delight and joy.",
+      "new": "[182]\nMinister Nārada, pleasant places\nthat bring success exist; groves of trees that delight the heart also exist;\nyet the well-spoken words of Kappa the ascetic\nbring me delight and joy.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 338,
+      "old": "[42]\nStrength does not accomplish every deed,\nfor a foolish person possesses strength to kill others and himself.\nElephant king, I will bring ruin upon you,\nwho killed our feeble little young ones.\n\n¹ The word glory refers to retinue. (Khu.Jā.A. 4/39/389)\n² Elephant king in this context in a later life was Devadatta. (Khu.Jā.A. 4/43/392)",
+      "new": "[42]\nStrength does not accomplish every deed,\nfor a foolish person possesses strength to kill others and himself.\nElephant king, I will bring ruin upon you,\nwho killed my feeble little young ones.\n\n¹ The word glory refers to retinue. (Khu.Jā.A. 4/39/389)\n² Elephant king in this context in a later life was Devadatta. (Khu.Jā.A. 4/43/392)",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 342,
+      "old": "[60]\nYou who have beautiful fangs, did you say:\nThe tiger named Subāhu is no better than us\nin complexion, figure, birth, bodily strength,\nand the power of diligence?",
+      "new": "[60]\nYou who have beautiful fangs, did you say:\nThe tiger named Subāhu is no better than me\nin complexion, figure, birth, bodily strength,\nand the power of diligence?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 343,
+      "old": "[61]\nSubāhu, did you say that\nthe lion with fine fangs is not superior to us\nin complexion, figure, birth, bodily strength,\nand the power of diligence?",
+      "new": "[61]\nSubāhu, did you say that\nthe lion with fine fangs is not superior to me\nin complexion, figure, birth, bodily strength,\nand the power of diligence?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 348,
+      "old": "[90]\nWhoever deceived us into seizing a cobra with the words, “This is a young sālikā bird,”\nthis person, repeatedly teaching only what was evil, was bitten to death by that snake.",
+      "new": "[90]\nWhoever deceived me into seizing a cobra with the words, “This is a young sālikā bird,”\nthis person, repeatedly teaching only what was evil, was bitten to death by that snake.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 351,
+      "old": "[108]\nNow this very banyan tree causes us to be terrified.\nBecause of not obeying the words of the royal swan,\nwhich were words as momentous as Mount Sineru, the king of mountains,\ngreat danger has therefore arrived for us.",
+      "new": "[108]\nNow this very banyan tree causes me to be terrified.\nBecause of not obeying the words of the royal swan,\nwhich were words as momentous as Mount Sineru, the king of mountains,\ngreat danger has therefore arrived for me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 352,
+      "old": "[113]\nWhatever people harbor enmity, thinking, He abused us, he killed us, he defeated us, and he stole our possessions, the enmity of those people is never stilled.",
+      "new": "[113]\nWhatever people harbor enmity, thinking, He abused me, he killed me, he defeated me, and he stole my possessions, the enmity of those people is never stilled.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 352,
+      "old": "[114]\nWhereas whatever people do not harbor enmity, thinking, He abused us, he killed us, he defeated us, and he stole our possessions, the enmity of those people is stilled.",
+      "new": "[114]\nWhereas whatever people do not harbor enmity, thinking, He abused me, he killed me, he defeated me, and he stole my possessions, the enmity of those people is stilled.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 354,
+      "old": "[124]\nThe fact that you roam about looking here and there back and forth like a donkey\nmakes us know that you killed the lady mouse at the well,\nand still desire to devour King Yava as well.",
+      "new": "[124]\nThe fact that you roam about looking here and there back and forth like a donkey\nmakes me know that you killed the lady mouse at the well,\nand still desire to devour King Yava as well.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 354,
+      "old": "[125]\nHey, you fool, you are still a very small boy, still an adolescent,\nstanding holding a long piece of wood; we will not grant life to you.",
+      "new": "[125]\nHey, you fool, you are still a very small boy, still an adolescent,\nstanding holding a long piece of wood; I will not grant life to you.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 354,
+      "old": "[126]\nWe, being plotted against for death by our son, escaped from death,\nnot because of residing in an airborne celestial mansion,\nnor because of the beloved son equal to our limbs,\nbut we escaped from death because of the verse composed for us by the teacher.",
+      "new": "[126]\nI, being plotted against for death by my son, escaped from death,\nnot because of residing in an airborne celestial mansion,\nnor because of the beloved son equal to my limbs,\nbut I escaped from death because of the verse composed for me by the teacher.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 356,
+      "old": "[132]\nThe fault of another is easy to see,\nbut one's own fault is hard to see.\nYou yourself have lost both husband and lover;\nyou are even more dejected than we are.",
+      "new": "[132]\nThe fault of another is easy to see,\nbut one's own fault is hard to see.\nYou yourself have lost both husband and lover;\nyou are even more dejected than I am.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 364,
+      "old": "[25]\nThis Mount Neru does not distinguish the bad, the good, or the middling,\nthat is, does not make them different.\nLet it not be so; let us leave this Mount Neru and go.",
+      "new": "[25]\nThis Mount Neru does not distinguish the bad, the good, or the middling,\nthat is, does not make them different.\nLet it not be so; let me leave this Mount Neru and go.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 365,
+      "old": "[32]\nOur strength is utterly exhausted, alas! Provisions, too, are gone.\nWe will surely die. Let it not be so; we will go right now.",
+      "new": "[32]\nmy strength is utterly exhausted, alas! Provisions, too, are gone.\nI will surely die. Let it not be so; I will go right now.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 373,
+      "old": "[73]\nFormerly, we were a king of four-footed deer,\nhandsome in appearance, named Nandiya, residing at the dwelling place of King Kosala.",
+      "new": "[73]\nFormerly, I was a king of four-footed deer,\nhandsome in appearance, named Nandiya, residing at the dwelling place of King Kosala.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 373,
+      "old": "[74]\nKing Kosala came to the Añjanā deer park;\nhe bent his bow and fitted an arrow in order to kill us.",
+      "new": "[74]\nKing Kosala came to the Añjanā deer park;\nhe bent his bow and fitted an arrow in order to kill me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 373,
+      "old": "[75]\nWe turned our flank toward that king who drew the bow;\nthen we escaped death, obtained happiness, and came to meet our parents.",
+      "new": "[75]\nI turned my flank toward that king who drew the bow;\nthen I escaped death, obtained happiness, and came to meet my parents.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 376,
+      "old": "[88]\nToday, our lady-mother changed to new food.\nThe ears of rice have food in full abundance.\nThe lady-mother also stands nearby.\nMany people also stand holding nooses.\nI do not want to eat at all.",
+      "new": "[88]\nToday, my lady-mother changed to new food.\nThe ears of rice have food in full abundance.\nThe lady-mother also stands nearby.\nMany people also stand holding nooses.\nI do not want to eat at all.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 385,
+      "old": "[135]\nWe were busy with government work;\nThus our claws and wing feathers grew long and untidy.\nAfter a long time, we finally got a barber\nWho plucked them entirely away today.",
+      "new": "[135]\nI was busy with government work;\nThus my claws and wing feathers grew long and untidy.\nAfter a long time, I finally got a barber\nWho plucked them entirely away today.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 386,
+      "old": "[139]\nYou alone are worthy of the gem\nand of the beautiful decoration of the beak feathers.\nNot seeing you is pleasing to us.\nWe beg to take our leave of you first.\n",
+      "new": "[139]\nYou alone are worthy of the gem\nand of the beautiful decoration of the beak feathers.\nNot seeing you is pleasing to me.\nI beg to take my leave of you first.\n",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 390,
+      "old": "[22]\nOur parents are old, dwelling in a mountain cleft;\nwhat will they do?\nI am caught in a snare, fallen into the power of the hunter Niliya.",
+      "new": "[22]\nmy parents are old, dwelling in a mountain cleft;\nwhat will they do?\nI am caught in a snare, fallen into the power of the hunter Niliya.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 391,
+      "old": "[23]\nHey, vulture, are you lamenting?\nWhy lament? We have never heard,\nnever seen a bird that can speak the language of human beings.",
+      "new": "[23]\nHey, vulture, are you lamenting?\nWhy lament? I have never heard,\nnever seen a bird that can speak the language of human beings.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 392,
+      "old": "[35]\nToday we rejoice because we see our husband with a radiant face,\nlike a khattiya king rejoicing because he has gained a royal domain.",
+      "new": "[35]\nToday I rejoice because I see my husband with a radiant face,\nlike a khattiya king rejoicing because he has gained a royal domain.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 393,
+      "old": "[39]\nThe sword of the Dasaṇṇa realm is sharp, drinking the blood of those it touches.\nThis man was able to swallow it in the midst of the gathering.\nIs there any other deed more difficult to do than that?\nWe have asked; tell that deed.",
+      "new": "[39]\nThe sword of the Dasaṇṇa realm is sharp, drinking the blood of those it touches.\nThis man was able to swallow it in the midst of the gathering.\nIs there any other deed more difficult to do than that?\nI have asked; tell that deed.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 394,
+      "old": "[41]\nAyura the wise, skilled in the Dhamma, has resolved the meaning of the problem.\nNow we will ask you, Pukkusa the wise.\nIs there any other matter more difficult to do than that?\nHaving been asked by us, may you tell that matter.",
+      "new": "[41]\nAyura the wise, skilled in the Dhamma, has resolved the meaning of the problem.\nNow I will ask you, Pukkusa the wise.\nIs there any other matter more difficult to do than that?\nHaving been asked by me, may you tell that matter.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 394,
+      "old": "[43]\nPukkusa the wise, skilled in the Dhamma, has resolved the meaning of the problem.\nNow we will ask you, Senaka the wise.\nIs there any other matter more difficult to do than that?\nHaving been asked by us, may you tell that matter.",
+      "new": "[43]\nPukkusa the wise, skilled in the Dhamma, has resolved the meaning of the problem.\nNow I will ask you, Senaka the wise.\nIs there any other matter more difficult to do than that?\nHaving been asked by me, may you tell that matter.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 399,
+      "old": "[69]\nLord Baka Brahmā, whichever lifespan you consider long,\nin truth that lifespan is short, not long at all.\nWe, the Tathāgata, know clearly\nof your lifespan of 100,000 nirabbudas.",
+      "new": "[69]\nLord Baka Brahmā, whichever lifespan you consider long,\nin truth that lifespan is short, not long at all.\nI, the Tathāgata, know clearly\nof your lifespan of 100,000 nirabbudas.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 399,
+      "old": "[70]\nBlessed One, you say,\n\"We, the Tathāgata, are one who sees without end,\nhaving completely escaped birth, aging, and sorrow.\"\nWhat were my former observance and virtue like?\nMay you please speak and explain the observance and virtue\nthat I should know to me.",
+      "new": "[70]\nBlessed One, you say,\n\"I, the Tathāgata, are one who sees without end,\nhaving completely escaped birth, aging, and sorrow.\"\nWhat were my former observance and virtue like?\nMay you please speak and explain the observance and virtue\nthat I should know to me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 399,
+      "old": "[71]\nYou helped many humans who were thirsty\nand scorched by the heat to drink water.\nThat was your former observance and virtue.\nWe, the Tathāgata, remember it as if sleeping and then waking up.¹\n\n¹ \"As if sleeping and then waking up\" means remembering a dream (Khuddakanikāya Jātaka Aṭṭhakathā 5/71/154).",
+      "new": "[71]\nYou helped many humans who were thirsty\nand scorched by the heat to drink water.\nThat was your former observance and virtue.\nI, the Tathāgata, remember it as if sleeping and then waking up.¹\n\n¹ \"As if sleeping and then waking up\" means remembering a dream (Khuddakanikāya Jātaka Aṭṭhakathā 5/71/154).",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 412,
+      "old": "[141]\nThat is right; when they are awake, you are asleep; when they are asleep, you are awake.\nYou have understood this problem correctly, and so have answered us correctly.",
+      "new": "[141]\nThat is right; when they are awake, you are asleep; when they are asleep, you are awake.\nYou have understood this problem correctly, and so have answered me correctly.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 415,
+      "old": "[160]\nYou have realized, indeed, that according to your killing our father,\nyou covered him with branches, continuously suspecting that danger would come to yourself.",
+      "new": "[160]\nYou have realized, indeed, that according to your killing my father,\nyou covered him with branches, continuously suspecting that danger would come to yourself.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 418,
+      "old": "[6]\nWe are still alive, not yet dead.\nWe have come here specifically for your benefit.\nWhatever daughter-in-law beats and drives you away and then gives birth to a child,\nwe will reduce her together with her child to mere ashes.",
+      "new": "[6]\nI am still alive, not yet dead.\nI have come here specifically for your benefit.\nWhatever daughter-in-law beats and drives you away and then gives birth to a child,\nI will reduce her together with her child to mere ashes.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 419,
+      "old": "[11]\nWho indeed will destroy the second eye\nof the elephant trainer named Bandhura who has no virtue?\nWho indeed will help our young ones, our nest, and ourselves to be safe?",
+      "new": "[11]\nWho indeed will destroy the second eye\nof the elephant trainer named Bandhura who has no virtue?\nWho indeed will help my young ones, my nest, and myself to be safe?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 419,
+      "old": "[13]\nHaving been freed from the royal palace and gone from this place,\nmaking oneself delighted, we shall surely live along the trees and branches.",
+      "new": "[13]\nHaving been freed from the royal palace and gone from this place,\nmaking oneself delighted, I shall surely live along the trees and branches.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 419,
+      "old": "[14]\nHaving been freed from the royal palace and gone from this place,\nwalking at the head of the herd, we shall surely drink excellent water.",
+      "new": "[14]\nHaving been freed from the royal palace and gone from this place,\nwalking at the head of the herd, I shall surely drink excellent water.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 419,
+      "old": "[15]\nA hunter named Bharata, an inhabitant of the Bāhika country, has brought us,\nwho were infatuated with sensual pleasures, lustful and obsessed with those sensual pleasures.\nMay prosperity be unto you.",
+      "new": "[15]\nA hunter named Bharata, an inhabitant of the Bāhika country, has brought me,\nwho were infatuated with sensual pleasures, lustful and obsessed with those sensual pleasures.\nMay prosperity be unto you.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 419,
+      "old": "[16]\nThe kinnarī spoke to us on the sharp mountain peak in the dark time\nwith sweet words: Please watch your step,\ndo not stumble and hit the edge of a rock.",
+      "new": "[16]\nThe kinnarī spoke to me on the sharp mountain peak in the dark time\nwith sweet words: Please watch your step,\ndo not stumble and hit the edge of a rock.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 419,
+      "old": "[17]\nWe have seen Nibbāna, the end of birth;\nwe will undoubtedly not lie in a womb again.\nThis birth is the last birth; lying in a womb is also the final time.",
+      "new": "[17]\nI have seen Nibbāna, the end of birth;\nI will undoubtedly not lie in a womb again.\nThis birth is the last birth; lying in a womb is also the final time.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 431,
+      "old": "[93]\nYou little goat, seeing you flying, the herd of deer fled.\nYou have brought ruin to our food.",
+      "new": "[93]\nYou little goat, seeing you flying, the herd of deer fled.\nYou have brought ruin to my food.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 434,
+      "old": "[12]\nThose people who harbor such enmity as: This person reviled us,\nkilled us, conquered us, and stole our belongings,\nthe enmity of those people is not appeased.",
+      "new": "[12]\nThose people who harbor such enmity as: This person reviled me,\nkilled me, conquered me, and stole my belongings,\nthe enmity of those people is not appeased.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 434,
+      "old": "[13]\nHowever, those people who do not harbor such enmity as: This person reviled us,\nkilled us, conquered us, and stole our belongings,\nthe enmity of those people is appeased.",
+      "new": "[13]\nHowever, those people who do not harbor such enmity as: This person reviled me,\nkilled me, conquered me, and stole my belongings,\nthe enmity of those people is appeased.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 436,
+      "old": "[21]\nDear parrot with a red beak,\nyou should travel on, do not die just yet.\nWhy do you stay drooping on a dry tree stump?\nO parrot with a green color like a forest tract in the spring season,\ntell us, for what reason do you not abandon the dry tree?",
+      "new": "[21]\nDear parrot with a red beak,\nyou should travel on, do not die just yet.\nWhy do you stay drooping on a dry tree stump?\nO parrot with a green color like a forest tract in the spring season,\ntell me, for what reason do you not abandon the dry tree?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 442,
+      "old": "[56]\nWhichever daughter-in-law was satisfied, adorned with garlands of flowers,\nanointed with the fragrant sandalwood that we brought,\nthat daughter-in-law is driving us out of the house; danger has arisen from what was a refuge.",
+      "new": "[56]\nWhichever daughter-in-law was satisfied, adorned with garlands of flowers,\nanointed with the fragrant sandalwood that I brought,\nthat daughter-in-law is driving me out of the house; danger has arisen from what was a refuge.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 442,
+      "old": "[57]\nWhichever son was born and was the cause for our joy\nand for whom we wished prosperity,\nthat son is driving us out of the house; danger has arisen from what was a refuge.",
+      "new": "[57]\nWhichever son was born and was the cause for my joy\nand for whom I wished prosperity,\nthat son is driving me out of the house; danger has arisen from what was a refuge.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "[63]\nEven though we are mendicants carrying an alms bowl to make a living, such a living is indeed better than seeking unrighteously.",
+      "new": "[63]\nEven though I am mendicants carrying an alms bowl to make a living, such a living is indeed better than seeking unrighteously.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "[64]\nEven though we are mendicants carrying an alms bowl to make a living, not harming others in the world, such a living is indeed better than ruling a kingdom.",
+      "new": "[64]\nEven though I am mendicants carrying an alms bowl to make a living, not harming others in the world, such a living is indeed better than ruling a kingdom.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 443,
+      "old": "[67]\nAction done through greed caused by sensual pleasure is bitter action. We will seek the root of that action; we will cut off lust together with the fetters.",
+      "new": "[67]\nAction done through greed caused by sensual pleasure is bitter action. I will seek the root of that action; I will cut off lust together with the fetters.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 445,
+      "old": "[74]\nEven though we also eat meat, fruit, and rice seasoned with salt and milk,\nwe eat food of exquisite taste among human beings,\nlike a courageous person who has victory in battle,\nwhy is our complexion not like yours, O cakravāka bird?",
+      "new": "[74]\nEven though I also eat meat, fruit, and rice seasoned with salt and milk,\nI eat food of exquisite taste among human beings,\nlike a courageous person who has victory in battle,\nwhy is my complexion not like yours, O cakravāka bird?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 451,
+      "old": "[108]\nLook here, dear Subāhu, why indeed have you returned so hastily with the young man?\nDo you have an important matter here?\nHaving asked, tell us about that matter.",
+      "new": "[108]\nLook here, dear Subāhu, why indeed have you returned so hastily with the young man?\nDo you have an important matter here?\nHaving asked, tell me about that matter.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 466,
+      "old": "[71]\nVenerable Maṇḍavya, today I spoke words that should not have been spoken.\nFor the sake of our child, may you please forgive those words that I spoke.\nThere is nothing else in this world that surpasses love for a child.\nMay our child Yaññadatta survive!",
+      "new": "[71]\nVenerable Maṇḍavya, today I spoke words that should not have been spoken.\nFor the sake of my child, may you please forgive those words that I spoke.\nThere is nothing else in this world that surpasses love for a child.\nMay my child Yaññadatta survive!",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 466,
+      "old": "[72]\nMay it please Your Majesty, King Nigrodha, how do you understand it,\naccording to what General Sākha said: We do not know him at all,\nwho this person is, or whose spy he is?",
+      "new": "[72]\nMay it please Your Majesty, King Nigrodha, how do you understand it,\naccording to what General Sākha said: I do not know him at all,\nwho this person is, or whose spy he is?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 471,
+      "old": "[103]\nThe Dhamma indeed protects one who practices the Dhamma,\nlike a large umbrella in the rainy season.\nOur young Dhammapāla, protected by the Dhamma, still lives happily.\nThe bones you brought are someone else's bones.",
+      "new": "[103]\nThe Dhamma indeed protects one who practices the Dhamma,\nlike a large umbrella in the rainy season.\nmy young Dhammapāla, protected by the Dhamma, still lives happily.\nThe bones you brought are someone else's bones.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 484,
+      "old": "[173]\nWhatever status a human or non-human should not obtain,\nnamely: \"May our child who has been born not die at all,\"\nfrom where could that status,\nbeing an unobtainable thing, be obtained?",
+      "new": "[173]\nWhatever status a human or non-human should not obtain,\nnamely: \"May my child who has been born not die at all,\"\nfrom where could that status,\nbeing an unobtainable thing, be obtained?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 489,
+      "old": "[18]\nWe know that this time is the first meeting.\nBefore this we did not know you.\nWe have asked, so tell us this matter:\nWhen or where did we meet?",
+      "new": "[18]\nI know that this time is the first meeting.\nBefore this I did not know you.\nI have asked, so tell me this matter:\nWhen or where did I meet?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 491,
+      "old": "[33]\nAnd when Adhammadevaputta had heard these words, he fell headlong with his feet pointing upward, lamenting: We wished to fight, but have not yet fought. Adhammadevaputta was destroyed by just this much.",
+      "new": "[33]\nAnd when Adhammadevaputta had heard these words, he fell headlong with his feet pointing upward, lamenting: I wished to fight, but have not yet fought. Adhammadevaputta was destroyed by just this much.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 514,
+      "old": "[50]\nA person burns with regret, not having obtained wealth that he did not accumulate.\nHe burns with regret afterward thus:\nWe did not seek wealth beforehand.",
+      "new": "[50]\nA person burns with regret, not having obtained wealth that he did not accumulate.\nHe burns with regret afterward thus:\nI did not seek wealth beforehand.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 514,
+      "old": "[51]\nA person burns with regret afterward thus:\nBecause we did not study arts that existed beforehand and could have been studied,\na person without an art makes a living with difficulty.",
+      "new": "[51]\nA person burns with regret afterward thus:\nBecause I did not study arts that existed beforehand and could have been studied,\na person without an art makes a living with difficulty.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 514,
+      "old": "[52]\nA person burns with regret afterward thus:\nIn the past we were deceitful, slanderous,\nfickle, fierce, and rude.",
+      "new": "[52]\nA person burns with regret afterward thus:\nIn the past I was deceitful, slanderous,\nfickle, fierce, and rude.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 515,
+      "old": "[55]\nA person later feels remorse thus:\nWhen food and water were abundantly present,\nstill we did not give gifts before.",
+      "new": "[55]\nA person later feels remorse thus:\nWhen food and water were abundantly present,\nstill I did not give gifts before.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 515,
+      "old": "[56]\nA person later feels remorse thus:\nFather and mother, aged, elderly, and past their youth,\nwe were able to support, yet did not support them at all.",
+      "new": "[56]\nA person later feels remorse thus:\nFather and mother, aged, elderly, and past their youth,\nI was able to support, yet did not support them at all.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 515,
+      "old": "[57]\nA person later feels remorse thus:\nThe father who was a teacher instructing constantly,\nwho brought every desired taste to nourish us,\nwe held in contempt.",
+      "new": "[57]\nA person later feels remorse thus:\nThe father who was a teacher instructing constantly,\nwho brought every desired taste to nourish me,\nI held in contempt.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 515,
+      "old": "[58]\nA person later feels remorse thus:\nAscetics and brahmins who possess virtue, who are learned,\nwe never associated with before.",
+      "new": "[58]\nA person later feels remorse thus:\nAscetics and brahmins who possess virtue, who are learned,\nI never associated with before.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 515,
+      "old": "[59]\nA person later feels remorse thus:\nAusterity that is practiced, true persons whom people have approached and associated with, are good,\nyet we did not practice austerity and associate with true persons before.",
+      "new": "[59]\nA person later feels remorse thus:\nAusterity that is practiced, true persons whom people have approached and associated with, are good,\nyet I did not practice austerity and associate with true persons before.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 524,
+      "old": "[118]\nWhat, indeed, do you say is a fishhook?\nWhat, indeed, do you say is a blood-stained hook?\nWhat, indeed, do you say has been pulled out?\nHaving been asked by us, please tell that meaning.",
+      "new": "[118]\nWhat, indeed, do you say is a fishhook?\nWhat, indeed, do you say is a blood-stained hook?\nWhat, indeed, do you say has been pulled out?\nHaving been asked by me, please tell that meaning.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 529,
+      "old": "[5]\nA son of an outcaste properly gave the mantra to me\nand told the reason that would cause the mantra to deteriorate, saying:\nIf someone comes and asks about our name and clan, do not conceal it.\nIf you conceal the truth, the mantra will deteriorate.",
+      "new": "[5]\nA son of an outcaste properly gave the mantra to me\nand told the reason that would cause the mantra to deteriorate, saying:\nIf someone comes and asks about my name and clan, do not conceal it.\nIf you conceal the truth, the mantra will deteriorate.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 533,
+      "old": "[30]\nConstantly receiving honor and worship,\nI might live in your royal dwelling.\nYet at times you may become intoxicated\nand might say: Roast the king of swans for us.",
+      "new": "[30]\nConstantly receiving honor and worship,\nI might live in your royal dwelling.\nYet at times you may become intoxicated\nand might say: Roast the king of swans for me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 538,
+      "old": "[61]\nFurthermore, if a wise person should know their own unbearable suffering, reflecting:\nThese worldly dhammas have not arisen so as to prevent happiness from reaching only us,\nthey should focus only on truth, moral shame, and moral dread,\nenduring severe suffering all alone.",
+      "new": "[61]\nFurthermore, if a wise person should know their own unbearable suffering, reflecting:\nThese worldly dhammas have not arisen so as to prevent happiness from reaching only me,\nthey should focus only on truth, moral shame, and moral dread,\nenduring severe suffering all alone.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 540,
+      "old": "[74]\nKing Kāliṅga, having heard those words,\nreflected upon the speech of the chaplain who made the prediction,\nand then drove the royal elephant forward with the thought:\nWe shall know whether what this brahmin says is true or not.",
+      "new": "[74]\nKing Kāliṅga, having heard those words,\nreflected upon the speech of the chaplain who made the prediction,\nand then drove the royal elephant forward with the thought:\nI shall know whether what this brahmin says is true or not.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 549,
+      "old": "[124]\nHey, king of ruru deer, do you censure the herd of deer\nor the flock of birds, or do you censure the group of humans?\nFor great danger will come upon us\nbecause of hearing you speak the language of humans.",
+      "new": "[124]\nHey, king of ruru deer, do you censure the herd of deer\nor the flock of birds, or do you censure the group of humans?\nFor great danger will come upon me\nbecause of hearing you speak the language of humans.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 550,
+      "old": "[133]\nLet our country not exist, and let our kingdom perish;\nas for me, having granted a boon to the king of deer, I will never speak falsehood.\n",
+      "new": "[133]\nLet my country not exist, and let my kingdom perish;\nas for me, having granted a boon to the king of deer, I will never speak falsehood.\n",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 551,
+      "old": "[134]\nBeing a human, one must keep hoping continuously; a wise person should not be discouraged.\nWe see ourselves as an example:\nwhatever we desired, we obtained it just like that.",
+      "new": "[134]\nBeing a human, one must keep hoping continuously; a wise person should not be discouraged.\nI see myself as an example:\nwhatever I desired, I obtained it just like that.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 551,
+      "old": "[135]\nBeing a human, one must keep hoping continuously; a wise person should not be discouraged.\nWe see ourselves as an example:\nhaving been helped by him to come up from the water onto dry land.",
+      "new": "[135]\nBeing a human, one must keep hoping continuously; a wise person should not be discouraged.\nI see myself as an example:\nhaving been helped by him to come up from the water onto dry land.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 551,
+      "old": "[136]\nBeing a human, one must keep striving continuously; a wise person should not be discouraged.\nWe see ourselves as an example:\nwhatever we desired, we obtained it just like that.",
+      "new": "[136]\nBeing a human, one must keep striving continuously; a wise person should not be discouraged.\nI see myself as an example:\nwhatever I desired, I obtained it just like that.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 551,
+      "old": "[137]\nBeing a human, one must keep striving continuously; a wise person should not be discouraged.\nWe see ourselves as an example:\nhaving been helped by him to come up from the water onto dry land.",
+      "new": "[137]\nBeing a human, one must keep striving continuously; a wise person should not be discouraged.\nI see myself as an example:\nhaving been helped by him to come up from the water onto dry land.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 558,
+      "old": "[20]\nI wither away like grass left on a scorching rock,\nlike a forest cut at the roots, and am as emaciated as a dried-up river.\nThis is our suffering, because of grieving for Lady Candā who is grieving,\nnot because of any other grief.",
+      "new": "[20]\nI wither away like grass left on a scorching rock,\nlike a forest cut at the roots, and am as emaciated as a dried-up river.\nThis is my suffering, because of grieving for Lady Candā who is grieving,\nnot because of any other grief.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 559,
+      "old": "[27]\nDear Candā, whose eyes are like night-blooming flowers in the forest,\ndo not weep and grieve.\nYou shall be our queen, revered by women in the royal family.",
+      "new": "[27]\nDear Candā, whose eyes are like night-blooming flowers in the forest,\ndo not weep and grieve.\nYou shall be my queen, revered by women in the royal family.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 559,
+      "old": "[30]\nThose mountains, clefts, and mountain caverns still remain as before.\nDear kinnara, not seeing you in those mountains, what shall I do?\nIn whichever mountains we delighted together,\ndear kinnara, not seeing you in those mountains, what shall I do?",
+      "new": "[30]\nThose mountains, clefts, and mountain caverns still remain as before.\nDear kinnara, not seeing you in those mountains, what shall I do?\nIn whichever mountains I delighted together,\ndear kinnara, not seeing you in those mountains, what shall I do?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 563,
+      "old": "[55]\nOsprey, we will do what is beneficial for you.\nWe have come in order to kill your host of enemies.\nNormally, how could a wise man who possesses ability, knowing it,\nnot endeavor to protect a friend equal to himself?",
+      "new": "[55]\nOsprey, I will do what is beneficial for you.\nI have come in order to kill your host of enemies.\nNormally, how could a wise man who possesses ability, knowing it,\nnot endeavor to protect a friend equal to himself?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 591,
+      "old": "[227]\nEven though those brahmins are like doctors, they are called brahmins. May it please Your Majesty, I have reported those brahmins who are like doctors to You. Shall we invite such brahmins, Your Majesty?",
+      "new": "[227]\nEven though those brahmins are like doctors, they are called brahmins. May it please Your Majesty, I have reported those brahmins who are like doctors to You. Shall I invite such brahmins, Your Majesty?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 591,
+      "old": "[231]\nEven though those brahmins are like servants, they are called brahmins. May it please Your Majesty, I have reported those brahmins who are like servants to You. Shall we invite such brahmins, Your Majesty?",
+      "new": "[231]\nEven though those brahmins are like servants, they are called brahmins. May it please Your Majesty, I have reported those brahmins who are like servants to You. Shall I invite such brahmins, Your Majesty?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 592,
+      "old": "[235]\nEven though those brahmins are like oppressors,\npeople still call them brahmins. Your Majesty,\nI have described those brahmins who are like oppressors\nto you. Shall we invite such brahmins, Sire?\n",
+      "new": "[235]\nEven though those brahmins are like oppressors,\npeople still call them brahmins. Your Majesty,\nI have described those brahmins who are like oppressors\nto you. Shall I invite such brahmins, Sire?\n",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 593,
+      "old": "[244]\nEven though those brahmins are like merchants, they are also called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like merchants. Shall we invite such brahmins, Your Majesty?",
+      "new": "[244]\nEven though those brahmins are like merchants, they are also called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like merchants. Shall I invite such brahmins, Your Majesty?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 593,
+      "old": "[248]\nEven though those brahmins are like merchant-householders, they are also called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like merchant-householders. Shall we invite such brahmins, Your Majesty?",
+      "new": "[248]\nEven though those brahmins are like merchant-householders, they are also called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like merchant-householders. Shall I invite such brahmins, Your Majesty?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 595,
+      "old": "[256]\nEven though those brahmins are like cowherds and robbers who pillage and kill villagers, they are called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like cowherds and robbers who pillage and kill villagers. Shall we invite such brahmins, Sire?",
+      "new": "[256]\nEven though those brahmins are like cowherds and robbers who pillage and kill villagers, they are called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like cowherds and robbers who pillage and kill villagers. Shall I invite such brahmins, Sire?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 595,
+      "old": "[260]\nEven though those brahmins are like hunters, they are called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like hunters. Shall we invite such brahmins, Sire?",
+      "new": "[260]\nEven though those brahmins are like hunters, they are called brahmins. May it please Your Majesty, I have spoken to you of those brahmins who are like hunters. Shall I invite such brahmins, Sire?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 596,
+      "old": "[266]\nwho abstain from sexual intercourse, who are worthy to consume our food.\nWe will give an offering in a field where what we give brings great fruit.",
+      "new": "[266]\nwho abstain from sexual intercourse, who are worthy to consume my food.\nI will give an offering in a field where what I give brings great fruit.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 596,
+      "old": "[268]\nThose brahmins consume one meal\nand do not drink intoxicants. Your Majesty,\nI have described those brahmins to you.\nShall we invite such brahmins, Your Majesty?",
+      "new": "[268]\nThose brahmins consume one meal\nand do not drink intoxicants. Your Majesty,\nI have described those brahmins to you.\nShall I invite such brahmins, Your Majesty?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 597,
+      "old": "[273]\nThe brahmin is our teacher,\none who exerts himself in matters great and small,\nan instructor, and one worthy of being invited;\ntherefore, we ought to give food to him.",
+      "new": "[273]\nThe brahmin is my teacher,\none who exerts himself in matters great and small,\nan instructor, and one worthy of being invited;\ntherefore, I ought to give food to him.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 605,
+      "old": "[24]\nEvery deed that a mortal has performed well bears fruit;\neven if the fruit of a deed is small, it is never futile.\nWe see a being born with great power,\nwho has arisen from the fruit of merit because of his own deed.",
+      "new": "[24]\nEvery deed that a mortal has performed well bears fruit;\neven if the fruit of a deed is small, it is never futile.\nI see a being born with great power,\nwho has arisen from the fruit of merit because of his own deed.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 605,
+      "old": "[25]\nEvery deed that a mortal has performed well bears fruit;\neven if the fruit of a deed is small, it is never futile.\nHas even the venerable Citta the Wise attained his wish and fulfilled his desire,\njust as we have?",
+      "new": "[25]\nEvery deed that a mortal has performed well bears fruit;\neven if the fruit of a deed is small, it is never futile.\nHas even the venerable Citta the Wise attained his wish and fulfilled his desire,\njust as I have?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 606,
+      "old": "[30]\nLet the attendants bring drums, clay drums, and conches,\nand harness the swift royal vehicle.\nToday we will go to the hermitage where we saw the sage sitting.",
+      "new": "[30]\nLet the attendants bring drums, clay drums, and conches,\nand harness the swift royal vehicle.\nToday I will go to the hermitage where I saw the sage sitting.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 613,
+      "old": "[69]\nDear charioteer, harness the vehicle.\nWhen harnessed, let us know.\nWe will go to the park, the lotus pond, and the forest tract.",
+      "new": "[69]\nDear charioteer, harness the vehicle.\nWhen harnessed, let me know.\nI will go to the park, the lotus pond, and the forest tract.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 616,
+      "old": "[83]\nTeacher Senaka, we ask you this matter:\nBetween these two types of people, namely, one who has wisdom but is devoid of fortune,\nor one who has status but is devoid of wisdom,\nwhom do the wise say is superior?",
+      "new": "[83]\nTeacher Senaka, I ask you this matter:\nBetween these two types of people, namely, one who has wisdom but is devoid of fortune,\nor one who has status but is devoid of wisdom,\nwhom do the wise say is superior?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 616,
+      "old": "[85]\nWe ask you in turn, my dear Wise Mahosadha,\none whose wisdom is not inferior, who sees the Dhamma completely: between these two types of people,\nnamely, a fool who has status, or a wise person who has few possessions,\nwhom do the wise say is superior?",
+      "new": "[85]\nI ask you in turn, my dear Wise Mahosadha,\none whose wisdom is not inferior, who sees the Dhamma completely: between these two types of people,\nnamely, a fool who has status, or a wise person who has few possessions,\nwhom do the wise say is superior?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 621,
+      "old": "[103]\nDear wise Mahosadha, seer of the Dhamma completely,\nwhatever problem we asked you, you answered that problem for us.\nBeing pleased with the answering of the problem, we give you 1,000 cattle,\nbulls, elephants, these 10 chariots yoked with thoroughbred horses,\nand 16 revenue villages.",
+      "new": "[103]\nDear wise Mahosadha, seer of the Dhamma completely,\nwhatever problem I asked you, you answered that problem for me.\nBeing pleased with the answering of the problem, I give you 1,000 cattle,\nbulls, elephants, these 10 chariots yoked with thoroughbred horses,\nand 16 revenue villages.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 628,
+      "old": "[149]\nThere is not even a fault of any kind among our ministers.\nMoreover, our enemies and non-friends are far away like a shadow to the south.",
+      "new": "[149]\nThere is not even a fault of any kind among my ministers.\nMoreover, my enemies and non-friends are far away like a shadow to the south.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 628,
+      "old": "[151]\nIndeed, we have a suitable queen who is obedient to advice, possesses lovely speech,\nis endowed with the fortune of sons, the fortune of beauty, and the fortune of glory,\nand remains under our authority according to our pleasure.",
+      "new": "[151]\nIndeed, I have a suitable queen who is obedient to advice, possesses lovely speech,\nis endowed with the fortune of sons, the fortune of beauty, and the fortune of glory,\nand remains under my authority according to my pleasure.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 630,
+      "old": "[165]\nPatikolamba, when you are drunk, you speak big words.\nWhen our mother went naked, did you then shrink from robbery?",
+      "new": "[165]\nPatikolamba, when you are drunk, you speak big words.\nWhen my mother went naked, did you then shrink from robbery?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 632,
+      "old": "[175]\nKill him! Bind him! Do not let him remain alive!\nWhile it was raving like this,\nwe reached this hermitage in safety.",
+      "new": "[175]\nKill him! Bind him! Do not let him remain alive!\nWhile it was raving like this,\nI reached this hermitage in safety.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 643,
+      "old": "[237]\nLady Sudhammā, what you say is truly astonishing,\nmaking me, who am already sorrowful, even more sorrowful;\nI told you, \"You must entreat our son,\"\nyet you make the prince even more determined.",
+      "new": "[237]\nLady Sudhammā, what you say is truly astonishing,\nmaking me, who am already sorrowful, even more sorrowful;\nI told you, \"You must entreat my son,\"\nyet you make the prince even more determined.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 645,
+      "old": "[249]\nWe shall release the nāga king righteously,\nwithout rashness, with 100 revenue-yielding villages,\n100 gold ingots, and 100 cattle.\nMay the serpent who has been released wander freely.\nMay the nāga king who desires merit be freed from his bonds.",
+      "new": "[249]\nI shall release the nāga king righteously,\nwithout rashness, with 100 revenue-yielding villages,\n100 gold ingots, and 100 cattle.\nMay the serpent who has been released wander freely.\nMay the nāga king who desires merit be freed from his bonds.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 646,
+      "old": "[250]\nHunter, we will give you 100 bars of gold,\ngem earrings of great value, and a four-cornered throne\nof auspicious color like the blue water lily.",
+      "new": "[250]\nHunter, I will give you 100 bars of gold,\ngem earrings of great value, and a four-cornered throne\nof auspicious color like the blue water lily.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 646,
+      "old": "[254]\nNāga king, indeed what they say is true,\nthat humans and non-humans becoming familiar with one another\nis something difficult to become familiar with.\nYet if you ask us regarding that matter,\nwe will go to visit your dwelling.",
+      "new": "[254]\nNāga king, indeed what they say is true,\nthat humans and non-humans becoming familiar with one another\nis something difficult to become familiar with.\nYet if you ask me regarding that matter,\nI will go to visit your dwelling.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 647,
+      "old": "[257]\nNāga King, it is indeed true what they say:\nthat humans and non-humans could be familiar with each other\nis a difficult thing to become familiar with.\nHowever, if you invite us about that matter,\nwe will visit your dwelling place.",
+      "new": "[257]\nNāga King, it is indeed true what they say:\nthat humans and non-humans could be familiar with each other\nis a difficult thing to become familiar with.\nHowever, if you invite me about that matter,\nI will visit your dwelling place.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 650,
+      "old": "[277]\nYou are endowed with divine power, possessing great majesty,\nfully supplied with all sensual pleasures.\nNāga king, we ask you this matter:\nIs there anything in the human world more excellent than this nāga realm?",
+      "new": "[277]\nYou are endowed with divine power, possessing great majesty,\nfully supplied with all sensual pleasures.\nNāga king, I ask you this matter:\nIs there anything in the human world more excellent than this nāga realm?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 652,
+      "old": "[288]\nWho could entice our son so that he would desire sensual pleasures?\nWhat is the stratagem in this matter?\nOr who knows a cause that would make that son of ours become involved in sensual pleasures?",
+      "new": "[288]\nWho could entice my son so that he would desire sensual pleasures?\nWhat is the stratagem in this matter?\nOr who knows a cause that would make that son of ours become involved in sensual pleasures?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 653,
+      "old": "[296]\nInvite her to come this way. Why is she singing so far away?\nLet her sing near our residence and near us.",
+      "new": "[296]\nInvite her to come this way. Why is she singing so far away?\nLet her sing near my residence and near me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 680,
+      "old": "[65]\nI am the king of Pañcāla named Jayaddisa, who came to hunt animals.\nPerhaps you may have heard of me before. We roam along the foot of the mountains and the line of the forest.\nToday, you should eat this barking deer meat and let me go.",
+      "new": "[65]\nI am the king of Pañcāla named Jayaddisa, who came to hunt animals.\nPerhaps you may have heard of me before. I roam along the foot of the mountains and the line of the forest.\nToday, you should eat this barking deer meat and let me go.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 683,
+      "old": "[84]\nHunter, we know that you eat human flesh. It is not that we do not know you dwell in the forest. We are the son of King Jayaddisa. Because of desiring to release our father, today you release our father and eat us.",
+      "new": "[84]\nHunter, I know that you eat human flesh. It is not that I do not know you dwell in the forest. I am the son of King Jayaddisa. Because of desiring to release my father, today you release my father and eat me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 684,
+      "old": "[86]\nIn this matter, we do not consider it to be anything so difficult.\nWhatever person willingly dies to liberate their father,\nor for the sake of their mother, that person, having gone to the next world,\nis one fully endowed with happiness and an excellent sense-object.",
+      "new": "[86]\nIn this matter, I do not consider it to be anything so difficult.\nWhatever person willingly dies to liberate their father,\nor for the sake of their mother, that person, having gone to the next world,\nis one fully endowed with happiness and an excellent sense-object.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 684,
+      "old": "[87]\nNow, we cannot recall in the least\ndoing evil of our own, whether openly or in secret.\nWe are one whose birth and death are determined.\nJust as there is no escaping death in this world,\nso it is in the next world.",
+      "new": "[87]\nNow, I cannot recall in the least\ndoing evil of my own, whether openly or in secret.\nI am one whose birth and death are determined.\nJust as there is no escaping death in this world,\nso it is in the next world.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 684,
+      "old": "[88]\nO powerful one, today you eat us now.\nPerform what should be done with this body, or for your sake we shall fall from the treetop.\nBeing pleased, you eat the portion of our flesh that pleases you.",
+      "new": "[88]\nO powerful one, today you eat me now.\nPerform what should be done with this body, or for your sake I shall fall from the treetop.\nBeing pleased, you eat the portion of my flesh that pleases you.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 684,
+      "old": "[90]\nThen, indeed, the wise prince gathered firewood,\nkindled a great fire, and then told the yakkha so that he would know:\nNow, a great fire has been kindled by us.",
+      "new": "[90]\nThen, indeed, the wise prince gathered firewood,\nkindled a great fire, and then told the yakkha so that he would know:\nNow, a great fire has been kindled by me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 691,
+      "old": "[126]\nIn truth, the pairs of tusks of my father and grandfather that are beautiful are numerous.\nShe knows this well, but that royal daughter has an angry nature,\nis a fool, desires to kill us, and therefore has harbored a grudge.",
+      "new": "[126]\nIn truth, the pairs of tusks of my father and grandfather that are beautiful are numerous.\nShe knows this well, but that royal daughter has an angry nature,\nis a fool, desires to kill me, and therefore has harbored a grudge.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 699,
+      "old": "[182]\nYour back has lumps and knots like a curled vine; your limbs are like a vine with black joints. We have never seen anything else like this.",
+      "new": "[182]\nYour back has lumps and knots like a curled vine; your limbs are like a vine with black joints. I have never seen anything else like this.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 711,
+      "old": "[277]\nJust as a great city built of iron, having no gates,\nwith buildings entirely built of iron,\nand surrounded by a dug moat, becomes apparent,\neven so does a person of secretive thoughts in this world become apparent to us.",
+      "new": "[277]\nJust as a great city built of iron, having no gates,\nwith buildings entirely built of iron,\nand surrounded by a dug moat, becomes apparent,\neven so does a person of secretive thoughts in this world become apparent to me.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 726,
+      "old": "[369]\nBrahmin, if this realm were to have a good king,\nit would be prosperous, blooming, and bright.\nThe flock of crows would also get to eat good lumps of rice offered as sacrifice,\nand would not eat animals like us at all.\n",
+      "new": "[369]\nBrahmin, if this realm were to have a good king,\nit would be prosperous, blooming, and bright.\nThe flock of crows would also get to eat good lumps of rice offered as sacrifice,\nand would not eat animals like me at all.\n",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 748,
+      "old": "[129]\nWe did not worship the fire, nor did we recite the mantras.\nWhat caused the fire worship to be ruined and lost?\nWho indeed consoled and ministered to our mind in the past?",
+      "new": "[129]\nI did not worship the fire, nor did I recite the mantras.\nWhat caused the fire worship to be ruined and lost?\nWho indeed consoled and ministered to my mind in the past?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 748,
+      "old": "[130]\nWhile we dwelt in the forest, who indeed came and seized away the quality of jhāna\nthat arose together with our power,\njust like seizing a ship filled with various kinds of gems in the midst of the high sea?",
+      "new": "[130]\nWhile I dwelt in the forest, who indeed came and seized away the quality of jhāna\nthat arose together with my power,\njust like seizing a ship filled with various kinds of gems in the midst of the high sea?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 748,
+      "old": "[132]\nOriginally, father Kassapa repeatedly taught these words to us:\nDear lad, women are comparable to the flowers of the nārīphala tree.\nYou should know those women.",
+      "new": "[132]\nOriginally, father Kassapa repeatedly taught these words to me:\nDear lad, women are comparable to the flowers of the nārīphala tree.\nYou should know those women.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 748,
+      "old": "[133]\nFather Kassapa seemed to have tender affection for us,\nand therefore repeatedly taught us thus: Lad, you should know women who have boils on their chests.\nYou should know those women.",
+      "new": "[133]\nFather Kassapa seemed to have tender affection for me,\nand therefore repeatedly taught me thus: Lad, you should know women who have boils on their chests.\nYou should know those women.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 748,
+      "old": "[134]\nWe did not follow the teaching of that venerable father.\nToday, we therefore languish alone in the forest devoid of humans.",
+      "new": "[134]\nI did not follow the teaching of that venerable father.\nToday, I therefore languish alone in the forest devoid of humans.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 748,
+      "old": "[135]\nHow truly contemptible is our life!\nWe shall act as we used to be,\nor else we shall die.",
+      "new": "[135]\nHow truly contemptible is my life!\nI shall act as I used to be,\nor else I shall die.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 759,
+      "old": "[195]\nWe make known to the townspeople, friends, ministers,\nand royal attendants:\nnow the hair on our head has turned gray;\nwe therefore take delight in going forth.",
+      "new": "[195]\nI make known to the townspeople, friends, ministers,\nand royal attendants:\nnow the hair on my head has turned gray;\nI therefore take delight in going forth.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 762,
+      "old": "[211]\nDear child, whoever made mother angry,\nthat person is a victor in the land; you cannot kill him at all.\nDear child, your royal father said to mother:\nWe will go like one free from longing.",
+      "new": "[211]\nDear child, whoever made mother angry,\nthat person is a victor in the land; you cannot kill him at all.\nDear child, your royal father said to mother:\nI will go like one free from longing.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 763,
+      "old": "[214]\nGet up, foster mother.\nYou should invite this prince to go and delight elsewhere.\nMay this prince not make an obstacle for us\nwhen we are desiring heaven.",
+      "new": "[214]\nGet up, foster mother.\nYou should invite this prince to go and delight elsewhere.\nMay this prince not make an obstacle for me\nwhen I am desiring heaven.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 763,
+      "old": "[215]\nWhat if we were to give this radiant gem?\nWhat is the use to us of this gem?\nWhen Sutasoma, the lord of men, has gone forth,\nwhat shall we do with that gem?",
+      "new": "[215]\nWhat if I were to give this radiant gem?\nWhat is the use to me of this gem?\nWhen Sutasoma, the lord of men, has gone forth,\nwhat shall I do with that gem?",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 763,
+      "old": "[217]\nWhether our lesser treasury is abundant,\nwhether our royal storehouse is full,\nor even though the earth has been conquered by us,\nyet we will abandon those things and go forth.",
+      "new": "[217]\nWhether my lesser treasury is abundant,\nwhether my royal storehouse is full,\nor even though the earth has been conquered by me,\nyet I will abandon those things and go forth.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 764,
+      "old": "[219]\nWe know that you have much wealth,\nKulavaḍḍhana, and you have honored us.\nHowever, we desire heaven;\nfor that reason, we shall go forth.",
+      "new": "[219]\nI know that you have much wealth,\nKulavaḍḍhana, and you have honored me.\nHowever, I desire heaven;\nfor that reason, I shall go forth.",
+      "defect": "A single speaker rendered as \"we\"",
+      "thai_evidence": "เรา in the verse, with no plural marker (ทั้งหลาย, ทั้งสอง, พวก, ทั้ง ๒ …) in the verse or its speaker line",
+      "basis": "Thai เรา is singular here; the draft rendered it \"we\""
+    },
+    {
+      "pdf_page": 269,
+      "old": "know us well",
+      "new": "know me well",
+      "defect": "A single speaker rendered as \"we\" or \"us\"",
+      "thai_evidence": "ท่านรู้จักเราดีมิใช่หรือ",
+      "basis": "the crow speaks as one person"
+    },
+    {
+      "pdf_page": 269,
+      "old": "We did not obey",
+      "new": "I did not obey",
+      "defect": "A single speaker rendered as \"we\" or \"us\"",
+      "thai_evidence": "เราไม่เชื่อฟังคำของท่าน",
+      "basis": "the same crow"
+    },
+    {
+      "pdf_page": 269,
+      "old": "we have become a crow",
+      "new": "I have become a crow",
+      "defect": "A single speaker rendered as \"we\" or \"us\"",
+      "thai_evidence": "เรากลายเป็นกาขนเกรียนไปแล้ว",
+      "basis": "the same crow"
+    },
+    {
+      "pdf_page": 532,
+      "old": "tell us about it",
+      "new": "tell me about it",
+      "defect": "A single speaker rendered as \"we\" or \"us\"",
+      "thai_evidence": "จงบอกมาให้เราทราบ",
+      "basis": "the king speaks as one person"
+    },
+    {
+      "pdf_page": 347,
+      "old": "\n6. Kumbhiyajātaka (366)\n",
+      "new": "\n6. Gumbiyajātaka (366)\n",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "๖. คุมพิยชาดก (๓๖๖)",
+      "basis": "Gumbiya, as on page 358"
+    },
+    {
+      "pdf_page": 347,
+      "old": "On the Yakkha Kumbhiya",
+      "new": "On the Yakkha Gumbiya",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "ว่าด้วยยักษ์คุมพิยะ",
+      "basis": "Gumbiya"
+    },
+    {
+      "pdf_page": 347,
+      "old": "The yakkha Kumbhiya,",
+      "new": "The yakkha Gumbiya,",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "ยักษ์คุมพิยะ",
+      "basis": "Gumbiya"
+    },
+    {
+      "pdf_page": 347,
+      "old": "the Kumbhiyajātaka, is finished",
+      "new": "the Gumbiyajātaka, is finished",
+      "defect": "A name spelt differently from the other pages",
+      "thai_evidence": "คุมพิยชาดก",
+      "basis": "Gumbiya"
+    },
+    {
+      "pdf_page": 655,
+      "old": "nipāta]\n523\n11. Mahāpalobhanajātaka (507)\n[305]\n[306]\n[307]\n[308]\n[309]\n[310]\n[311]\n[312]\n[313]\n[314]\nAs for the prince, having searched for and obtained a great quantity of roots and fruits in the forest, carrying them on a yoke around midday, he entered the hermitage.\nNow, as soon as the hermit saw the khattiya prince, he fled to the seashore, thinking, \"I will fly through the air.\" But he sank down into the great body of water.\nThe khattiya prince, seeing the hermit sinking in the great body of water, in order to help him, uttered these verses:\n\"You yourself were able to walk on the surface of the unbroken water by psychic power. Having engaged in association with a woman, you then sank down into the great body of water.\nNaturally, women are constantly changing, possess much deceit, agitate the celibate life, and sink down (into hell). A person, having clearly known that matter, should avoid them from afar.\nThose women speak sweet words, do not know contentment, are difficult to fill like a river, and sink down (into hell). A person, having clearly known that matter, should avoid them from afar.\nWhatever man those women associate with, whether out of desire or for wealth, they immediately burn that man up, just as a forest fire burns up its own ground.\"\nWeariness arose in the hermit because of hearing the words of the khattiya prince. That hermit regained the path that he had previously attained and flew back through the air.\nAs for the wise khattiya prince, seeing the hermit flying through the air, he was moved by a sense of urgency and inclined his mind toward going forth.\nThereafter, he went forth, faded out sensual lust, and attained the Brahmā world. Thus:\nThe eleventh, the Mahāpalobhanajātaka, ends.",
+      "new": "nipāta]\n523\n11. Mahāpalobhanajātaka (507)\n[305]\nAs for the prince, having searched for and obtained a great quantity of roots and fruits in the forest,\ncarrying them on a yoke around midday, he entered the hermitage.\n[306]\nNow, as soon as the hermit saw the khattiya prince, he fled to the seashore,\nthinking, \"I will fly through the air.\" But he sank down into the great body of water.\n[307]\nThe khattiya prince, seeing the hermit sinking in the great body of water,\nin order to help him, uttered these verses:\n[308]\nYou yourself were able to walk on the surface of the unbroken water by psychic power.\nHaving engaged in association with a woman, you then sank down into the great body of water.\n[309]\nNaturally, women are constantly changing, possess much deceit, agitate the celibate life,\nand sink down (into hell).\nA person, having clearly known that matter, should avoid them from afar.\n[310]\nThose women speak sweet words, do not know contentment,\nare difficult to fill like a river, and sink down (into hell).\nA person, having clearly known that matter, should avoid them from afar.\n[311]\nWhatever man those women associate with, whether out of desire or for wealth,\nthey immediately burn that man up, just as a forest fire burns up its own ground.\n[312]\nWeariness arose in the hermit because of hearing the words of the khattiya prince.\nThat hermit regained the path that he had previously attained and flew back through the air.\n[313]\nAs for the wise khattiya prince, seeing the hermit flying through the air,\nhe was moved by a sense of urgency and inclined his mind toward going forth.\n[314]\nThereafter, he went forth, faded out sensual lust, and attained the Brahmā world. Thus:\nThe eleventh, the Mahāpalobhanajātaka, ends.",
+      "defect": "Verse numbers gathered at the top of the page and the stanzas run together as prose",
+      "thai_evidence": "[๓๐๕]–[๓๑๔] each printed before its stanza (page image)",
+      "basis": "the text layer printed the verse numbers together before the verses; the page image has each number before its own stanza, so each is put back before its stanza and the stanza lines are kept as the Thai breaks them"
+    },
+    {
+      "pdf_page": 576,
+      "old": "Sutta Piṭaka Khuddakanikāya Jātaka\n[14. Pakiṇṇaka\n444\n[132]\n[133]\n[134]\n[135]\n[136]\n[137]\n[138]\nPeople went out of that village, wailed and wept, and then departed. For that reason, I observe the uposatha, thinking: May anger not trouble me any further.\nJackal, the flesh of dead animals exists in abundance in the charnel ground. That flesh is your pleasing food. Why do you restrain hunger and thirst and observe the uposatha?\nDelighting in carcasses, craving elephant flesh, I entered into the belly of a great elephant. Hot wind and intense sunlight scorched it, until that elephant’s anus dried and shrank.\nVenerable sir, I was emaciated, pale, and had no way out. Later, a great rain cloud suddenly poured down, moistening that elephant’s anus.\nVenerable sir, I was able to emerge from that elephant’s belly, like the moon freed from Rāhu’s mouth. For that reason, I observe the uposatha, thinking: May greed not trouble me any further.\nBear, formerly you wandered chewing termites at termite mounds. Why do you restrain hunger and thirst and observe the uposatha?\nDisdaining my own dwelling, I went to a village of the Malla country out of excessive craving. People went out of that village and beat me with bows and clubs.",
+      "new": "Sutta Piṭaka Khuddakanikāya Jātaka\n[14. Pakiṇṇaka\n444\n[132]\nPeople went out of that village, wailed and wept, and then departed.\nFor that reason, I observe the uposatha, thinking:\nMay anger not trouble me any further.\n[133]\nJackal, the flesh of dead animals exists in abundance in the charnel ground.\nThat flesh is your pleasing food.\nWhy do you restrain hunger and thirst and observe the uposatha?\n[134]\nDelighting in carcasses, craving elephant flesh,\nI entered into the belly of a great elephant.\nHot wind and intense sunlight scorched it,\nuntil that elephant’s anus dried and shrank.\n[135]\nVenerable sir, I was emaciated, pale, and had no way out.\nLater, a great rain cloud suddenly poured down,\nmoistening that elephant’s anus.\n[136]\nVenerable sir, I was able to emerge from that elephant’s belly,\nlike the moon freed from Rāhu’s mouth.\nFor that reason, I observe the uposatha, thinking:\nMay greed not trouble me any further.\n[137]\nBear, formerly you wandered chewing termites at termite mounds.\nWhy do you restrain hunger and thirst\nand observe the uposatha?\n[138]\nDisdaining my own dwelling, I went to a village of the Malla country out of excessive craving.\nPeople went out of that village and beat me with bows and clubs.",
+      "defect": "Verse numbers gathered at the top of the page and the stanzas run together as prose",
+      "thai_evidence": "[๑๓๒]–[๑๓๘] each printed before its stanza (page image)",
+      "basis": "the text layer printed the verse numbers together before the verses; the page image has each number before its own stanza, so each is put back before its stanza and the stanza lines are kept as the Thai breaks them"
+    },
+    {
+      "pdf_page": 797,
+      "old": "126/278, 258-259/577, 262/\n577, 265/578.",
+      "new": "126/278, 258-259/577, 262/577, 265/578.",
+      "defect": "A locator broken across two lines",
+      "thai_evidence": "๑๒๖/๒๗๘,๒๕๘-๒๕๙/๕๗๗,๒๖๒/ ๕๗๗,๒๖๕/๕๗๘.",
+      "basis": "262/577 is one locator; the draft cut it after the slash"
+    },
+    {
+      "pdf_page": 819,
+      "old": "Virtue and conduct 110 — 111/248",
+      "new": "Virtue and conduct 110-111/248",
+      "defect": "A locator range written with spaced dashes",
+      "thai_evidence": "ศีลและจรณะ ๑๑๐-๑๑๑/๒๔๘",
+      "basis": "the locator is 110-111/248 (range of volumes 110 to 111, page 248)"
+    },
+    {
+      "pdf_page": 790,
+      "old": "Puṇṇikā the female slave 116—117/146",
+      "new": "Puṇṇikā the female slave 116-117/146",
+      "defect": "A locator range written with an em dash",
+      "thai_evidence": "นางปุณณิกาทาสี ๑๑๖-๑๑๗/๑๔๖",
+      "basis": "the locator is 116-117/146"
+    }
+  ]
+}

@@ -1,0 +1,1237 @@
+{
+  "note": "Reviewed corrections to Volume 25 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer. Page 327 (recitation filter, empty draft) was written by hand from the Thai in drafts/page_0327.json; no API retry.",
+  "corrections": [
+    {
+      "pdf_page": 139,
+      "old": "Paṭhamani実現bānapaṭisaṁyuttasutta",
+      "new": "Paṭhamanibbānapaṭisaṁyuttasutta",
+      "defect": "Foreign characters inside a title",
+      "thai_evidence": "๑. ปฐมนิพพานปฏิสังยุตตสูตร",
+      "basis": "the title is Paṭhama + nibbāna + paṭisaṃyutta; the stray characters replace 'bb'."
+    },
+    {
+      "pdf_page": 849,
+      "old": "(1) accant शांति (absolute peace)",
+      "new": "(1) accantasanti (absolute peace)",
+      "defect": "Devanagari characters in a Pali term",
+      "thai_evidence": "(๑) อัจจันตสันติ (ความสงบอย่างสิ้นเชิง)",
+      "basis": "Thai spells the term อัจจันตสันติ; romanised as in earlier volumes (accantasanti)."
+    },
+    {
+      "pdf_page": 849,
+      "old": "(2) tadaṅgสันติ (peace",
+      "new": "(2) tadaṅgasanti (peace",
+      "defect": "Thai characters left in a Pali term",
+      "thai_evidence": "(๒) ตทังคสันติ",
+      "basis": "the draft left the Thai word สันติ untranslated."
+    },
+    {
+      "pdf_page": 849,
+      "old": "(3) sammutiสันติ (conventional",
+      "new": "(3) sammutisanti (conventional",
+      "defect": "Thai characters left in a Pali term",
+      "thai_evidence": "(๓) สมมติสันติ",
+      "basis": "the draft left the Thai word สันติ untranslated."
+    },
+    {
+      "pdf_page": 12,
+      "old": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n13\n14\n15\n",
+      "new": "",
+      "defect": "Page numbers listed at the start of a page that is not a contents page",
+      "thai_evidence": "[๘]",
+      "basis": "the Thai prints them after the titles they belong to; the text already holds them. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 29,
+      "old": "14\n26\n23\n42\n",
+      "new": "",
+      "defect": "Page numbers listed at the start of a page that is not a contents page",
+      "thai_evidence": "[๒๕]",
+      "basis": "the Thai prints them after the titles they belong to; the text already holds them. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 85,
+      "old": "sounds, smells, tastes, tangibles, and mind-objects",
+      "new": "sounds, odors, tastes, tangible objects, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ปฏิบัติของพระขีณาสพว่า ภิกษุควรละขาดรูป เสียง กลิ่น รส โผฏฐัพพะ และ",
+      "basis": "mental phenomena is the form chosen for the books; odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 92,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เสียง กลิ่น รส โผฏฐัพพะ ดู ขุ.ม. (แปล) ๒๙/๙๘/๓๐๑-๓๐๒) และเกิดจากทิฏฐิ",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 283,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "กลิ่น รส โผฏฐัพพะ ธัมมารมณ์ (ขุ.ธ.อ. ๗/๙๒)",
+      "basis": "odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 311,
+      "old": "tangibles, and mind-objects",
+      "new": "tangible objects, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "หมายถึงไม่มีความยึดถืออายตนะภายนอก ๖ (รูป เสียง กลิ่น รส โผฏฐัพพะ และ",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 324,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๑ กิเลสเครื่องประกอบอันเป็นของมนุษย์ หมายถึงอายุและกามคุณ ๕ (รูป เสียง กลิ่น รส โผฏฐัพพะ)",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 344,
+      "old": "odour), the gustatory object (taste), the tactile object",
+      "new": "odor), the gustatory object (taste), the tangible object",
+      "defect": "British spelling odour in an American-spelling book; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๑ อารมณ์ที่ได้รับรู้ แปลจากคำว่า มุตะ หมายถึงอารมณ์ ๓ คือ คันธารมณ์(กลิ่น) รสารมณ์(รส)",
+      "basis": "tangible object matches tangible objects; the book spells odor. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 357,
+      "old": "14",
+      "new": "18",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔] ข้าพเจ้าได้สดับมาอย่างนี้",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 371,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ที่ควรทำ๑เสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’ จึงเป็นอันว่า ท่าน",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 654,
+      "old": "smell base",
+      "new": "odor base",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "อารมณ์ที่ได้ทราบ หมายถึงคันธายตนะ (อายตนะคือกลิ่น) รสายตนะ (อายตนะคือรส) โผฏฐัพพายตนะ",
+      "basis": "odor base is the majority form. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 678,
+      "old": "nothing further for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 693,
+      "old": "mind-objects\nunder his control?\n[155]\n(Sātāgira Yakkha answered:)\nGotama is truly steadfast, having an impartial mind\ntoward all kinds of beings in the world,\nand he has truly brought thoughts regarding pleasant and unpleasant mind-objects\nunder his control.\n[156]\n(Hemavata Yakkha asked:)\nDoes Gotama truly not take what owners have not given?\nIs he truly restrained toward beings?\nDoes he truly conduct himself far from the strands of sensual pleasure?\nDoes he truly not abandon jhāna?\n9. Hemavata Sutta\nOn Hemavata Yakkha Asking Questions\n\n¹ The Blessed One is one whose mind is steadfast in five aspects: (1) he is steadfast regarding pleasant and unpleasant mind-objects",
+      "new": "mental phenomena\nunder his control?\n[155]\n(Sātāgira Yakkha answered:)\nGotama is truly steadfast, having an impartial mind\ntoward all kinds of beings in the world,\nand he has truly brought thoughts regarding pleasant and unpleasant mental phenomena\nunder his control.\n[156]\n(Hemavata Yakkha asked:)\nDoes Gotama truly not take what owners have not given?\nIs he truly restrained toward beings?\nDoes he truly conduct himself far from the strands of sensual pleasure?\nDoes he truly not abandon jhāna?\n9. Hemavata Sutta\nOn Hemavata Yakkha Asking Questions\n\n¹ The Blessed One is one whose mind is steadfast in five aspects: (1) he is steadfast regarding pleasant and unpleasant mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 749,
+      "old": "mind-objects,\nhe does not let the mind wander to external mind-objects",
+      "new": "mental phenomena,\nhe does not let the mind wander to external mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 756,
+      "old": "424",
+      "new": "428",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๒๗]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 772,
+      "old": "tangibles (craving for tangible objects), (6) craving for mental phenomena (craving for mental objects",
+      "new": "tangible objects (craving for tangible objects), (6) craving for mental phenomena (craving for mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "(๔) รสตัณหา (ความทะยานอยากในรส) (๕) โผฏฐัพพตัณหา (ความทะยานอยากในสิ่งที่ถูกต้องกาย)",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 788,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 798,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 800,
+      "old": "pāta\n[3. Mahā\n642\n\n[585]\nAll human beings, ",
+      "new": "pāta\n[3. Mahā\n642\n\n[584]\nAll human beings, ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๕๘๕]",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 842,
+      "old": "sounds, smells, tastes, tangibles, and mind-objects",
+      "new": "sounds, odors, tastes, tangible objects, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "รูป เสียง กลิ่น รส โผฏฐัพพะ และธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books; odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 854,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะ ใจและธรรมารมณ์ (ขุ.สุ.ธ. ๒/๘๐๘/๓๗๑) และดู ขุ.ม. (แปล) ๒๙/๔๖/๑๖๑",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 866,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "(๒) สังขาร หมายถึงรูป เสียง กลิ่น รส โผฏฐัพพะ ที่ชอบใจ (ขุ.ม. (แปล) ๒๙/๙๘/๓๐๑-๓๐๒)",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 884,
+      "old": "sound, smell, taste, tangible object, and mental object",
+      "new": "sound, odor, taste, tangible object, and mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๑ ครอบงำ หมายถึงครอบงำรูป เสียง กลิ่น รส โผฏฐัพพะ และธรรมารมณ์ หรือครอบงำบาปอกุศลธรรม",
+      "basis": "mental phenomena is the form chosen for the books; odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 976,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 893,
+      "old": "[943]\n[984]\n[984]\n[946]\n[987]",
+      "new": "[983]\n[984]\n[985]\n[986]\n[987]",
+      "defect": "Paragraph numbers copied from misread scan digits",
+      "thai_evidence": "[๙๔๓] [๙๘๔] [๙๘๔] [๙๔๖] [๙๘๗]",
+      "basis": "page 892 ends at 982 and page 894 begins at 988, so the five numbers are 983 to 987; the scan misread ๘ and ๔."
+    },
+    {
+      "pdf_page": 524,
+      "old": "\nThat person had this thought: ‘Now,",
+      "new": "\nI had this thought: ‘Now,",
+      "defect": "Wrong subject: the Buddha speaks of himself",
+      "thai_evidence": "เรานั้นได้มีความคิดอย่างนี้ว่า",
+      "basis": "เรา is the speaker, the Buddha, in the first person."
+    },
+    {
+      "pdf_page": 473,
+      "old": "intoxication (heedlessness), negligence (heedlessness)",
+      "new": "intoxication (infatuation), negligence (heedlessness)",
+      "defect": "มทะ glossed as heedlessness, which is the next term",
+      "thai_evidence": "มทะ(ความมัวเมา)ปมาทะ(ความประมาท)",
+      "basis": "มทะ is intoxication (ความมัวเมา); only ปมาทะ is heedlessness."
+    },
+    {
+      "pdf_page": 307,
+      "old": "(Saṃ.Sa.A. 1/5/24, Khu.Dha.A. 8/67)\n³ Empty hut",
+      "new": "(Saṃ.Sa.A. 1/5/24, Khu.Dha.A. 8/67)\n² Compare Saṃ.Sa. (Thai) 15/5/6; Khu.Thera. (Thai) 26/15/308, 633/449.\n³ Empty hut",
+      "defect": "Footnote 2 left out; its marker points to nothing",
+      "thai_evidence": "๒ ดูเทียบ สํ.ส. (แปล) ๑๕/๕/๖, ขุ.เถร. (แปล) ๒๖/๑๕/๓๐๘, ๖๓๓/๔๔๙",
+      "basis": "the Thai page has footnote 2 attached to ผู้ข้ามโอฆะได้๒."
+    },
+    {
+      "pdf_page": 689,
+      "old": "All these people whom we have mentioned, we call base people.",
+      "new": "All these people whom I have mentioned, I call base people.",
+      "defect": "The Buddha's own words rendered as 'we'",
+      "thai_evidence": "คนที่เรากล่าวมาทั้งหมดนี้ เราเรียกว่าเป็นคนเลว",
+      "basis": "เรา is the Buddha speaking of himself."
+    },
+    {
+      "pdf_page": 98,
+      "old": "องฺคุตฺตรนิกาย -> Aṅguttaranikāya",
+      "new": "Aṅguttaranikāya",
+      "defect": "Thai script and an arrow left in the draft",
+      "thai_evidence": "องฺคุตฺตรนิกาย",
+      "basis": "the page is drawn from the reviewed cells; the draft line is cleaned too."
+    },
+    {
+      "pdf_page": 270,
+      "old": "cted by the Dhamma,\nwe call one who sta",
+      "new": "cted by the Dhamma,\nI call one who sta",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 311,
+      "old": "efilements—that one we call a brahmin.\n",
+      "new": "efilements—that one I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 313,
+      "old": " has put away evil, we call a brahmin.\n",
+      "new": " has put away evil, I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 313,
+      "old": "iving peacefully ¹, we call one an asce",
+      "new": "iving peacefully ¹, I call one an asce",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 313,
+      "old": "one's own stains ²,\nwe call a renuncian",
+      "new": "one's own stains ²,\nI call a renuncian",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 314,
+      "old": "in all three doors,\nwe call a brahmin.\n",
+      "new": "in all three doors,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 315,
+      "old": "lone in the forest,\nwe call a brahmin.\n",
+      "new": "lone in the forest,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 316,
+      "old": "tached from bonds⁵,\nwe call a brahmin.\n",
+      "new": "tached from bonds⁵,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 317,
+      "old": "an enlightened one,\nwe call a brahmin.\n",
+      "new": "an enlightened one,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 317,
+      "old": "e as army strength,\nwe call a brahmin.\n",
+      "new": "e as army strength,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 317,
+      "old": "y as the last body,\nwe call a brahmin.\n",
+      "new": "y as the last body,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 319,
+      "old": "having few desires,\nwe call a brahmin.\n",
+      "new": "having few desires,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 319,
+      "old": "ses others to kill,\nwe call that person",
+      "new": "ses others to kill,\nI call that person",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 319,
+      "old": "g people who cling,\nwe call a brahmin.\n",
+      "new": "g people who cling,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 320,
+      "old": "an awl,\nthat person we call a brahmin.\n",
+      "new": "an awl,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 320,
+      "old": "ne to take offense,\nwe call a brahmin.\n",
+      "new": "ne to take offense,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 320,
+      "old": "utiful,\nthat person we call a brahmin.\n",
+      "new": "utiful,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 322,
+      "old": "ight in existence,²\nwe call a brahmin.\n",
+      "new": "ight in existence,²\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 322,
+      "old": "inging,\nthat person we call a brahmin.\n",
+      "new": "inging,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 323,
+      "old": "asures and existence ended,\nthat person we call a brahmin.\n",
+      "new": "asures and existence ended,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 323,
+      "old": "raving and existence ended,\nthat person we call a brahmin.\n",
+      "new": "raving and existence ended,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 323,
+      "old": "der Jotika\n(The Blessed One spoke this verse to the bhikkhus as follows:)\n[416]\nWhoever in this world has completely abandoned craving,\ngone forth as a renunciant,\nwith craving and existence ended,\nthat person we call a brahmin.",
+      "new": "der Jotika\n(The Blessed One spoke this verse to the bhikkhus as follows:)\n[416]\nWhoever in this world has completely abandoned craving,\ngone forth as a renunciant,\nwith craving and existence ended,\nthat person I call a brahmin.",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 324,
+      "old": "rom all yokes,²\nhim we call a brahmin.\n",
+      "new": "rom all yokes,²\nhim I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 324,
+      "old": " is courageous,\nhim we call a brahmin.\n",
+      "new": " is courageous,\nhim I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 325,
+      "old": "eings in every way,\nwe call that one, w",
+      "new": "eings in every way,\nI call that one, w",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 325,
+      "old": "humans cannot know,\nwe call that one, a",
+      "new": "humans cannot know,\nI call that one, a",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 325,
+      "old": "present, or future,\nwe call that one, w",
+      "new": "present, or future,\nI call that one, w",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 340,
+      "old": "efilement of ties², we call a brahmin.\n",
+      "new": "efilement of ties², I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 499,
+      "old": " no suffering, whom we call one who is ",
+      "new": " no suffering, whom I call one who is ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 622,
+      "old": "erson is like that: we call him \"one wh",
+      "new": "erson is like that: I call him \"one wh",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 634,
+      "old": "hreefold knowledge,\nwe call that person",
+      "new": "hreefold knowledge,\nI call that person",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 648,
+      "old": "acking moral dread, we call ‘one who is",
+      "new": "acking moral dread, I call ‘one who is",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 652,
+      "old": "\n\nardent, and possessed of moral dread, we call ‘one who ha",
+      "new": "\n\nardent, and possessed of moral dread, I call ‘one who ha",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 652,
+      "old": "ing who is like this, ardent, and possessed of moral dread, we call ‘one who ha",
+      "new": "ing who is like this, ardent, and possessed of moral dread, I call ‘one who ha",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 652,
+      "old": "ke, who is like this, ardent, and possessed of moral dread, we call ‘one who ha",
+      "new": "ke, who is like this, ardent, and possessed of moral dread, I call ‘one who ha",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": "ensual defilements, we call your 1st di",
+      "new": "ensual defilements, I call your 1st di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": "e army.\nDiscontent, we call your 2nd di",
+      "new": "e army.\nDiscontent, I call your 2nd di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": "\nHunger and thirst, we call your 3rd di",
+      "new": "\nHunger and thirst, I call your 3rd di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": " (yearning desire), we call your 4th di",
+      "new": " (yearning desire), I call your 4th di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": "shness and torpor),\nwe call your 5th di",
+      "new": "shness and torpor),\nI call your 5th di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": " of the army.\nFear, we call your 6th di",
+      "new": " of the army.\nFear, I call your 6th di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": "n and uncertainty), we call your 7th di",
+      "new": "n and uncertainty), I call your 7th di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 757,
+      "old": "acy (stubbornness),\nwe call your 8th di",
+      "new": "acy (stubbornness),\nI call your 8th di",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 758,
+      "old": "ngly acquired fame,\nwe call your ninth ",
+      "new": "ngly acquired fame,\nI call your ninth ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 758,
+      "old": "disparaging others, we call your tenth ",
+      "new": "disparaging others, I call your tenth ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 775,
+      "old": " gifts in that way, we call:\none who ce",
+      "new": " gifts in that way, I call:\none who ce",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 807,
+      "old": "mpediment.\nHowever, we call one without",
+      "new": "mpediment.\nHowever, I call one without",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 807,
+      "old": "one free from yoga,\nwe call a brahmin.\n",
+      "new": "one free from yoga,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 807,
+      "old": "an enlightened one,\nwe call a brahmin.\n",
+      "new": "an enlightened one,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "atience as an army,\nwe call a brahmin.\n",
+      "new": "atience as an army,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "e as the last body,\nwe call a brahmin.\n",
+      "new": "e as the last body,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "needle,\nthat person we call a brahmin.\n",
+      "new": "needle,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "m yoga,\nthat person we call a brahmin.\n",
+      "new": "m yoga,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "he highest benefit,\nwe call a brahmin.\n",
+      "new": "he highest benefit,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "having few desires,\nwe call a brahmin.\n",
+      "new": "having few desires,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 808,
+      "old": "o kill,\nthat person we call a brahmin.",
+      "new": "o kill,\nthat person I call a brahmin.",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "ng those who cling,\nwe call a brahmin.\n",
+      "new": "ng those who cling,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": " point of a needle,\nwe call that one a ",
+      "new": " point of a needle,\nI call that one a ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "e anyone annoyance,\nwe call a brahmin.\n",
+      "new": "e anyone annoyance,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "ful or unbeautiful,\nwe call that one a ",
+      "new": "ful or unbeautiful,\nI call that one a ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "ng, free from yoga,\nwe call that one a ",
+      "new": "ng, free from yoga,\nI call that one a ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "having attained it,\nwe call that one a ",
+      "new": "having attained it,\nI call that one a ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "like dust, is pure,\nwe call that one a ",
+      "new": "like dust, is pure,\nI call that one a ",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 809,
+      "old": "xistence has ended,\nwe call a brahmin.",
+      "new": "xistence has ended,\nI call a brahmin.",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 810,
+      "old": "se of non-clinging,\nwe call that person",
+      "new": "se of non-clinging,\nI call that person",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 810,
+      "old": "ures and existence,\nwe call that person",
+      "new": "ures and existence,\nI call that person",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 810,
+      "old": "ving and existence,\nwe call that person",
+      "new": "ving and existence,\nI call that person",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 810,
+      "old": "ree from all yokes,\nwe call that person",
+      "new": "ree from all yokes,\nI call that person",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 811,
+      "old": "aliant,\nthat person we call a brahmin.\n",
+      "new": "aliant,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 811,
+      "old": "gone,\nand awakened, we call a brahmin.\n",
+      "new": "gone,\nand awakened, I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 811,
+      "old": "ints are destroyed, we call a brahmin.\n",
+      "new": "ints are destroyed, I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 811,
+      "old": "free from clinging, we call a brahmin.\n",
+      "new": "free from clinging, I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 811,
+      "old": ", and the awakened,\nwe call a brahmin.\n",
+      "new": ", and the awakened,\nI call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 811,
+      "old": " birth,\nthat person we call a brahmin.\n",
+      "new": " birth,\nthat person I call a brahmin.\n",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 886,
+      "old": "nd that sage indeed we call one at peac",
+      "new": "nd that sage indeed I call one at peac",
+      "defect": "The Buddha's first person 'เรา' rendered as 'we'",
+      "thai_evidence": "เรา… เรียก/กล่าว (the Thai page)",
+      "basis": "เรา is the speaker, the Buddha, in the verse refrain; the Pali is first person singular (brūmi). Plural 'we' kept where monks or laity speak."
+    },
+    {
+      "pdf_page": 731,
+      "old": "vagga]\n573\n8. Nāvā Sutta\nWhen the Blessed One had spoken thus, those wealthy brahmins addressed the Blessed One as follows: “Venerable Gotama, the words of the Venerable Gotama are magnificent, very melodious. Venerable Gotama, the words of the Venerable Gotama are magnificent, very melodious. The Venerable Gotama has made the Dhamma clear in diverse ways, just like a person turning upright what was overturned, revealing what was hidden, pointing out the way to one who is lost, or holding up a lamp in the darkness thinking, ‘Those with good eyes will see forms.’ We go to the Venerable Gotama for refuge, together with the Dhamma and the Saṅgha. May the Venerable Gotama remember us as lay followers who have taken refuge from this day forth for as long as life lasts.”\nThe seventh, Brāhmaṇadhammika Sutta, is finished.\n8. Nāvā Sutta\nOn the Person Who Is Like a Ferryboat\n(The Blessed One spoke to the bhikkhus as follows:)\nA person should revere and pay homage to the person from whom one learns the Dhamma until one understands it, just as the devas revere Indra. That learned person, having received homage from the disciple, with a compassionate mind toward that disciple, clearly explains the Dhamma so that it can be understood.\n[320]\n[321]\nA wise person, heedful, associating with such a learned person, making that Dhamma beneficial, having reflected upon it, practicing the Dhamma in accordance with the Dhamma, becomes one who knows clearly, teaches the Dhamma to others, and is discerning.\nOne who associates with a person of little virtue, who is foolish, who has not yet attained one's own benefit, and also has an envious mind,\n[319]",
+      "new": "vagga]\n573\n8. Nāvā Sutta\nWhen the Blessed One had spoken thus, those wealthy brahmins addressed the Blessed One as follows: “Venerable Gotama, the words of the Venerable Gotama are magnificent, very melodious. Venerable Gotama, the words of the Venerable Gotama are magnificent, very melodious. The Venerable Gotama has made the Dhamma clear in diverse ways, just like a person turning upright what was overturned, revealing what was hidden, pointing out the way to one who is lost, or holding up a lamp in the darkness thinking, ‘Those with good eyes will see forms.’ We go to the Venerable Gotama for refuge, together with the Dhamma and the Saṅgha. May the Venerable Gotama remember us as lay followers who have taken refuge from this day forth for as long as life lasts.”\nThe seventh, Brāhmaṇadhammika Sutta, is finished.\n8. Nāvā Sutta\nOn the Person Who Is Like a Ferryboat\n(The Blessed One spoke to the bhikkhus as follows:)\n[319]\nA person should revere and pay homage to the person from whom one learns the Dhamma until one understands it, just as the devas revere Indra. That learned person, having received homage from the disciple, with a compassionate mind toward that disciple, clearly explains the Dhamma so that it can be understood.\n[320]\nA wise person, heedful, associating with such a learned person, making that Dhamma beneficial, having reflected upon it, practicing the Dhamma in accordance with the Dhamma, becomes one who knows clearly, teaches the Dhamma to others, and is discerning.\n[321]\nOne who associates with a person of little virtue, who is foolish, who has not yet attained one's own benefit, and also has an envious mind,",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 822,
+      "old": "664\nSutta Piṭaka Khuddakanikāya Suttanipāta\n[3. Mahā\n[691]\n[692]\n[693]\n[694]\nThat Bodhisatta is the foremost individual, the highest among all beings,\na heroic person, the most exalted in the whole company of beings.\nHe will set rolling the wheel of the Dhamma in the Isipatana grove,\nlike a mighty lion king,\nruling over the herds of beasts, roaring his lion's roar.\nHaving heard the voice of those gods,\nthe hermit Asita immediately descended and went to King Suddhodana's dwelling at that time.\nHaving sat down, he asked the Sakyans there:\nWhere is the prince staying? I wish to see him.\nThen the Sakyans\nbrought out the prince, who was radiant like gold\nat the mouth of a crucible, well-smelted by a skilled goldsmith,\nshining exceedingly with majesty, having a pure, bright complexion,\nan exalted royal son,\nfor the hermit Asita to behold his accumulated perfections.\nThe hermit Asita saw the prince blazing like a flame of fire,\nlike the full moon shining clear in the sky,\nbrighter than the hosts of stars,\nlike the sun freed from clouds blazing forth in the autumn season,\nso gladness arose in him, and he attained abundant rapture.\nThe gods held a white parasol with many ribs,\nendowed with 1,000 tiers, up in the sky.\nChowries with golden handles were waving to and fro,\nyet the bearers of the chowries and the white parasol were not visible.\n[690]",
+      "new": "664\nSutta Piṭaka Khuddakanikāya Suttanipāta\n[3. Mahā\n[690]\nThat Bodhisatta is the foremost individual, the highest among all beings,\na heroic person, the most exalted in the whole company of beings.\nHe will set rolling the wheel of the Dhamma in the Isipatana grove,\nlike a mighty lion king,\nruling over the herds of beasts, roaring his lion's roar.\n[691]\nHaving heard the voice of those gods,\nthe hermit Asita immediately descended and went to King Suddhodana's dwelling at that time.\nHaving sat down, he asked the Sakyans there:\nWhere is the prince staying? I wish to see him.\n[692]\nThen the Sakyans\nbrought out the prince, who was radiant like gold\nat the mouth of a crucible, well-smelted by a skilled goldsmith,\nshining exceedingly with majesty, having a pure, bright complexion,\nan exalted royal son,\nfor the hermit Asita to behold his accumulated perfections.\n[693]\nThe hermit Asita saw the prince blazing like a flame of fire,\nlike the full moon shining clear in the sky,\nbrighter than the hosts of stars,\nlike the sun freed from clouds blazing forth in the autumn season,\nso gladness arose in him, and he attained abundant rapture.\n[694]\nThe gods held a white parasol with many ribs,\nendowed with 1,000 tiers, up in the sky.\nChowries with golden handles were waving to and fro,\nyet the bearers of the chowries and the white parasol were not visible.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 831,
+      "old": "vagga]\n673\n12. Dvayatānupassanāsutta\nin this way, heedful, energetic, dedicating body and mind, can expect one of two fruits: arahantship in the present life, or the state of a non-returner when there is clinging-aggregate remaining.”\n\nThe Blessed One, the Sugata, the Teacher, having spoken this exposition, further spoke these verses:\n\n[731]\nWhatever ascetics or brahmins do not know suffering, the cause of the arising of suffering, the nature that is the complete cessation of suffering, and do not know the path of practice leading to the cessation of suffering,\n\n[732]\nthose ascetics or brahmins are fallen away from liberation of mind and liberation by wisdom, are incapable of making an end of suffering, and indeed undergo birth and aging.\n\n[733]\nWhereas whatever ascetics or brahmins know suffering, the cause of the arising of suffering, the nature that is the complete cessation of suffering, and know the path of practice leading to the cessation of suffering,\n\nthose ascetics or brahmins are endowed with liberation of mind and liberation by wisdom, are capable of making an end of suffering, and do not undergo birth and aging.¹\n\n[730]\n\n¹ See comparative Itivuttaka, item 103, pages 481-482 in this volume.",
+      "new": "vagga]\n673\n12. Dvayatānupassanāsutta\nin this way, heedful, energetic, dedicating body and mind, can expect one of two fruits: arahantship in the present life, or the state of a non-returner when there is clinging-aggregate remaining.”\n\nThe Blessed One, the Sugata, the Teacher, having spoken this exposition, further spoke these verses:\n\n[730]\nWhatever ascetics or brahmins do not know suffering, the cause of the arising of suffering, the nature that is the complete cessation of suffering, and do not know the path of practice leading to the cessation of suffering,\n\n[731]\nthose ascetics or brahmins are fallen away from liberation of mind and liberation by wisdom, are incapable of making an end of suffering, and indeed undergo birth and aging.\n\n[732]\nWhereas whatever ascetics or brahmins know suffering, the cause of the arising of suffering, the nature that is the complete cessation of suffering, and know the path of practice leading to the cessation of suffering,\n\n[733]\nthose ascetics or brahmins are endowed with liberation of mind and liberation by wisdom, are capable of making an end of suffering, and do not undergo birth and aging.¹\n\n¹ See comparative Itivuttaka, item 103, pages 481-482 in this volume.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 842,
+      "old": "684\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[3. Mahā\n\nhuman beings contemplate that this Nibbāna is suffering, which noble ones, seeing in accordance with reality with right wisdom, see that this Nibbāna is happiness.’ This is the second dyad.\nBhikkhus, a bhikkhu who constantly, rightly, and repeatedly contemplates phenomena separated into two dyads in this way, who is diligent, energetic, and resolute in body and mind, can expect one of two fruits: arahantship in the present life, or the state of a non-returner when there is still residue of the clinging aggregates remaining.”\nThe Blessed One, the Sugata, the Teacher,\nhaving spoken this exposition in prose, then spoke\nthese verses further:\nForms, sounds, odors, tastes, tangible objects, and mental phenomena,\nall desirable, lovely, and agreeable,\nas many as are said to exist,\n[766]\n[767]\n[768]\nprecisely those forms and so forth are what the world\ntogether with the devas designate as happiness.\nWhere those forms and so forth cease,\nthere those devas and human beings designate as suffering.\nNoble persons, however, see the cessation of the existing body as happiness.\nThis seeing of the noble persons who are seeing\nis opposed to the entire world.\nWhat others speak of as happiness,\nthe noble persons speak of as suffering.\nWhat others speak of as suffering,\nthe noble persons know clearly as happiness.\n[765]",
+      "new": "684\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[3. Mahā\n\nhuman beings contemplate that this Nibbāna is suffering, which noble ones, seeing in accordance with reality with right wisdom, see that this Nibbāna is happiness.’ This is the second dyad.\nBhikkhus, a bhikkhu who constantly, rightly, and repeatedly contemplates phenomena separated into two dyads in this way, who is diligent, energetic, and resolute in body and mind, can expect one of two fruits: arahantship in the present life, or the state of a non-returner when there is still residue of the clinging aggregates remaining.”\nThe Blessed One, the Sugata, the Teacher,\nhaving spoken this exposition in prose, then spoke\nthese verses further:\n[765]\nForms, sounds, odors, tastes, tangible objects, and mental phenomena,\nall desirable, lovely, and agreeable,\nas many as are said to exist,\n[766]\nprecisely those forms and so forth are what the world\ntogether with the devas designate as happiness.\nWhere those forms and so forth cease,\nthere those devas and human beings designate as suffering.\n[767]\nNoble persons, however, see the cessation of the existing body as happiness.\nThis seeing of the noble persons who are seeing\nis opposed to the entire world.\n[768]\nWhat others speak of as happiness,\nthe noble persons speak of as suffering.\nWhat others speak of as suffering,\nthe noble persons know clearly as happiness.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 910,
+      "old": "752\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1060]\n[1061]\n[1062]\n(Mettagū the young brahmin asked thus:)\nWhatever question we asked you,\nthe Blessed One has answered that question for us.\nI ask another question further;\nmay you please answer that question as well:\nHow, indeed, do the wise cross over the flood, birth, aging,\nsorrow, and lamentation?\nYou who are a sage, please answer that question\nclearly for me,\nfor that Dhamma is clearly known by you.\n\n(The Blessed One said: Mettagū)\nHaving clearly known what Dhamma¹, mindful, wandering about,\none would cross over the craving named visattikā in the world?\nI shall declare to you the Dhamma to be experienced by oneself\namong the dhammas seen by us.\n\n(Mettagū the young brahmin said thus:)\nO you who seek the great virtue,\nI delight in that supreme Dhamma having clearly known which,\nmindful, wandering about,\none would cross over the craving named visattikā in the world.\n\n(The Blessed One said: Mettagū)\nWhatever Dhamma you clearly know,\nwhich is a Dhamma of the upper, the lower, and the middle,\nyou should dispel delight, grasping,\n[1059]\n\n¹ Here, Dhamma means Nibbāna (Khuddakanikāya Suttanipāta Aṭṭhakathā 2/1060/439)",
+      "new": "752\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1059]\n(Mettagū the young brahmin asked thus:)\nWhatever question we asked you,\nthe Blessed One has answered that question for us.\nI ask another question further;\nmay you please answer that question as well:\nHow, indeed, do the wise cross over the flood, birth, aging,\nsorrow, and lamentation?\nYou who are a sage, please answer that question\nclearly for me,\nfor that Dhamma is clearly known by you.\n\n[1060]\n(The Blessed One said: Mettagū)\nHaving clearly known what Dhamma¹, mindful, wandering about,\none would cross over the craving named visattikā in the world?\nI shall declare to you the Dhamma to be experienced by oneself\namong the dhammas seen by us.\n\n[1061]\n(Mettagū the young brahmin said thus:)\nO you who seek the great virtue,\nI delight in that supreme Dhamma having clearly known which,\nmindful, wandering about,\none would cross over the craving named visattikā in the world.\n\n[1062]\n(The Blessed One said: Mettagū)\nWhatever Dhamma you clearly know,\nwhich is a Dhamma of the upper, the lower, and the middle,\nyou should dispel delight, grasping,\n\n¹ Here, Dhamma means Nibbāna (Khuddakanikāya Suttanipāta Aṭṭhakathā 2/1060/439)",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 920,
+      "old": "762\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n(The young man Nanda addressed this to the Blessed One)\nI delight in this utterance of yours,\nwho seek the great virtue.\nO Gotama, Nibbāna free from substrates has been well declared by you.\nWhatever mortals in this world completely abandon forms that are seen, sounds that are heard,\nexperiences that are sensed, or virtues and observances,\nand abandon all the varied rites,\nhaving fully understood craving, being free from taints,\neven I say that those mortals are called ones who have crossed the flood of defilements.\nThe Seventh Question of the Young Man Nanda ends.\n[1091]\n8. Hemakamāṇavapañha¹\nOn the Question of the Young Man Hemaka\n(The young man Hemaka asked this)\nPrior to the dispensation of Gotama,\nwhichever teachers and sectarians used to answer me:\nThis cause was so in the past, it will be so in the future;\nall those answers were statements handed down by oral tradition,\nall those answers only caused various thoughts to arise,\nand I did not delight in those answers.\n[1090]\n\n¹ See comparative Khuddakanikāya Cūḷaniddesa (translation) 30/109-112/25",
+      "new": "762\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1090]\n(The young man Nanda addressed this to the Blessed One)\nI delight in this utterance of yours,\nwho seek the great virtue.\nO Gotama, Nibbāna free from substrates has been well declared by you.\nWhatever mortals in this world completely abandon forms that are seen, sounds that are heard,\nexperiences that are sensed, or virtues and observances,\nand abandon all the varied rites,\nhaving fully understood craving, being free from taints,\neven I say that those mortals are called ones who have crossed the flood of defilements.\nThe Seventh Question of the Young Man Nanda ends.\n8. Hemakamāṇavapañha¹\nOn the Question of the Young Man Hemaka\n[1091]\n(The young man Hemaka asked this)\nPrior to the dispensation of Gotama,\nwhichever teachers and sectarians used to answer me:\nThis cause was so in the past, it will be so in the future;\nall those answers were statements handed down by oral tradition,\nall those answers only caused various thoughts to arise,\nand I did not delight in those answers.\n\n¹ See comparative Khuddakanikāya Cūḷaniddesa (translation) 30/109-112/25",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 922,
+      "old": "764\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1098]\n(The Blessed One replied: Todeyya)\nIn whom desires do not abide,\nin whom craving does not exist,\nand who has crossed over doubt,\nfor that person there is no other deliverance.\n(The student Todeyya asked thus:)\nIs that person one without hope, or still hoping?\nIs that person one possessing wisdom, or still conceiving with wisdom?\nO Sakyan, how might I know a sage?\nO All-Seeing One,\nplease answer that question for me,\nclearly as well.\n(The Blessed One replied thus:)\nThat person is one without hope, nor hoping.\nThat person is one possessing wisdom, but does not conceive with wisdom.\nTodeyya, let one know a person without defilements that cause concern,\nwho does not cling to desires and existence, as a sage in this way.\n\nThe Ninth Question of the Student Todeyya is finished.\n\n[1096]\n\n[1097]",
+      "new": "764\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1096]\n(The Blessed One replied: Todeyya)\nIn whom desires do not abide,\nin whom craving does not exist,\nand who has crossed over doubt,\nfor that person there is no other deliverance.\n[1097]\n(The student Todeyya asked thus:)\nIs that person one without hope, or still hoping?\nIs that person one possessing wisdom, or still conceiving with wisdom?\nO Sakyan, how might I know a sage?\nO All-Seeing One,\nplease answer that question for me,\nclearly as well.\n[1098]\n(The Blessed One replied thus:)\nThat person is one without hope, nor hoping.\nThat person is one possessing wisdom, but does not conceive with wisdom.\nTodeyya, let one know a person without defilements that cause concern,\nwho does not cling to desires and existence, as a sage in this way.\n\nThe Ninth Question of the Student Todeyya is finished.\n\n",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 932,
+      "old": "774\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n(The Blessed One replied, \"Piṅgiya:\")\n\"You should contemplate the multitude of humans overcome in mind by craving,\naroused in burning torment, overcome by aging.\nPiṅgiya, therefore, you should be diligent,\nabandoning craving completely, so as not to be born again.\"\n\nThe sixteenth question, of the youth Piṅgiya, is finished.\n\nPārāyanatthutigāthā¹\nOn the Praise of the Dhamma That Leads to the Far Shore\n\nThe Masters of the Dhamma Recitation, when praising this Dhamma exposition, spoke thus:\nThe Blessed One spoke this stanza while dwelling at the Pāsāṇaka Cetiya in the country of Magadha. Having received invitations and entreaties many times from the sixteen brahmins who were close disciples, he answered their questions. If a person thoroughly understands the meaning and thoroughly understands the Dhamma of each and every question, and practices the Dhamma in accordance with the Dhamma, they would certainly reach the far shore of aging and death. Because these dhammas lead to the far shore, for this stated reason, this exposition of the Dhamma is therefore called Pārāyana.\n\n[1131]\n(1) Ajita\n(2) Tissametteyya\n(3) Puṇṇaka\n(4) Mettagū\n(5) Dhotaka\n(6) Upasīva\n(7) Nanda\n(8) Hemaka\n\n[1130]\n\n¹ Khu.Cū. (Thai) 30/149–155/36–37",
+      "new": "774\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1130]\n(The Blessed One replied, \"Piṅgiya:\")\n\"You should contemplate the multitude of humans overcome in mind by craving,\naroused in burning torment, overcome by aging.\nPiṅgiya, therefore, you should be diligent,\nabandoning craving completely, so as not to be born again.\"\n\nThe sixteenth question, of the youth Piṅgiya, is finished.\n\nPārāyanatthutigāthā¹\nOn the Praise of the Dhamma That Leads to the Far Shore\n\nThe Masters of the Dhamma Recitation, when praising this Dhamma exposition, spoke thus:\nThe Blessed One spoke this stanza while dwelling at the Pāsāṇaka Cetiya in the country of Magadha. Having received invitations and entreaties many times from the sixteen brahmins who were close disciples, he answered their questions. If a person thoroughly understands the meaning and thoroughly understands the Dhamma of each and every question, and practices the Dhamma in accordance with the Dhamma, they would certainly reach the far shore of aging and death. Because these dhammas lead to the far shore, for this stated reason, this exposition of the Dhamma is therefore called Pārāyana.\n\n[1131]\n(1) Ajita\n(2) Tissametteyya\n(3) Puṇṇaka\n(4) Mettagū\n(5) Dhotaka\n(6) Upasīva\n(7) Nanda\n(8) Hemaka\n\n¹ Khu.Cū. (Thai) 30/149–155/36–37",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together (and the first one last); each is put back before its own verse."
+    },
+    {
+      "pdf_page": 716,
+      "old": "558\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[245]\n[246]\n[247]\n[248]\n[249]\nVenerable Kassapa, the Fully Enlightened One,\nI ask you about this matter:\nWhat is the meaning of your raw stench?\n(Kassapa the Fully Enlightened One answered as follows:)\nKilling living beings, beating, cutting, binding,\nstealing, lying, self-seeking, deceiving,\nstudying useless treatises, and committing adultery with others’ wives,\nthis indeed is called raw stench, not eating food prepared with meat.\nIn this world, people who do not control themselves in sensual pleasures,\nare attached to various flavors, are mixed with impurity,\nhold the view that what is given has no result,\nhave unequal actions, and are difficult to speak to and difficult to instruct,\nthis indeed is called raw stench, not eating food prepared with meat.\nThose people who are corrupt, harsh-hearted, hypocritical,\nbetray friends, lack compassion for others, are excessively arrogant,\ndo not like to give, and have never given anything to anyone,\nthis indeed is called raw stench, not eating food prepared with meat.\nAnger, intoxication, stubbornness, wrong orientation of oneself,\ndeceit, envy, exalting oneself while putting others down,\narrogance that looks down on others, and associating with the corrupt,\nthis indeed is called raw stench, not eating food prepared with meat.\nIn this world, people who habitually behave badly,\nborrow debts and do not repay them, like to speak slanderously,\ngive false testimony, pretend to be ascetics in this religion,\nare base persons, and have committed severe evil,\nthis indeed is called raw stench, not eating food prepared with meat.",
+      "new": "558\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\nVenerable Kassapa, the Fully Enlightened One,\nI ask you about this matter:\nWhat is the meaning of your raw stench?\n[245]\n(Kassapa the Fully Enlightened One answered as follows:)\nKilling living beings, beating, cutting, binding,\nstealing, lying, self-seeking, deceiving,\nstudying useless treatises, and committing adultery with others’ wives,\nthis indeed is called raw stench, not eating food prepared with meat.\n[246]\nIn this world, people who do not control themselves in sensual pleasures,\nare attached to various flavors, are mixed with impurity,\nhold the view that what is given has no result,\nhave unequal actions, and are difficult to speak to and difficult to instruct,\nthis indeed is called raw stench, not eating food prepared with meat.\n[247]\nThose people who are corrupt, harsh-hearted, hypocritical,\nbetray friends, lack compassion for others, are excessively arrogant,\ndo not like to give, and have never given anything to anyone,\nthis indeed is called raw stench, not eating food prepared with meat.\n[248]\nAnger, intoxication, stubbornness, wrong orientation of oneself,\ndeceit, envy, exalting oneself while putting others down,\narrogance that looks down on others, and associating with the corrupt,\nthis indeed is called raw stench, not eating food prepared with meat.\n[249]\nIn this world, people who habitually behave badly,\nborrow debts and do not repay them, like to speak slanderously,\ngive false testimony, pretend to be ascetics in this religion,\nare base persons, and have committed severe evil,\nthis indeed is called raw stench, not eating food prepared with meat.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 718,
+      "old": "560\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[255]\n[256]\n[257]\n[258]\nA person without the defilement that is the raw stench,\nnot relying on craving and view,\nis hard for anyone to guide.\nHaving heard the well-spoken verse concerning the matter of what is without raw stench,\nwhich dispels all suffering,\nof the Kassapa Fully Enlightened One,\nTissa the hermit, with a humble mind, paid homage to the Tathāgata\nand requested the going forth and full ordination right in that very place.\nĀmagandha Sutta the second ends.\n3. Hiri Sutta\nDiscourse on Conscience\n(The Blessed One answered the hermit’s question as follows:)\nA person who has no conscience, who loathes those with conscience,\nwho is fond of saying, ‘I am your friend,’\nyet never helps with a friend’s work at all—\none should know: ‘That person is not our friend.’\nA person who speaks sweet and pleasant words,\nyet does no benefit for a friend,\nthe wise call one who is good only at talking.\nWhichever friend is vigilant, bent on division,\nconstantly looking only for faults at all times,\nthat friend should not be associated with.\nAs for a friend who can be trusted like an own child of the flesh,\neven if others speak of a hundred or a thousand reasons,\nstill there is no division between them;\nsuch a friend should be associated with most especially.",
+      "new": "560\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\nA person without the defilement that is the raw stench,\nnot relying on craving and view,\nis hard for anyone to guide.\n[255]\nHaving heard the well-spoken verse concerning the matter of what is without raw stench,\nwhich dispels all suffering,\nof the Kassapa Fully Enlightened One,\nTissa the hermit, with a humble mind, paid homage to the Tathāgata\nand requested the going forth and full ordination right in that very place.\nĀmagandha Sutta the second ends.\n3. Hiri Sutta\nDiscourse on Conscience\n[256]\n(The Blessed One answered the hermit’s question as follows:)\nA person who has no conscience, who loathes those with conscience,\nwho is fond of saying, ‘I am your friend,’\nyet never helps with a friend’s work at all—\none should know: ‘That person is not our friend.’\n[257]\nA person who speaks sweet and pleasant words,\nyet does no benefit for a friend,\nthe wise call one who is good only at talking.\n[258]\nWhichever friend is vigilant, bent on division,\nconstantly looking only for faults at all times,\nthat friend should not be associated with.\nAs for a friend who can be trusted like an own child of the flesh,\neven if others speak of a hundred or a thousand reasons,\nstill there is no division between them;\nsuch a friend should be associated with most especially.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 729,
+      "old": "vagga]\n571\n7. Brāhmaṇadhammika Sutta\n[307]\n[308]\n[309]\n[310]\n[311]\n[312]\nas well as cattle, beds, cloth, beautifully dressed women,\nchariots harnessed with well-trained thoroughbred horses,\ncarved with exquisite patterns,\nand he ordered various grains to be brought\nand filled entirely into delightful houses that were well-proportioned,\nand then granted wealth to those brahmins.\nHaving received those various royal gifts of wealth,\nthose brahmins liked to hoard it and were overcome by desire,\nincreasing their craving for gain even more.\nThey therefore composed mantras with a view to gaining that wealth,\nand together approached King Okkāka again,\nsaying: Cattle arose so that they could be used to produce benefits\nin the various affairs of human beings,\njust as rivers, the earth, silver, gold, wealth, and crops of grain\narose for human beings to make use of.\nMay your majesty perform a sacrifice;\nyour majesty will have even more gems, rings, silver, gold,\nand crops of grain.\nAnd when the king of the earth, the mighty and valiant one,\nassented to the words of those brahmins,\nhe then performed a sacrifice; in that sacrifice,\nhe ordered hundreds of thousands of cows to be killed.\nThe milk cows were as gentle as female goats;\neven when milked by the herdsman into a pot,\nthey did not harm him with either foot or horn at all.\nEven so, the king ordered them to be seized by the horns and killed with a weapon.",
+      "new": "vagga]\n571\n7. Brāhmaṇadhammika Sutta\n[307]\nas well as cattle, beds, cloth, beautifully dressed women,\nchariots harnessed with well-trained thoroughbred horses,\ncarved with exquisite patterns,\n[308]\nand he ordered various grains to be brought\nand filled entirely into delightful houses that were well-proportioned,\nand then granted wealth to those brahmins.\n[309]\nHaving received those various royal gifts of wealth,\nthose brahmins liked to hoard it and were overcome by desire,\nincreasing their craving for gain even more.\nThey therefore composed mantras with a view to gaining that wealth,\nand together approached King Okkāka again,\n[310]\nsaying: Cattle arose so that they could be used to produce benefits\nin the various affairs of human beings,\njust as rivers, the earth, silver, gold, wealth, and crops of grain\narose for human beings to make use of.\nMay your majesty perform a sacrifice;\nyour majesty will have even more gems, rings, silver, gold,\nand crops of grain.\n[311]\nAnd when the king of the earth, the mighty and valiant one,\nassented to the words of those brahmins,\nhe then performed a sacrifice; in that sacrifice,\nhe ordered hundreds of thousands of cows to be killed.\n[312]\nThe milk cows were as gentle as female goats;\neven when milked by the herdsman into a pot,\nthey did not harm him with either foot or horn at all.\nEven so, the king ordered them to be seized by the horns and killed with a weapon.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 739,
+      "old": "vagga]\n581\n12. Vaṅgīsasutta\n[347]\n[348]\n[349]\n[350]\n[351]\nO Blessed One, seer of the steadfast Dhamma,\nthat bhikkhu was a brahmin by birth,\nbearing the name given by you: ‘Nigrodhakappa.’\nHe wandered about paying homage, aiming for release, resolute in effort.\n\nO lord of the Sakyas, possessor of the all-seeing eye,\nall of us wish to know about that disciple.\nAll of us are ready to lend an ear to listen.\nYou are our Teacher; you are supreme.\n\nO one of abundant wisdom,\nplease dispel our doubts.\nPlease tell us about the venerable Nigrodhakappa\nwho has attained final Nibbāna, so that we may know.\nO possessor of the all-seeing eye,\nplease tell us in our midst,\njust as Sakka, possessor of a thousand eyes, tells the deities.\n\nWhatever fetters of defilement there are in this world\nthat are ways giving rise to delusion, that belong to the side of ignorance,\nand that are the basis of doubt,\nthose fetters of defilement, upon reaching the Tathāgata, the one endowed with vision,\nhaving virtues supreme over these mortals, are entirely eliminated.\n\nIf the Blessed One were merely an ordinary man,\nhe would not be able to destroy defilements,\njust as the wind cannot blow away and destroy a thick, dense cloud.\nThe entire world, already dark, would become even darker.\nMortals such as Sāriputta and others,\nwho are somewhat radiant, would not be very radiant.",
+      "new": "vagga]\n581\n12. Vaṅgīsasutta\n[347]\nO Blessed One, seer of the steadfast Dhamma,\nthat bhikkhu was a brahmin by birth,\nbearing the name given by you: ‘Nigrodhakappa.’\nHe wandered about paying homage, aiming for release, resolute in effort.\n[348]\nO lord of the Sakyas, possessor of the all-seeing eye,\nall of us wish to know about that disciple.\nAll of us are ready to lend an ear to listen.\nYou are our Teacher; you are supreme.\n[349]\nO one of abundant wisdom,\nplease dispel our doubts.\nPlease tell us about the venerable Nigrodhakappa\nwho has attained final Nibbāna, so that we may know.\nO possessor of the all-seeing eye,\nplease tell us in our midst,\njust as Sakka, possessor of a thousand eyes, tells the deities.\n[350]\nWhatever fetters of defilement there are in this world\nthat are ways giving rise to delusion, that belong to the side of ignorance,\nand that are the basis of doubt,\nthose fetters of defilement, upon reaching the Tathāgata, the one endowed with vision,\nhaving virtues supreme over these mortals, are entirely eliminated.\n[351]\nIf the Blessed One were merely an ordinary man,\nhe would not be able to destroy defilements,\njust as the wind cannot blow away and destroy a thick, dense cloud.\nThe entire world, already dark, would become even darker.\nMortals such as Sāriputta and others,\nwho are somewhat radiant, would not be very radiant.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 742,
+      "old": "584\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[359]\n[360]\n[361]\n[362]\n(Venerable Vaṅgīsa Thera said this:)\nO Blessed One who is the Buddha,\nhaving heard Your word, this humble servant is inspired with faith.\nI realize that the matter I asked about was not in vain.\nYou are a brahmin and certainly do not deceive me.\nAs the Buddha's disciple speaks, so he acts;\nhe has completely cut through the wide and firm net of craving\nbelonging to the deceitful Māra.\nIt is proper for the Blessed One to say that\nVenerable Nigrodhakappa Thera saw the ground of clinging\nand crossed beyond the snare of the King of Death, which is exceedingly difficult to cross.\n\nVaṅgīsa Sutta the twelfth ends.\n\n13. Sammāparibbājanīya Sutta\nOn a Bhikkhu Who Should Properly Abstain and Live in the World\n(The Buddha created by psychic power asked as follows:)\nI ask the sage of great wisdom,\nwho has crossed over the flood, attained Nibbāna, and possesses a firm mind:\nhaving dispelled sensual pleasures and gone forth from the home (to be ordained),\nhow should that bhikkhu properly abstain and live in the world?",
+      "new": "584\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[359]\n(Venerable Vaṅgīsa Thera said this:)\nO Blessed One who is the Buddha,\nhaving heard Your word, this humble servant is inspired with faith.\nI realize that the matter I asked about was not in vain.\nYou are a brahmin and certainly do not deceive me.\n[360]\nAs the Buddha's disciple speaks, so he acts;\nhe has completely cut through the wide and firm net of craving\nbelonging to the deceitful Māra.\n[361]\nIt is proper for the Blessed One to say that\nVenerable Nigrodhakappa Thera saw the ground of clinging\nand crossed beyond the snare of the King of Death, which is exceedingly difficult to cross.\nVaṅgīsa Sutta the twelfth ends.\n13. Sammāparibbājanīya Sutta\nOn a Bhikkhu Who Should Properly Abstain and Live in the World\n[362]\n(The Buddha created by psychic power asked as follows:)\nI ask the sage of great wisdom,\nwho has crossed over the flood, attained Nibbāna, and possesses a firm mind:\nhaving dispelled sensual pleasures and gone forth from the home (to be ordained),\nhow should that bhikkhu properly abstain and live in the world?",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 755,
+      "old": "vagga]\n597\n\n1. Pabbajjāsutta\n[420]\n[421]\n[422]\n[423]\n[424]\n[425]\n[426]\nKing Bimbisāra, having heard the words of the royal messenger,\nhastily departed for Mount Paṇḍava\nby an excellent royal vehicle.\nThe king went as far as the royal vehicle could go,\nthen alighted from the royal vehicle,\nproceeded on foot,\napproached that Mount Paṇḍava, and sat down.\nHaving sat down,\nthe king engaged in courteous conversation, exchanging pleasantries of mutual remembrance.\nHaving concluded the courteous conversation, he spoke thus:\nVenerable sir, you are still young, having only recently passed first youth,\nendowed with radiance of complexion,\nlike a noble khattiya of delicate birth.\nI will grant you wealth.\nMay you be a commander of the army, gracing the ranks of the troops,\nand enjoy wealth.\nVenerable sir, please tell your birthplace as well.\n(The Buddha spoke thus:)\nGreat king, there is a country situated in the realm of Kosala,\nbeside the Himalayan region,\na prosperous city, its people industrious.\nI am of the Ādicca clan,\nand of the Sakyan lineage by birth.\nNot desiring the pleasure of sensual desires,\nI departed from that clan and went forth as a renunciant.",
+      "new": "vagga]\n597\n\n1. Pabbajjāsutta\n[420]\nKing Bimbisāra, having heard the words of the royal messenger,\nhastily departed for Mount Paṇḍava\nby an excellent royal vehicle.\n[421]\nThe king went as far as the royal vehicle could go,\nthen alighted from the royal vehicle,\nproceeded on foot,\napproached that Mount Paṇḍava, and sat down.\n[422]\nHaving sat down,\nthe king engaged in courteous conversation, exchanging pleasantries of mutual remembrance.\nHaving concluded the courteous conversation, he spoke thus:\n[423]\nVenerable sir, you are still young, having only recently passed first youth,\nendowed with radiance of complexion,\nlike a noble khattiya of delicate birth.\n[424]\nI will grant you wealth.\nMay you be a commander of the army, gracing the ranks of the troops,\nand enjoy wealth.\nVenerable sir, please tell your birthplace as well.\n[425]\n(The Buddha spoke thus:)\nGreat king, there is a country situated in the realm of Kosala,\nbeside the Himalayan region,\na prosperous city, its people industrious.\n[426]\nI am of the Ādicca clan,\nand of the Sakyan lineage by birth.\nNot desiring the pleasure of sensual desires,\nI departed from that clan and went forth as a renunciant.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 758,
+      "old": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[3. Mahā\n600\n[441]\n[442]\n[443]\n[444]\n[445]\n[446]\nGain, praise, honor, and wrongly acquired fame,\nI call your ninth army.\nExalting oneself and disparaging others, I call your tenth army.\nO Māra, this army of yours, of black nature,\nis accustomed to striking ascetics and brahmins.\nA coward cannot conquer that army,\nbut the brave, having conquered the army of Māra, attains happiness.¹\nEven I wear the muñja grass.\nBlameworthy (if) our life (were to be defeated).\nDying in battle is better for us;\ndefeated, what good is living?\nSome ascetics and brahmins, fallen under the power of your army,\ndo not display their honorable virtues,\nand do not know the path along which those of good conduct fare.\nHaving seen Māra riding an elephant as a mount,\nleading his army out in every direction,\nI thus prepared to face him in order to fight,\nfirmly resolved that Māra should not hope to make us rise from our place.\nThe world, together with the deva world,\ncannot conquer that army of yours;\nbut using wisdom as a weapon,\nI will destroy that army of yours utterly,\njust as a person strikes an earthen vessel with a stone,\nboth the unfired and the fired, breaking it to pieces.\n¹ See comparative references in Khu.Ma. (transl.) 29/28/116, 146/277, Khu.Cū. (transl.) 30/47/198",
+      "new": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[3. Mahā\n600\n[441]\nGain, praise, honor, and wrongly acquired fame,\nI call your ninth army.\nExalting oneself and disparaging others, I call your tenth army.\n[442]\nO Māra, this army of yours, of black nature,\nis accustomed to striking ascetics and brahmins.\nA coward cannot conquer that army,\nbut the brave, having conquered the army of Māra, attains happiness.¹\n[443]\nEven I wear the muñja grass.\nBlameworthy (if) our life (were to be defeated).\nDying in battle is better for us;\ndefeated, what good is living?\n[444]\nSome ascetics and brahmins, fallen under the power of your army,\ndo not display their honorable virtues,\nand do not know the path along which those of good conduct fare.\n[445]\nHaving seen Māra riding an elephant as a mount,\nleading his army out in every direction,\nI thus prepared to face him in order to fight,\nfirmly resolved that Māra should not hope to make us rise from our place.\n[446]\nThe world, together with the deva world,\ncannot conquer that army of yours;\nbut using wisdom as a weapon,\nI will destroy that army of yours utterly,\njust as a person strikes an earthen vessel with a stone,\nboth the unfired and the fired, breaking it to pieces.\n\n¹ See comparative references in Khu.Ma. (transl.) 29/28/116, 146/277, Khu.Cū. (transl.) 30/47/198",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 765,
+      "old": "Vagga]\n607\n4. Sundarikabhāradvāja Sutta\n[470]\n[471]\n[472]\n[473]\n[474]\nstrictly restrained, wandering,\nlike a shuttle that goes straight.\nA brahmin seeking merit should worship,\narranging to offer a religious gift at the proper time,\nto those who are devoid of lust, with faculties well steadfast,\nfreed from defilements, just like the moon freed from Rāhu's grasp.\nA brahmin seeking merit should worship,\narranging to offer a religious gift at the proper time,\nto those who are not entangled with defilements, having mindfulness at all times,\nwho have abandoned name-and-form that is grasped as being ours, wandering in the world.\nThe Tathāgata, having abandoned sensual desires,\nhaving the habit of overcoming sensual desires, wanders,\nknowing the end of birth and death,\nhaving completely extinguished the defilements that cause burning,\nbeing cool like a body of water, is worthy of sacrificial offerings.\nThe Tathāgata, equal to the Buddhas,\nis far away from unequal persons, possessing boundless wisdom,\nuntainted by craving and view, whether in this world or in any world,\nis worthy of sacrificial offerings.\nThe Tathāgata has no deceit, has no conceit, is devoid of greed,\ndoes not grasp things as being ours,\nhas no expectation, has dispelled anger,\nhas completely extinguished the defilements that cause burning,\nis a brahmin who has truly washed away evil,\nhaving abandoned the stain that is sorrow, is worthy of sacrificial offerings.",
+      "new": "Vagga]\n607\n4. Sundarikabhāradvāja Sutta\nstrictly restrained, wandering,\nlike a shuttle that goes straight.\n[470]\nA brahmin seeking merit should worship,\narranging to offer a religious gift at the proper time,\nto those who are devoid of lust, with faculties well steadfast,\nfreed from defilements, just like the moon freed from Rāhu's grasp.\n[471]\nA brahmin seeking merit should worship,\narranging to offer a religious gift at the proper time,\nto those who are not entangled with defilements, having mindfulness at all times,\nwho have abandoned name-and-form that is grasped as being ours, wandering in the world.\n[472]\nThe Tathāgata, having abandoned sensual desires,\nhaving the habit of overcoming sensual desires, wanders,\nknowing the end of birth and death,\nhaving completely extinguished the defilements that cause burning,\nbeing cool like a body of water, is worthy of sacrificial offerings.\n[473]\nThe Tathāgata, equal to the Buddhas,\nis far away from unequal persons, possessing boundless wisdom,\nuntainted by craving and view, whether in this world or in any world,\nis worthy of sacrificial offerings.\n[474]\nThe Tathāgata has no deceit, has no conceit, is devoid of greed,\ndoes not grasp things as being ours,\nhas no expectation, has dispelled anger,\nhas completely extinguished the defilements that cause burning,\nis a brahmin who has truly washed away evil,\nhaving abandoned the stain that is sorrow, is worthy of sacrificial offerings.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 773,
+      "old": "vagga]\n615\n5. Māgha Sutta\n[504]\n[505]\n[506]\n[507]\n[508]\n[509]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people free from lust, with faculties well steadfast,\nfreed from defilements, like the moon freed from Rahu's grasp.\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who are peaceful, free from lust, without anger,\nwho have no destination because they have abandoned the five aggregates in this world.\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who have abandoned birth and death entirely,\nhaving transcended all doubt.\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who have themselves as a refuge, without defilements of concern,\nfreed in all dhammas, wandering in the world.\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who clearly know the aggregates, sense bases, and so forth\nin accordance with reality, that\nthis is the last birth, there is no further existence.\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto one who has completed the Vedas, delights in jhāna,\nis mindful, has attained full enlightenment,\na refuge for many deities and human beings.",
+      "new": "vagga]\n615\n5. Māgha Sutta\n[504]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people free from lust, with faculties well steadfast,\nfreed from defilements, like the moon freed from Rahu's grasp.\n[505]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who are peaceful, free from lust, without anger,\nwho have no destination because they have abandoned the five aggregates in this world.\n[506]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who have abandoned birth and death entirely,\nhaving transcended all doubt.\n[507]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who have themselves as a refuge, without defilements of concern,\nfreed in all dhammas, wandering in the world.\n[508]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto those people who clearly know the aggregates, sense bases, and so forth\nin accordance with reality, that\nthis is the last birth, there is no further existence.\n[509]\nA brahmin seeking merit should make offerings,\nproviding gifts of things to be offered suitable to the occasion,\nto one who has completed the Vedas, delights in jhāna,\nis mindful, has attained full enlightenment,\na refuge for many deities and human beings.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 806,
+      "old": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[3. Mahā\n648\n[614]\n[615]\n[616]\n[617]\n[618]\n[619]\n[620]\n[621]\nThat is, there is no defining as being a brahmin, being a khattiya, and so on,\nby the hair, the head, the ears, the eyes, the face, the nose, the lips, the eyebrows,\nthe neck, the shoulders, the belly, the back, the hips, the chest,\nthe groin, the generative organs,\nthe hands, the feet, the fingers, the nails, the shins, the thighs,\nthe complexion, or the voice.\nAmong human beings, therefore, there is no bodily form\ndiffering greatly according to birth\nas in other kinds of births at all.\nAmong human beings, there are no individual characteristics in the body of each person,\nand among human beings, different designations as brahmin, khattiya, and so on,\nare designated merely by conventional usage.\nWhoever among human beings makes a living dependent on cattle farming,\nVāseṭṭha, know this:\nthat person is called a farmer, not called a brahmin.\nWhoever among human beings makes a living\nby various crafts of manual artistry,\nVāseṭṭha, know this:\nthat person is called a craftsman, not called a brahmin.\nWhoever among human beings makes a living dependent on trade,\nVāseṭṭha, know this:\nthat person is called a merchant, not called a brahmin.\nWhoever among human beings makes a living by serving others,\nVāseṭṭha, know this:\nthat person is called a servant, not called a brahmin.",
+      "new": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[3. Mahā\n648\n[614]\nThat is, there is no defining as being a brahmin, being a khattiya, and so on,\nby the hair, the head, the ears, the eyes, the face, the nose, the lips, the eyebrows,\n[615]\nthe neck, the shoulders, the belly, the back, the hips, the chest,\nthe groin, the generative organs,\n[616]\nthe hands, the feet, the fingers, the nails, the shins, the thighs,\nthe complexion, or the voice.\nAmong human beings, therefore, there is no bodily form\ndiffering greatly according to birth\nas in other kinds of births at all.\n[617]\nAmong human beings, there are no individual characteristics in the body of each person,\nand among human beings, different designations as brahmin, khattiya, and so on,\nare designated merely by conventional usage.\n[618]\nWhoever among human beings makes a living dependent on cattle farming,\nVāseṭṭha, know this:\nthat person is called a farmer, not called a brahmin.\n[619]\nWhoever among human beings makes a living\nby various crafts of manual artistry,\nVāseṭṭha, know this:\nthat person is called a craftsman, not called a brahmin.\n[620]\nWhoever among human beings makes a living dependent on trade,\nVāseṭṭha, know this:\nthat person is called a merchant, not called a brahmin.\n[621]\nWhoever among human beings makes a living by serving others,\nVāseṭṭha, know this:\nthat person is called a servant, not called a brahmin.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 809,
+      "old": "vagga]\n651\n9. Vāseṭṭhasutta\n[636]\n[637]\n[638]\n[639]\n[640]\n[641]\n[642]\n[643]\nOne who is not hostile among hostile people,\npeaceful among those who like to bring trouble on themselves,\nnot clinging among those who cling,\nI call a brahmin.\nWhoever causes lust, irritation, delusion, conceit, and denigration to drop away,\nlike a mustard seed dropping from the point of a needle,\nI call that one a brahmin.\nOne who speaks words that are not harsh, that convey meaning,\nthat are true, that do not cause anyone annoyance,\nI call a brahmin.\nWhoever in this world does not take what has not been given by the owner,\nwhether long or short, small or great, beautiful or unbeautiful,\nI call that one a brahmin.\nWhoever has no longing in this world and the next world,\nfree from longing, free from yoga,\nI call that one a brahmin.\nWhoever has no yearning, has ended doubt because of clear understanding,\nplunging into the deathless, having attained it,\nI call that one a brahmin.\nWhoever in this world has abandoned both merit and evil,\nhas escaped from the defilement of fetters, is not corrupted,\nfree from the defilement that is like dust, is pure,\nI call that one a brahmin.\nOne who is pure like the bright moon,\nhaving a clear mind that is not turbid,\nbeing one whose delight in existence has ended,\nI call a brahmin.",
+      "new": "vagga]\n651\n9. Vāseṭṭhasutta\n[636]\nOne who is not hostile among hostile people,\npeaceful among those who like to bring trouble on themselves,\nnot clinging among those who cling,\nI call a brahmin.\n[637]\nWhoever causes lust, irritation, delusion, conceit, and denigration to drop away,\nlike a mustard seed dropping from the point of a needle,\nI call that one a brahmin.\n[638]\nOne who speaks words that are not harsh, that convey meaning,\nthat are true, that do not cause anyone annoyance,\nI call a brahmin.\n[639]\nWhoever in this world does not take what has not been given by the owner,\nwhether long or short, small or great, beautiful or unbeautiful,\nI call that one a brahmin.\n[640]\nWhoever has no longing in this world and the next world,\nfree from longing, free from yoga,\nI call that one a brahmin.\n[641]\nWhoever has no yearning, has ended doubt because of clear understanding,\nplunging into the deathless, having attained it,\nI call that one a brahmin.\n[642]\nWhoever in this world has abandoned both merit and evil,\nhas escaped from the defilement of fetters, is not corrupted,\nfree from the defilement that is like dust, is pure,\nI call that one a brahmin.\n[643]\nOne who is pure like the bright moon,\nhaving a clear mind that is not turbid,\nbeing one whose delight in existence has ended,\nI call a brahmin.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 811,
+      "old": "vagga]\n653\n\n9. Vāseṭṭha Sutta\n[649]\n[650]\n[651]\n[652]\n[653]\n[654]\n[655]\novercoming the whole world, being valiant,\nthat person I call a brahmin.\nWhoever knows the passing away and the arising\nof beings in every way,\nthat person who is unattached, well-gone,\nand awakened, I call a brahmin.\nWhose destination devas, gandhabbas, and humans cannot know,\nthat person who is an arahant whose taints are destroyed, I call a brahmin.\nWhoever has no defilements of concern\nin the past, present, and future,\nthat person who has no defilements of concern,\nfree from clinging, I call a brahmin.\nThe bold, the noble, the valiant,\nthe seeker of great virtue, the purified,\nthe unshakable, the cleansed, and the awakened,\nI call a brahmin.\nWhoever remembers past births, sees heaven and the plane of misery,\nand has attained the state that is the end of birth,\nthat person I call a brahmin.\nIndeed, the names and clans assigned to each other\nare merely worldly designations.\nNames and clans exist because they have been acknowledged in succession,\ndesignated by relatives at each birth.\nThese names and clans designated and used in calling one another\nare a view deeply ingrained for a long time in the hearts of people who do not know the truth.\nNot knowing, they say that a person is a brahmin by birth.",
+      "new": "vagga]\n653\n\n9. Vāseṭṭha Sutta\novercoming the whole world, being valiant,\nthat person I call a brahmin.\n[649]\nWhoever knows the passing away and the arising\nof beings in every way,\nthat person who is unattached, well-gone,\nand awakened, I call a brahmin.\n[650]\nWhose destination devas, gandhabbas, and humans cannot know,\nthat person who is an arahant whose taints are destroyed, I call a brahmin.\n[651]\nWhoever has no defilements of concern\nin the past, present, and future,\nthat person who has no defilements of concern,\nfree from clinging, I call a brahmin.\n[652]\nThe bold, the noble, the valiant,\nthe seeker of great virtue, the purified,\nthe unshakable, the cleansed, and the awakened,\nI call a brahmin.\n[653]\nWhoever remembers past births, sees heaven and the plane of misery,\nand has attained the state that is the end of birth,\nthat person I call a brahmin.\n[654]\nIndeed, the names and clans assigned to each other\nare merely worldly designations.\nNames and clans exist because they have been acknowledged in succession,\ndesignated by relatives at each birth.\n[655]\nThese names and clans designated and used in calling one another\nare a view deeply ingrained for a long time in the hearts of people who do not know the truth.\nNot knowing, they say that a person is a brahmin by birth.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 827,
+      "old": "Vagga]\n669\n11. Nālaka Sutta\n[714]\n[715]\n[716]\n[717]\n[718]\n[719]\nThat sage, having wandered for alms, should immediately go to the edge of the forest,\nstanding or sitting at the foot of a tree at that forest edge.\nThat sage should strive in jhāna, possessing wisdom,\ndelighting solely in the edge of the forest;\nhe should contemplate, causing himself to delight greatly at the foot of that tree.\nThereafter, when the night has brightened,\nthe sage should enter the vicinity of the village.\nHe should not delight in accepting an invitation to eat at a house,\nnor food that they bring from a house to offer specifically.\nThe sage, having arrived at the village,\nshould not hastily enter the house of a supporting family;\none who cuts off conversation, he should not speak words concerning the search for food.\nThat sage thinks, \"Whatever we have obtained is all entirely beneficial;\neven if we do not obtain anything, it is good\"; having thought thus,\nhe is steadfast because of both obtaining and not obtaining,\nreturning to his own dwelling,\njust as a person looking for fruit goes to a tree.\nThat sage wandering carrying his bowl,\nnot being mute, regards himself as though mute;\nhe should not despise a gift as small,\nhe should not look down upon the donor who gives.",
+      "new": "Vagga]\n669\n11. Nālaka Sutta\n[714]\nThat sage, having wandered for alms, should immediately go to the edge of the forest,\nstanding or sitting at the foot of a tree at that forest edge.\n[715]\nThat sage should strive in jhāna, possessing wisdom,\ndelighting solely in the edge of the forest;\nhe should contemplate, causing himself to delight greatly at the foot of that tree.\n[716]\nThereafter, when the night has brightened,\nthe sage should enter the vicinity of the village.\nHe should not delight in accepting an invitation to eat at a house,\nnor food that they bring from a house to offer specifically.\n[717]\nThe sage, having arrived at the village,\nshould not hastily enter the house of a supporting family;\none who cuts off conversation, he should not speak words concerning the search for food.\n[718]\nThat sage thinks, \"Whatever we have obtained is all entirely beneficial;\neven if we do not obtain anything, it is good\"; having thought thus,\nhe is steadfast because of both obtaining and not obtaining,\nreturning to his own dwelling,\njust as a person looking for fruit goes to a tree.\n[719]\nThat sage wandering carrying his bowl,\nnot being mute, regards himself as though mute;\nhe should not despise a gift as small,\nhe should not look down upon the donor who gives.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 829,
+      "old": "Vagga]\n671\n11. Nālaka Sutta\n[724]\n[725]\n[726]\n[727]\n[728]\nOne should train for sitting quietly alone\nand for developing an ascetic's mental cultivation.\nThe state of a sage has been declared entirely by us.\nIf you will delight in being alone,\nyour renown will become apparent in all ten directions.\nHaving heard the praise of the wise\nwho meditate and are completely cut off from sensual pleasures,\nthereafter, one should make shame and faith even greater;\nonly then can one be counted as our disciple.\nYou will clearly understand those words we have spoken\nby comparing rivers with canals and marshes:\nsmall rivers flow with a loud roar,\nwhile great rivers flow quietly and peacefully.\nWhatever is deficient, that makes noise.\nWhatever is full, that is quiet.\nA fool can be compared to a water jar that has only half its water;\na wise person can be compared to a pool filled to the brim.\nThe ascetic Buddha, knowing words to be spoken at length that\nhave substance and are accompanied by benefit, therefore taught the Dhamma;\nknowing, he was able to speak much.",
+      "new": "Vagga]\n671\n11. Nālaka Sutta\n[724]\nOne should train for sitting quietly alone\nand for developing an ascetic's mental cultivation.\nThe state of a sage has been declared entirely by us.\nIf you will delight in being alone,\nyour renown will become apparent in all ten directions.\n[725]\nHaving heard the praise of the wise\nwho meditate and are completely cut off from sensual pleasures,\nthereafter, one should make shame and faith even greater;\nonly then can one be counted as our disciple.\n[726]\nYou will clearly understand those words we have spoken\nby comparing rivers with canals and marshes:\nsmall rivers flow with a loud roar,\nwhile great rivers flow quietly and peacefully.\n[727]\nWhatever is deficient, that makes noise.\nWhatever is full, that is quiet.\nA fool can be compared to a water jar that has only half its water;\na wise person can be compared to a pool filled to the brim.\n[728]\nThe ascetic Buddha, knowing words to be spoken at length that\nhave substance and are accompanied by benefit, therefore taught the Dhamma;\nknowing, he was able to speak much.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 858,
+      "old": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[4. Aṭṭhaka\n700\n\n[832]\n[833]\n[834]\n[835]\n[836]\n[837]\nThose ascetics and brahmins, being desirous of speaking,\nhaving entered into an assembly, pair off and accuse one another of being fools.\nThose ascetics and brahmins, relying upon other things,\nspeak words of dispute.\nDesiring praise, they extol themselves as being clever.\nA person engaging in speech (to speak) in the midst of an assembly,\ndesiring praise, becomes hesitant;\nis disconcerted when refuted and cast down;\nbecomes angry because of criticism and seeks excuses.\nWhen the assembly investigating the problem declares his assertion to be low,\nrefuted and cast down,\ndeprived of his assertion, he laments and grieves,\nsighing: He has surpassed us.\nThese disputes have arisen among ascetics.\nDelight and displeasure exist in these disputes.\nSeeing this drawback, one should refrain from words of dispute,\nfor there is no other benefit than the attainment of praise.\nOr if, having made an assertion in the midst of an assembly,\none receives praise because of that view of one's own,\nhe laughs and becomes elated by that benefit of victory,\nbecause he has attained the benefit as his mind intended.\nArrogance becomes the ground for his crushing defeat;\ntherefore he speaks words of conceit and words of contempt.\nSeeing this drawback, one should not engage in dispute,\nfor the clever do not speak of purity\nby that dispute.",
+      "new": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[4. Aṭṭhaka\n700\n[832]\nThose ascetics and brahmins, being desirous of speaking,\nhaving entered into an assembly, pair off and accuse one another of being fools.\nThose ascetics and brahmins, relying upon other things,\nspeak words of dispute.\nDesiring praise, they extol themselves as being clever.\n[833]\nA person engaging in speech (to speak) in the midst of an assembly,\ndesiring praise, becomes hesitant;\nis disconcerted when refuted and cast down;\nbecomes angry because of criticism and seeks excuses.\n[834]\nWhen the assembly investigating the problem declares his assertion to be low,\nrefuted and cast down,\ndeprived of his assertion, he laments and grieves,\nsighing: He has surpassed us.\n[835]\nThese disputes have arisen among ascetics.\nDelight and displeasure exist in these disputes.\nSeeing this drawback, one should refrain from words of dispute,\nfor there is no other benefit than the attainment of praise.\n[836]\nOr if, having made an assertion in the midst of an assembly,\none receives praise because of that view of one's own,\nhe laughs and becomes elated by that benefit of victory,\nbecause he has attained the benefit as his mind intended.\n[837]\nArrogance becomes the ground for his crushing defeat;\ntherefore he speaks words of conceit and words of contempt.\nSeeing this drawback, one should not engage in dispute,\nfor the clever do not speak of purity\nby that dispute.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 878,
+      "old": "720\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[4. Aṭṭhaka\n[914]\n[915]\n[916]\n[917]\n[918]\nKnowledge by which others could guide him does not exist for the brahmin.\nHaving settled his mind, adherence to dhammas does not exist either.\nTherefore, the brahmin has overcome disputes.\nTruly, the brahmin does not see any other dhamma as excellent.\nSome ascetics and brahmins believe in purity because of a view, saying:\n\"We know, we see this purity to be real.\"\nIf one ascetic or brahmin has seen,\nwhat benefit would there be through that seeing to those ascetics and brahmins?\nBecause those ascetics and brahmins have overshot (the path of purity),\nthey speak of purity through another seeing.\nA person, when seeing, sees mind and matter,\nor having seen, knows only that very mind and matter.\nA person sees mind and matter indeed, sometimes much, sometimes little.\nEven so, the wise do not speak of purity\nbecause of the seeing of that mind and matter.\nA person who usually speaks with strong conviction\nis not someone who could easily be guided by anyone.\nHe is one who exalts a view that has been determined.\nRelying on whatever teacher, he says that that teacher is good because of that view.\nThat person who speaks of purity has seen what is real in that view.\nThe brahmin, having investigated, does not enter into determination,\ndoes not run along with views, and is not bound by craving or views because of knowledge.\nThat brahmin, having known, remains equanimous toward conventional views arisen from an ordinary person,\nwhile other ascetics and brahmins hold firmly to them.",
+      "new": "720\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[4. Aṭṭhaka\n[914]\nKnowledge by which others could guide him does not exist for the brahmin.\nHaving settled his mind, adherence to dhammas does not exist either.\nTherefore, the brahmin has overcome disputes.\nTruly, the brahmin does not see any other dhamma as excellent.\n[915]\nSome ascetics and brahmins believe in purity because of a view, saying:\n\"We know, we see this purity to be real.\"\nIf one ascetic or brahmin has seen,\nwhat benefit would there be through that seeing to those ascetics and brahmins?\nBecause those ascetics and brahmins have overshot (the path of purity),\nthey speak of purity through another seeing.\n[916]\nA person, when seeing, sees mind and matter,\nor having seen, knows only that very mind and matter.\nA person sees mind and matter indeed, sometimes much, sometimes little.\nEven so, the wise do not speak of purity\nbecause of the seeing of that mind and matter.\n[917]\nA person who usually speaks with strong conviction\nis not someone who could easily be guided by anyone.\nHe is one who exalts a view that has been determined.\nRelying on whatever teacher, he says that that teacher is good because of that view.\nThat person who speaks of purity has seen what is real in that view.\n[918]\nThe brahmin, having investigated, does not enter into determination,\ndoes not run along with views, and is not bound by craving or views because of knowledge.\nThat brahmin, having known, remains equanimous toward conventional views arisen from an ordinary person,\nwhile other ascetics and brahmins hold firmly to them.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 897,
+      "old": "Vagga]\nVatthukathā\n739\n[1005]\n[1006]\n[1007]\n[1008]\n[1009]\n(Brahmin Bāvarī said:)\nThe fact that any Blessed One appears frequently in the world\nis difficult to find.\nToday, that Blessed One\nhas arisen in the world, renowned by the name of the Sambuddha.\nMay you all hasten to Sāvatthī, approach the Sambuddha,\nthe highest among all gods and human beings.\n(The young men asked:)\nO brahmin, if we find him,\nhow shall we know that he is the Buddha?\nPlease tell the way to recognize him\nto us who do not know as well.\n(Brahmin Bāvarī said:)\nNow, the thirty-two marks of a Great Man,\nwhich have been handed down in the mantras,\nare clearly and completely declared by them in due order that:\nWhatever person has those marks of a Great Man in himself,\nthat person has only two destinies;\nthere is no third destiny at all.\nThat is, if that person lives a household life, he would possess this earth,\nruling by Dhamma, without needing to use punishment, without needing to use a weapon.",
+      "new": "Vagga]\nVatthukathā\n739\n[1005]\n(Brahmin Bāvarī said:)\nThe fact that any Blessed One appears frequently in the world\nis difficult to find.\nToday, that Blessed One\nhas arisen in the world, renowned by the name of the Sambuddha.\nMay you all hasten to Sāvatthī, approach the Sambuddha,\nthe highest among all gods and human beings.\n[1006]\n(The young men asked:)\nO brahmin, if we find him,\nhow shall we know that he is the Buddha?\nPlease tell the way to recognize him\nto us who do not know as well.\n[1007]\n(Brahmin Bāvarī said:)\nNow, the thirty-two marks of a Great Man,\nwhich have been handed down in the mantras,\nare clearly and completely declared by them in due order that:\n[1008]\nWhatever person has those marks of a Great Man in himself,\nthat person has only two destinies;\nthere is no third destiny at all.\n[1009]\nThat is, if that person lives a household life, he would possess this earth,\nruling by Dhamma, without needing to use punishment, without needing to use a weapon.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 901,
+      "old": "vagga]\nVatthukathā\n743\n[1028]\n[1029]\n[1030]\n[1031]\n[1032]\nis said to have attained perfection in his own doctrine,\nteaching the mantras to 500 disciples.\n(The youth Ajita asked:)\nO You who are supreme among men, who have cut off craving,\nmay You proclaim the clarity\nof the characteristics of the brahmin Bāvarī,\nso that we may have no doubt.\n(The Blessed One answered:)\nThat brahmin can cover his face with his tongue,\nhas an uṇṇālom between his eyebrows,\nand has his privities concealed in a sheath.\nKnow it thus, young man.\nAll the people, not hearing anyone ask any question,\nhearing only the questions answered by the Buddha,\nrejoiced, raised their hands in reverent salutation, and thought variously:\nWho can it be, a deva, a Brahmā,\nor Indra, the lord of Sujā, who, when asking questions with his mind,\nto whom did the Blessed One answer those questions?\n(The youth Ajita said:)\nThe brahmin Bāvarī asks about the head\nand the dhamma causing the head to fall off.\nO Blessed One, seeker of great virtue,",
+      "new": "vagga]\nVatthukathā\n743\nis said to have attained perfection in his own doctrine,\nteaching the mantras to 500 disciples.\n[1028]\n(The youth Ajita asked:)\nO You who are supreme among men, who have cut off craving,\nmay You proclaim the clarity\nof the characteristics of the brahmin Bāvarī,\nso that we may have no doubt.\n[1029]\n(The Blessed One answered:)\nThat brahmin can cover his face with his tongue,\nhas an uṇṇālom between his eyebrows,\nand has his privities concealed in a sheath.\nKnow it thus, young man.\n[1030]\nAll the people, not hearing anyone ask any question,\nhearing only the questions answered by the Buddha,\nrejoiced, raised their hands in reverent salutation, and thought variously:\n[1031]\nWho can it be, a deva, a Brahmā,\nor Indra, the lord of Sujā, who, when asking questions with his mind,\nto whom did the Blessed One answer those questions?\n[1032]\n(The youth Ajita said:)\nThe brahmin Bāvarī asks about the head\nand the dhamma causing the head to fall off.\nO Blessed One, seeker of great virtue,",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 912,
+      "old": "754\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1067]\n[1068]\n[1069]\nWhatever mortal here possesses wisdom, has mastered the Vedas,\nhas cast off the defilements that are bonds in this low and high existence,\nthat mortal is one free from craving, without suffering, without hope.\nI say that that mortal has crossed over birth and aging.\nThe Fourth Question of the Young Man Mettagū is concluded.\n5. Dhotakamāṇavapañhā¹\nOn the Question of the Young Man Dhotaka\n(The young man Dhotaka asked as follows:)\nO Blessed One, I ask you.\nMay you please answer that question for me.\nO you who seek great virtue,\nI exceedingly wish to hear your words.\nHaving heard your voice,\na person trains in the Dhamma² that is the cause for the cessation of defilements for oneself.\n(The Blessed One answered: Dhotaka,)\nIf so, you who possess wisdom protecting yourself,\nmindful, should make effort right here.\nHaving heard the voice from here,\none should train in the Dhamma that is the cause for the cessation of defilements for oneself.\n\n¹ See comparative Khū.Cū. (Thai) 30/86-93/18-20\n² Trains in the Dhamma means trains in the training of higher virtue, the training of higher mind, and the training of higher wisdom (Khū.Cū. (Thai) 30/31/159)",
+      "new": "754\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1067]\nWhatever mortal here possesses wisdom, has mastered the Vedas,\nhas cast off the defilements that are bonds in this low and high existence,\nthat mortal is one free from craving, without suffering, without hope.\nI say that that mortal has crossed over birth and aging.\nThe Fourth Question of the Young Man Mettagū is concluded.\n5. Dhotakamāṇavapañhā¹\nOn the Question of the Young Man Dhotaka\n[1068]\n(The young man Dhotaka asked as follows:)\nO Blessed One, I ask you.\nMay you please answer that question for me.\nO you who seek great virtue,\nI exceedingly wish to hear your words.\nHaving heard your voice,\na person trains in the Dhamma² that is the cause for the cessation of defilements for oneself.\n[1069]\n(The Blessed One answered: Dhotaka,)\nIf so, you who possess wisdom protecting yourself,\nmindful, should make effort right here.\nHaving heard the voice from here,\none should train in the Dhamma that is the cause for the cessation of defilements for oneself.\n\n¹ See comparative Khū.Cū. (Thai) 30/86-93/18-20\n² Trains in the Dhamma means trains in the training of higher virtue, the training of higher mind, and the training of higher wisdom (Khū.Cū. (Thai) 30/31/159)",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 927,
+      "old": "Vagga]\n769\n\n13. Udayamāṇavapañhā\n[1113]\n[1114]\n[1115]\n[1116]\nhaving reached the far shore of all dhammas.\nMay the Blessed One please declare the liberation by higher knowledge¹\nthat is the breaker of ignorance as well.\n(The Blessed One replied: Udaya,)\nWe will declare liberation by higher knowledge,\nthe abandoning of both desire for sensuality and mental pain,\nthe dispeller of sluggishness,\nand the barrier to restlessness.\nWe will declare liberation by higher knowledge, pure\nthrough equanimity and mindfulness,\npreceded by Dhamma-applied thought,\nthe breaker of ignorance.²\n(The student Udaya asked again as follows:)\nWith what is the world bound?\nWhat is the roving of that world?\nBy abandoning what, indeed, do you say is Nibbāna?\n(The Blessed One replied as follows:)\nThe world is bound by delight.\nApplied thought³ is the roving of that world.\nBecause craving is abandoned, we call it Nibbāna.\n\n¹ Liberation by higher knowledge refers to liberation through the fruit of arahantship (Aṅ.Tika.A. 2/33/115-116) and compare Khu.Cū. (Translation) 30/74-75/266-275.\n² Items 1113-5 compare Aṅ.Tika. (Translation) 20/33/186, Khu.Cū. (Translation) 30/75-76/272-277.\n³ Applied thought (vitakka) is of 9 kinds: (1) sensual applied thought (applied thought of sensuality), (2) ill will applied thought (applied thought of ill will), (3) cruelty applied thought (applied thought of harming), (4) relative-applied thought (applied thought about relatives), (5) country-applied thought (applied thought about the country), (6) god-applied thought (applied thought about deities), (7) applied thought connected with sympathy for others (applied thought connected with being compassionate toward others), (8) applied thought connected with gain, honor, and renown (applied thought connected with gain, honor, and praise), (9) applied thought connected with not being despised (applied thought connected with not being held in contempt) (Khu.Cū. (Translation) 30/78/278-279).",
+      "new": "Vagga]\n769\n\n13. Udayamāṇavapañhā\nhaving reached the far shore of all dhammas.\nMay the Blessed One please declare the liberation by higher knowledge¹\nthat is the breaker of ignorance as well.\n[1113]\n(The Blessed One replied: Udaya,)\nWe will declare liberation by higher knowledge,\nthe abandoning of both desire for sensuality and mental pain,\nthe dispeller of sluggishness,\nand the barrier to restlessness.\n[1114]\nWe will declare liberation by higher knowledge, pure\nthrough equanimity and mindfulness,\npreceded by Dhamma-applied thought,\nthe breaker of ignorance.²\n[1115]\n(The student Udaya asked again as follows:)\nWith what is the world bound?\nWhat is the roving of that world?\nBy abandoning what, indeed, do you say is Nibbāna?\n[1116]\n(The Blessed One replied as follows:)\nThe world is bound by delight.\nApplied thought³ is the roving of that world.\nBecause craving is abandoned, we call it Nibbāna.\n\n¹ Liberation by higher knowledge refers to liberation through the fruit of arahantship (Aṅ.Tika.A. 2/33/115-116) and compare Khu.Cū. (Translation) 30/74-75/266-275.\n² Items 1113-5 compare Aṅ.Tika. (Translation) 20/33/186, Khu.Cū. (Translation) 30/75-76/272-277.\n³ Applied thought (vitakka) is of 9 kinds: (1) sensual applied thought (applied thought of sensuality), (2) ill will applied thought (applied thought of ill will), (3) cruelty applied thought (applied thought of harming), (4) relative-applied thought (applied thought about relatives), (5) country-applied thought (applied thought about the country), (6) god-applied thought (applied thought about deities), (7) applied thought connected with sympathy for others (applied thought connected with being compassionate toward others), (8) applied thought connected with gain, honor, and renown (applied thought connected with gain, honor, and praise), (9) applied thought connected with not being despised (applied thought connected with not being held in contempt) (Khu.Cū. (Translation) 30/78/278-279).",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 928,
+      "old": "770\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n\n[1117]\n[1118]\n[1119]\n(The young man Udaya asked further:)\nI have come to ask the Blessed One:\nHow does a being in the world wander mindful so that consciousness completely ceases?\nMay I hear that word of Yours.\n(The Blessed One answered:)\nA being in the world does not delight in feeling internally and externally.\nWandering mindful in this way, consciousness¹ completely ceases.\nThe Thirteenth Question of the Young Man Udaya is finished.\n\n14. Posālamāṇavakapañhā²\nOn the Question of the Young Man Posāla\n(The young man Posāla asked:)\nWhichever Blessed One\nhas no craving as cause for agitation,\nhas cut off doubt, and reveals past dhammas,\nhaving a question to ask,\nI have come to that Blessed One\nwho has reached the far shore of all dhammas.\n\n¹ Consciousness refers to volitional-formation-consciousness (consciousness arising together with volitional formations) (Khup.A. 2/1118/450)\n² See Khu.Cū. (Thai) 30/137-140/32-33",
+      "new": "770\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1117]\n(The young man Udaya asked further:)\nI have come to ask the Blessed One:\nHow does a being in the world wander mindful so that consciousness completely ceases?\nMay I hear that word of Yours.\n[1118]\n(The Blessed One answered:)\nA being in the world does not delight in feeling internally and externally.\nWandering mindful in this way, consciousness¹ completely ceases.\nThe Thirteenth Question of the Young Man Udaya is finished.\n14. Posālamāṇavakapañhā²\nOn the Question of the Young Man Posāla\n[1119]\n(The young man Posāla asked:)\nWhichever Blessed One\nhas no craving as cause for agitation,\nhas cut off doubt, and reveals past dhammas,\nhaving a question to ask,\nI have come to that Blessed One\nwho has reached the far shore of all dhammas.\n\n¹ Consciousness refers to volitional-formation-consciousness (consciousness arising together with volitional formations) (Khup.A. 2/1118/450)\n² See Khu.Cū. (Thai) 30/137-140/32-33",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 931,
+      "old": "vagga]\n773\n16. Piṅgiyamāṇavapañhā\n\n[1127]\n[1128]\n[1129]\n16. Piṅgiyamāṇavapañhā¹\nOn the Problem of the Young Brahmin Piṅgiya\n(The young brahmin Piṅgiya asked thus:)\nI am aged and have no strength;\nmy complexion is not radiant, my eyes are not clear, my ears do not hear distinctly.\nMay I not be one who is bewildered and ruined in the meantime.\nMay You please tell the Dhamma that is the means to abandon birth and aging in this world,\nwhich I may comprehend clearly.\n(The Blessed One replied: Piṅgiya,)\nPeople, having seen other people distressed because of forms,\nare still negligent and pained because of forms.\nPiṅgiya, therefore, be one who is heedful,\nabandon form completely so as to not be born again.\n(The young brahmin Piṅgiya asked thus:)\nThe four cardinal directions, the four intermediate directions, the one above,\nthe one below—these make ten altogether.\nThere is not anything in the world that You have not seen, have not heard,\nhave not known, or have not clearly comprehended.\nPlease tell the Dhamma that is the means to abandon birth and aging in this world,\nwhich I may comprehend clearly.\n\n¹ Nd. Cū. (Thai) 30/145-148/34-35 and see details in Nd. Cū. (Thai) 30/89-92/324-332",
+      "new": "vagga]\n773\n16. Piṅgiyamāṇavapañhā\n16. Piṅgiyamāṇavapañhā¹\nOn the Problem of the Young Brahmin Piṅgiya\n[1127]\n(The young brahmin Piṅgiya asked thus:)\nI am aged and have no strength;\nmy complexion is not radiant, my eyes are not clear, my ears do not hear distinctly.\nMay I not be one who is bewildered and ruined in the meantime.\nMay You please tell the Dhamma that is the means to abandon birth and aging in this world,\nwhich I may comprehend clearly.\n[1128]\n(The Blessed One replied: Piṅgiya,)\nPeople, having seen other people distressed because of forms,\nare still negligent and pained because of forms.\nPiṅgiya, therefore, be one who is heedful,\nabandon form completely so as to not be born again.\n[1129]\n(The young brahmin Piṅgiya asked thus:)\nThe four cardinal directions, the four intermediate directions, the one above,\nthe one below—these make ten altogether.\nThere is not anything in the world that You have not seen, have not heard,\nhave not known, or have not clearly comprehended.\nPlease tell the Dhamma that is the means to abandon birth and aging in this world,\nwhich I may comprehend clearly.\n\n¹ Nd. Cū. (Thai) 30/145-148/34-35 and see details in Nd. Cū. (Thai) 30/89-92/324-332",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 934,
+      "old": "776\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1137]\n[1138]\n[1139]\n[1140]\nA person, when developing the highest path,\ncould go from what is not the far shore to the far shore.\n(Because) that path (leads) to reaching the far shore,\ntherefore, that path is called the Pārāyana.\n\nPārāyanānugītikāthā¹\nOn the Song of Praise in Accordance with the Dhamma that Causes One to Reach the Far Shore\n(The Venerable Piṅgiya spoke to the brahmin Bāvarī in the midst of the assembly as follows:)\nI shall recite the verse of song that causes one to reach the far shore,\njust as the Blessed One spoke it.\nThe Blessed One is free from blemish,\nof extensive wisdom, free from sensual pleasure,\nfree from defilement like a jungle, a nāga.\nJust as he saw, so he proclaimed.\nFor what reason would he speak falsehood?\nI shall speak words endowed with praise\nof the Blessed One who has abandoned blemish and delusion,\nwho has abandoned conceit and denigration, right now.\nBrahmin teacher, the Blessed One, the Buddha,\nis the dispeller of darkness, possessed of the all-seeing eye,\ngone to the end of the world, having transcended all existence,\nfree from taints, having abandoned all suffering,\nhaving a name in accordance with the truth; I have visited him.\n\n¹ Khū.Cū. (Thai) 30/156-174/38-42",
+      "new": "776\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1137]\nA person, when developing the highest path,\ncould go from what is not the far shore to the far shore.\n(Because) that path (leads) to reaching the far shore,\ntherefore, that path is called the Pārāyana.\nPārāyanānugītikāthā¹\nOn the Song of Praise in Accordance with the Dhamma that Causes One to Reach the Far Shore\n[1138]\n(The Venerable Piṅgiya spoke to the brahmin Bāvarī in the midst of the assembly as follows:)\nI shall recite the verse of song that causes one to reach the far shore,\njust as the Blessed One spoke it.\nThe Blessed One is free from blemish,\nof extensive wisdom, free from sensual pleasure,\nfree from defilement like a jungle, a nāga.\nJust as he saw, so he proclaimed.\nFor what reason would he speak falsehood?\n[1139]\nI shall speak words endowed with praise\nof the Blessed One who has abandoned blemish and delusion,\nwho has abandoned conceit and denigration, right now.\n[1140]\nBrahmin teacher, the Blessed One, the Buddha,\nis the dispeller of darkness, possessed of the all-seeing eye,\ngone to the end of the world, having transcended all existence,\nfree from taints, having abandoned all suffering,\nhaving a name in accordance with the truth; I have visited him.\n\n¹ Khū.Cū. (Thai) 30/156-174/38-42",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 936,
+      "old": "778\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1146]\n[1147]\n[1148]\n[1149]\n[1150]\nWhatever Dhamma has nothing anywhere to compare with it,\nthat Blessed One taught the Dhamma\nwhich can be seen by oneself, is timeless,\nis the end of craving, and is without danger to you.\n(The Venerable Piṅgiya spoke thus:)\nBrahmin, I\ndo not dwell apart from that Gotama,\nwho possesses abundant knowledge,\nwho possesses abundant wisdom, even for a moment.\nWhatever Dhamma has nothing anywhere to compare with it,\nthat Blessed One taught the Dhamma\nwhich can be seen by oneself, is timeless,\nis the end of craving, and is without danger to me.\nBrahmin, heedful both night and day,\nI see that Gotama the Buddha with the mind as though seeing with the eye;\nI revere him all through the night;\nI consider that to be not dwelling apart from that Blessed One.\nThese dhammas, namely, faith, rapture, mind, and mindfulness,\ndo not depart from the teaching of Gotama the Buddha.\nTo whichever direction Gotama possessing abundant wisdom goes,\nI am one inclined toward that very direction indeed.",
+      "new": "778\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1146]\nWhatever Dhamma has nothing anywhere to compare with it,\nthat Blessed One taught the Dhamma\nwhich can be seen by oneself, is timeless,\nis the end of craving, and is without danger to you.\n[1147]\n(The Venerable Piṅgiya spoke thus:)\nBrahmin, I\ndo not dwell apart from that Gotama,\nwho possesses abundant knowledge,\nwho possesses abundant wisdom, even for a moment.\n[1148]\nWhatever Dhamma has nothing anywhere to compare with it,\nthat Blessed One taught the Dhamma\nwhich can be seen by oneself, is timeless,\nis the end of craving, and is without danger to me.\n[1149]\nBrahmin, heedful both night and day,\nI see that Gotama the Buddha with the mind as though seeing with the eye;\nI revere him all through the night;\nI consider that to be not dwelling apart from that Blessed One.\n[1150]\nThese dhammas, namely, faith, rapture, mind, and mindfulness,\ndo not depart from the teaching of Gotama the Buddha.\nTo whichever direction Gotama possessing abundant wisdom goes,\nI am one inclined toward that very direction indeed.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 712,
+      "old": "554\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[227]\n[228]\n[229]\n[230]\nWhatever Dhamma the Sakyan sage, with steadfast mind, attained, which is the ending of defilement, free from lust, deathless, exquisite, there is no Dhamma whatever equal to that Dhamma. This is the exquisite jewel in the Dhamma. By this truth, may there be well-being.\nWhatever concentration the excellent Buddha praised as pure Dhamma, whatever concentration he spoke of as giving immediate result, another concentration equal to that concentration there is none. This is the exquisite jewel in the Dhamma. By this truth, may there be well-being.\nThe eight persons whom good people praise, who constitute four pairs of persons, are disciples of the Sugata, worthy of offerings. Gifts offered to those persons yield great fruit. This is the exquisite jewel in the Saṅgha. By this truth, may there be well-being.\nWhatever persons in the dispensation of the Gotama Buddha have applied themselves well, with firm minds, free from yearning, those persons are called attainers of the fruit of arahantship, who have plunged into the deathless Nibbāna, experiencing the taste of complete cessation freely gained. This is the exquisite jewel in the Saṅgha. By this truth, may there be well-being.",
+      "new": "554\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[227]\nWhatever Dhamma the Sakyan sage, with steadfast mind, attained, which is the ending of defilement, free from lust, deathless, exquisite, there is no Dhamma whatever equal to that Dhamma. This is the exquisite jewel in the Dhamma. By this truth, may there be well-being.\n[228]\nWhatever concentration the excellent Buddha praised as pure Dhamma, whatever concentration he spoke of as giving immediate result, another concentration equal to that concentration there is none. This is the exquisite jewel in the Dhamma. By this truth, may there be well-being.\n[229]\nThe eight persons whom good people praise, who constitute four pairs of persons, are disciples of the Sugata, worthy of offerings. Gifts offered to those persons yield great fruit. This is the exquisite jewel in the Saṅgha. By this truth, may there be well-being.\n[230]\nWhatever persons in the dispensation of the Gotama Buddha have applied themselves well, with firm minds, free from yearning, those persons are called attainers of the fruit of arahantship, who have plunged into the deathless Nibbāna, experiencing the taste of complete cessation freely gained. This is the exquisite jewel in the Saṅgha. By this truth, may there be well-being.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 740,
+      "old": "582\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[352]\n[353]\n[354]\n[355]\nO Blessed One endowed with effort,\nwise persons are those who generate light ¹.\nFor that reason, we understand that you\ncertainly generate light.\nWe know that you see all dhammas\nclearly, and so we have come into your presence.\nMay you please proclaim Elder Nigrodhakappa\nto us in this assembly.\nYou utter speech that is charming and pleasing,\nand you utter it with a resonant nasal voice,\nwell fashioned by great merit, fluently and softly,\njust as a royal golden goose arches its neck and calls softly and sweetly.\nAll of us monks are determined,\nwishing to hear your sweet words.\nI will reveal birth and death,\nwhich can be abandoned entirely;\nI will declare evil dhammas, which are destructive things.\nFor among all ordinary persons,\nthere is no one who can act according to one’s own wish.\nOnly those who contemplate following the Tathāgata\nare able to know or expound the Dhamma as they wish.\nO Blessed One possessing great wisdom,\nyou who possess radiant wisdom\nhave spoken the complete exposition correctly.\nI respectfully offer this veneration.\n\n¹ Light in this context refers to wisdom. (Khu.Su.A. 2/352/167)",
+      "new": "582\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[352]\nO Blessed One endowed with effort,\nwise persons are those who generate light ¹.\nFor that reason, we understand that you\ncertainly generate light.\nWe know that you see all dhammas\nclearly, and so we have come into your presence.\nMay you please proclaim Elder Nigrodhakappa\nto us in this assembly.\n[353]\nYou utter speech that is charming and pleasing,\nand you utter it with a resonant nasal voice,\nwell fashioned by great merit, fluently and softly,\njust as a royal golden goose arches its neck and calls softly and sweetly.\nAll of us monks are determined,\nwishing to hear your sweet words.\n[354]\nI will reveal birth and death,\nwhich can be abandoned entirely;\nI will declare evil dhammas, which are destructive things.\nFor among all ordinary persons,\nthere is no one who can act according to one’s own wish.\nOnly those who contemplate following the Tathāgata\nare able to know or expound the Dhamma as they wish.\n[355]\nO Blessed One possessing great wisdom,\nyou who possess radiant wisdom\nhave spoken the complete exposition correctly.\nI respectfully offer this veneration.\n\n¹ Light in this context refers to wisdom. (Khu.Su.A. 2/352/167)",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 748,
+      "old": "590\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[385]\n[386]\n[387]\n[388]\nElder brahmins\nwho are accustomed to propounding whichever views,\nand other brahmins who consider:\nWe are ones who are accustomed to debating,\nall those people solely obtain benefit from you.\nBlessed One,\nthis Dhamma¹ that you have well and subtly expounded,\nand which truly produces happiness,\nall of us intend to listen to that Dhamma.\nO Buddha most supreme,\nplease prophesy the questions\nthat we have asked.\nAll these bhikkhus together with the lay followers,\nwho sit assembled here in order to desire to hear,\nwill intend to listen to the Dhamma that the Blessed One,\nwho is unstained, has realized,\njust as the gods each intend to listen to the well-spoken words of Lord Vāsava.\n(The Blessed One spoke thus:)\nBhikkhus, you all should intend to listen to me.\nI will cause you to hear the Dhamma, which is the practice for eliminating defilements.\nAnd may all of you practice that Dhamma.\nA wise bhikkhu who considers and sees the benefit\nshould conduct himself in every posture that is suitable for a renunciant.\n\n¹ In this context, Dhamma refers to the 37 factors of enlightenment (Khuddakanikāya Suttanipāta Aṭṭhakathā 2/386/193)",
+      "new": "590\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n[385]\nElder brahmins\nwho are accustomed to propounding whichever views,\nand other brahmins who consider:\nWe are ones who are accustomed to debating,\nall those people solely obtain benefit from you.\n[386]\nBlessed One,\nthis Dhamma¹ that you have well and subtly expounded,\nand which truly produces happiness,\nall of us intend to listen to that Dhamma.\nO Buddha most supreme,\nplease prophesy the questions\nthat we have asked.\n[387]\nAll these bhikkhus together with the lay followers,\nwho sit assembled here in order to desire to hear,\nwill intend to listen to the Dhamma that the Blessed One,\nwho is unstained, has realized,\njust as the gods each intend to listen to the well-spoken words of Lord Vāsava.\n[388]\n(The Blessed One spoke thus:)\nBhikkhus, you all should intend to listen to me.\nI will cause you to hear the Dhamma, which is the practice for eliminating defilements.\nAnd may all of you practice that Dhamma.\nA wise bhikkhu who considers and sees the benefit\nshould conduct himself in every posture that is suitable for a renunciant.\n\n¹ In this context, Dhamma refers to the 37 factors of enlightenment (Khuddakanikāya Suttanipāta Aṭṭhakathā 2/386/193)",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, using the number of Thai lines printed under it (the English has one line per Thai line)."
+    },
+    {
+      "pdf_page": 793,
+      "old": "7. Sela Sutta\n635\nSela the Brahmin and His Disciples Ask for the Going Forth and Higher Ordination\nSela the brahmin thought, “The ascetic Gotama is fully endowed with the thirty-two marks of a Great Man, without deficiency. But we do not yet know whether he is truly the Buddha or not. We have heard the words of brahmins who were aged, elders, teachers, and teachers' teachers, instructing that the Blessed Ones, the Arahants, the Fully Enlightened Ones, reveal themselves when someone speaks in praise of their virtues. What if I were to praise the ascetic Gotama in his presence with suitable verses?”\nHaving thought thus, Sela the brahmin then extolled the Blessed One to his face with suitable verses:\n[554]\nVenerable Blessed One, you have arisen well,\npossessing energy, with a perfect physical body,\nradiating beautiful light, exceedingly pleasant to behold,\nwith a complexion glowing like gold,\nwith clean, white eye-teeth.\n[555]\n[556]\n[557]\nFor the marks of a Great Man\nthat appear in a Great Man\nare all fully present in your body.\nYou have clear eyes, a radiant face,\na tall, large, upright body,\nendowed with majesty, shining in the midst of the community of ascetics\njust like the sun shining.\nYou are a bhikkhu possessing lovely, admirable qualities,\nwith a complexion radiant like gold.\nPossessing such a noble caste,\nwhy remain an ascetic?\nvagga]",
+      "new": "7. Sela Sutta\n635\nSela the Brahmin and His Disciples Ask for the Going Forth and Higher Ordination\nSela the brahmin thought, “The ascetic Gotama is fully endowed with the thirty-two marks of a Great Man, without deficiency. But we do not yet know whether he is truly the Buddha or not. We have heard the words of brahmins who were aged, elders, teachers, and teachers' teachers, instructing that the Blessed Ones, the Arahants, the Fully Enlightened Ones, reveal themselves when someone speaks in praise of their virtues. What if I were to praise the ascetic Gotama in his presence with suitable verses?”\nHaving thought thus, Sela the brahmin then extolled the Blessed One to his face with suitable verses:\n[554]\nVenerable Blessed One, you have arisen well,\npossessing energy, with a perfect physical body,\nradiating beautiful light, exceedingly pleasant to behold,\nwith a complexion glowing like gold,\nwith clean, white eye-teeth.\n[555]\nFor the marks of a Great Man\nthat appear in a Great Man\nare all fully present in your body.\n[556]\nYou have clear eyes, a radiant face,\na tall, large, upright body,\nendowed with majesty, shining in the midst of the community of ascetics\njust like the sun shining.\n[557]\nYou are a bhikkhu possessing lovely, admirable qualities,\nwith a complexion radiant like gold.\nPossessing such a noble caste,\nwhy remain an ascetic?\nvagga]",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 819,
+      "old": "10. Kokālikasutta\n661\n[673]\n[674]\n[675]\n[676]\n[677]\nThe foolish person who likes to do coarse evil deeds\nwill experience suffering that they receive in the other world.\nThe doer of evil deeds enters a place where the hell-wardens\nhook them with sharp iron hooks,\nimpale them on sharp iron stakes,\nand they have glowing red-hot iron balls as food,\nfitting for the evil, fitting for the evil deeds they have done.\nThe hell-wardens, when speaking with hell-beings, speak harshly.\nThose hell-beings cannot run away,\nnor can they enter to seek help;\nthey thus lie down on spread-out burning embers,\nentering into a blazing mass of fire.\nThe hell-wardens wrap the hell-beings in an iron net\nand then strike them with iron hammers in those various places.\nThe hell-beings enter a dense, dark smoky mist hell\nwhich covers and pervades all over like a mass of mist.\nAfter that, those hell-beings\nenter the Lohakumbhī hell with blazing flames,\nfloating up and down while being burned by fire\nin that fiery iron cauldron for a very long time.\nThe hell-beings who regularly do coarse evil deeds,\nwhichever direction they turn to flee,\nare still burned by the fire\nin the red-hot iron cauldron mixed with pus and blood,\nexperiencing bitter hardship,\nand are repeatedly sullied with pus and blood in that Lohakumbhī hell.\nvagga]",
+      "new": "10. Kokālikasutta\n661\nThe foolish person who likes to do coarse evil deeds\nwill experience suffering that they receive in the other world.\n[673]\nThe doer of evil deeds enters a place where the hell-wardens\nhook them with sharp iron hooks,\nimpale them on sharp iron stakes,\nand they have glowing red-hot iron balls as food,\nfitting for the evil, fitting for the evil deeds they have done.\n[674]\nThe hell-wardens, when speaking with hell-beings, speak harshly.\nThose hell-beings cannot run away,\nnor can they enter to seek help;\nthey thus lie down on spread-out burning embers,\nentering into a blazing mass of fire.\n[675]\nThe hell-wardens wrap the hell-beings in an iron net\nand then strike them with iron hammers in those various places.\nThe hell-beings enter a dense, dark smoky mist hell\nwhich covers and pervades all over like a mass of mist.\n[676]\nAfter that, those hell-beings\nenter the Lohakumbhī hell with blazing flames,\nfloating up and down while being burned by fire\nin that fiery iron cauldron for a very long time.\n[677]\nThe hell-beings who regularly do coarse evil deeds,\nwhichever direction they turn to flee,\nare still burned by the fire\nin the red-hot iron cauldron mixed with pus and blood,\nexperiencing bitter hardship,\nand are repeatedly sullied with pus and blood in that Lohakumbhī hell.\nvagga]",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 895,
+      "old": "Vagga]\nVatthukathā\n737\n\n[996]\n\n[997]\n\n[998]\n\n[999]\nPlease tell me that matter as well.\nI wish to hear your answer.\n(The deity said:)\nEven I do not know about the head\nand the dhamma that causes the head to split open.\nI have no knowledge in this matter.\nThe matter of the head and the dhamma that causes the head to split open\nis the domain of the Victorious Lord alone.\n(The brahmin Bāvarī said:)\nDeity, who then in this earth-circle\nknows about the head and the dhamma that is the cause for the head to split open?\nPlease tell me of that person as well.\n(The deity said:)\nThe son of the Sakyan lord,\nan offspring of the royal lineage of King Okkāka,\ngone forth from the city of Kapilavatthu,\nis a leader of beings in the world, a producer of radiance.\n(The deity said:)\nBrahmin, that Sakyan son\nis the Buddha, one who has reached the further shore of all dhammas,\nhaving attained all the powers of higher knowledge,\npossessing vision in all dhammas,\nhaving reached the dhamma that is the ending of all kamma,\nwith a mind inclined toward the dhamma that is the ending of acquisitions.",
+      "new": "Vatthukathā\n737\nPlease tell me that matter as well.\nI wish to hear your answer.\n[996]\n(The deity said:)\nEven I do not know about the head\nand the dhamma that causes the head to split open.\nI have no knowledge in this matter.\nThe matter of the head and the dhamma that causes the head to split open\nis the domain of the Victorious Lord alone.\n[997]\n(The brahmin Bāvarī said:)\nDeity, who then in this earth-circle\nknows about the head and the dhamma that is the cause for the head to split open?\nPlease tell me of that person as well.\n[998]\n(The deity said:)\nThe son of the Sakyan lord,\nan offspring of the royal lineage of King Okkāka,\ngone forth from the city of Kapilavatthu,\nis a leader of beings in the world, a producer of radiance.\n[999]\n(The deity said:)\nBrahmin, that Sakyan son\nis the Buddha, one who has reached the further shore of all dhammas,\nhaving attained all the powers of higher knowledge,\npossessing vision in all dhammas,\nhaving reached the dhamma that is the ending of all kamma,\nwith a mind inclined toward the dhamma that is the ending of acquisitions.\nVagga]",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 908,
+      "old": "750\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n[1053]\n[1054]\n[1055]\nBlessed One, I ask that question of you. Please answer that question for me.\n(The Blessed One replied: Puṇṇaka)\nThose people, wishing, rejoicing, desiring, offer sacrifice. Because of gain, they desire sensual pleasures. I say that those people who engage in offering sacrifice, being lustful and delighting in existence, cannot cross over birth and aging.\n(The youth Puṇṇaka asked this:)\nSir without suffering, if those people who engage in offering sacrifice cannot cross over birth and aging through sacrifices, sir without suffering, this being so, who then in the world of devas and the world of humans has crossed over birth and aging? Blessed One, I ask that question of you. Please answer that question for me.\n(The Blessed One replied: Puṇṇaka)\nI say that whatever person has no agitation in any world, having clearly understood this shore and the far shore¹ in the world, that person is tranquil, free from smoke,² without suffering, without desire, and is called one who has crossed over birth and aging.³\nThe third, the Puṇṇakamāṇavaka Question, is finished.\n\n¹ this shore and the far shore here means one’s own individual existence and the individual existence of others (Aṅ.Tika.A. 2/32/114, Khu.Cū. (tr.) 30/17/104)\n² smoke means misconduct through body, speech, and mind (Aṅ.Tika.A. 2/32/114, Khu.Cū. (tr.) 30/17/105)\n³ compare Aṅ.Tika. (tr.) 20/32/185, Aṅ.Catukka. (tr.) 21/41/70, Khu.Cū. (tr.) 30/17/103",
+      "new": "750\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\nBlessed One, I ask that question of you. Please answer that question for me.\n[1053]\n(The Blessed One replied: Puṇṇaka)\nThose people, wishing, rejoicing, desiring, offer sacrifice. Because of gain, they desire sensual pleasures. I say that those people who engage in offering sacrifice, being lustful and delighting in existence, cannot cross over birth and aging.\n[1054]\n(The youth Puṇṇaka asked this:)\nSir without suffering, if those people who engage in offering sacrifice cannot cross over birth and aging through sacrifices, sir without suffering, this being so, who then in the world of devas and the world of humans has crossed over birth and aging? Blessed One, I ask that question of you. Please answer that question for me.\n[1055]\n(The Blessed One replied: Puṇṇaka)\nI say that whatever person has no agitation in any world, having clearly understood this shore and the far shore¹ in the world, that person is tranquil, free from smoke,² without suffering, without desire, and is called one who has crossed over birth and aging.³\nThe third, the Puṇṇakamāṇavaka Question, is finished.\n\n¹ this shore and the far shore here means one’s own individual existence and the individual existence of others (Aṅ.Tika.A. 2/32/114, Khu.Cū. (tr.) 30/17/104)\n² smoke means misconduct through body, speech, and mind (Aṅ.Tika.A. 2/32/114, Khu.Cū. (tr.) 30/17/105)\n³ compare Aṅ.Tika. (tr.) 20/32/185, Aṅ.Catukka. (tr.) 21/41/70, Khu.Cū. (tr.) 30/17/103",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 921,
+      "old": "Vagga]\n763\n9. Todeyyamāṇavapañhā\n[1092]\n[1093]\n[1094]\n[1095]\nO sage, having clearly known what Dhamma, mindful, wandering,\ncould one cross over the craving named visattikā in the world?\nMay the Blessed One please declare to me (that) Dhamma which is the dispelling of craving.\n(The Blessed One answered as follows:)\nHemaka, the state of Nibbāna that is unalterable,\nthe dispelling of desire and lust\nin pleasing forms seen, heard, and cognized in this world.\nWhichever people are mindful, have known that Nibbāna,\nhave seen the Dhamma, have extinguished defilement,\nthose people are tranquil at all times,\nthey have crossed over the craving named visattikā in the world.\nThe eighth, Hemakamāṇavapañhā, is finished.\n9. Todeyyamāṇavapañhā¹\nOn the Problem of the Young Brahmin Todeyya\n(The young Brahmin Todeyya asked as follows:)\nIn whom sense pleasures do not reside,\nfor whom craving does not exist,\nand who has crossed beyond doubt,\nwhat is that person’s liberation like?\n\n¹ Compare Nd. cū. (translation) 30/113–116/26",
+      "new": "763\n9. Todeyyamāṇavapañhā\n[1092]\nO sage, having clearly known what Dhamma, mindful, wandering,\ncould one cross over the craving named visattikā in the world?\nMay the Blessed One please declare to me (that) Dhamma which is the dispelling of craving.\n[1093]\n(The Blessed One answered as follows:)\nHemaka, the state of Nibbāna that is unalterable,\nthe dispelling of desire and lust\nin pleasing forms seen, heard, and cognized in this world.\n[1094]\nWhichever people are mindful, have known that Nibbāna,\nhave seen the Dhamma, have extinguished defilement,\nthose people are tranquil at all times,\nthey have crossed over the craving named visattikā in the world.\nThe eighth, Hemakamāṇavapañhā, is finished.\n9. Todeyyamāṇavapañhā¹\nOn the Problem of the Young Brahmin Todeyya\n[1095]\n(The young Brahmin Todeyya asked as follows:)\nIn whom sense pleasures do not reside,\nfor whom craving does not exist,\nand who has crossed beyond doubt,\nwhat is that person’s liberation like?\n\n¹ Compare Nd. cū. (translation) 30/113–116/26\nVagga]",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 924,
+      "old": "766\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n11. Jatukaṇṇimāṇavapucchā¹\nOn the Question of the Young Brahmin Jatukaṇṇi\n(The young brahmin Jatukaṇṇi asked as follows:)\nO hero, I have heard that\nYou have no desire for sensual pleasures, having crossed over the flood of defilements,\nAnd so I have come to ask you who are without sensual pleasures.\nO one with conascent eyes², please tell me of the state of peace.\nO Blessed One, please tell me that true Dhamma as well.\nFurthermore, the Blessed One overcomes sensual pleasures with his majesty,\nMoving about (in postures)\nJust as the sun, possessed of radiance, shines covering the entire earth.\nO one of vast wisdom,\nPlease tell the Dhamma that is the abandonment of birth and aging in this world,\nWhich I should know clearly, to me who have little wisdom.\n(The Blessed One answered: Jatukaṇṇi)\nYou should dispel longing for sensual pleasures;\nHaving seen renunciation³ as a secure Dhamma,\nYou should cast off the defilement of worry that is held to,\nOr let there be no defilement of worry for you.\n[1103]\n[1104]\n[1105]\n\n¹ See comparative Khuddakanikāya Cūḷaniddesa (translation) 30/121–125/28–29\n² One with conascent eyes in this context means one who has the eyes that are omniscient knowledge (Khuddakanikāya Suttanipāta Commentary 2/1103/447)\n³ Renunciation in this context means Nibbāna and the practice leading to Nibbāna (Khuddakanikāya Suttanipāta Commentary 2/1105/448)",
+      "new": "766\nSutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[5. Pārāyana\n11. Jatukaṇṇimāṇavapucchā¹\nOn the Question of the Young Brahmin Jatukaṇṇi\n[1103]\n(The young brahmin Jatukaṇṇi asked as follows:)\nO hero, I have heard that\nYou have no desire for sensual pleasures, having crossed over the flood of defilements,\nAnd so I have come to ask you who are without sensual pleasures.\nO one with conascent eyes², please tell me of the state of peace.\nO Blessed One, please tell me that true Dhamma as well.\n[1104]\nFurthermore, the Blessed One overcomes sensual pleasures with his majesty,\nMoving about (in postures)\nJust as the sun, possessed of radiance, shines covering the entire earth.\nO one of vast wisdom,\nPlease tell the Dhamma that is the abandonment of birth and aging in this world,\nWhich I should know clearly, to me who have little wisdom.\n[1105]\n(The Blessed One answered: Jatukaṇṇi)\nYou should dispel longing for sensual pleasures;\nHaving seen renunciation³ as a secure Dhamma,\nYou should cast off the defilement of worry that is held to,\nOr let there be no defilement of worry for you.\n\n¹ See comparative Khuddakanikāya Cūḷaniddesa (translation) 30/121–125/28–29\n² One with conascent eyes in this context means one who has the eyes that are omniscient knowledge (Khuddakanikāya Suttanipāta Commentary 2/1103/447)\n³ Renunciation in this context means Nibbāna and the practice leading to Nibbāna (Khuddakanikāya Suttanipāta Commentary 2/1105/448)",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 935,
+      "old": "vagga]\nPārāyanānugītikāthā\n777\n\n[1141]\n\n[1142]\n\n[1143]\n\n[1144]\n\n[1145]\nJust as a bird would leave a small forest and come to resort to a great forest with abundant fruit,\neven so did I, leaving teachers of sects of narrow vision,¹\ngo to attend on the Blessed One,\nlike a swan swooping down to a great lake.\n\nBefore the teaching of Gotama,\nwhichever sect teachers used to answer me, saying:\n\"This reason was like this, it will be like this,\"\nall those answers were talk based on tradition;\nall those answers only caused various thoughts to arise.\n(I therefore took no great delight in those answers.)\n\nGotama sits as the solitary man,\ndestroying darkness, resplendent, radiating rays of light—\nGotama possessing broad knowledge,\nGotama possessing broad wisdom.\n\nWhich Dhamma has nothing anywhere to compare with it;\nwhich Blessed One taught the Dhamma\nvisible to oneself, timeless,\nthe ending of craving, without danger to me.\n(Brahmin Bāvarī spoke to Venerable Piṅgiya thus:)\n\"Venerable Piṅgiya, for what reason indeed\ndo you dwell apart from that Gotama,\nwho possesses broad knowledge, who possesses broad wisdom, even for a moment?\"\n\n¹ narrow vision in this context means having little wisdom (Khu.su.a. 2/1141/456)",
+      "new": "Pārāyanānugītikāthā\n777\n[1141]\nJust as a bird would leave a small forest and come to resort to a great forest with abundant fruit,\neven so did I, leaving teachers of sects of narrow vision,¹\ngo to attend on the Blessed One,\nlike a swan swooping down to a great lake.\n[1142]\nBefore the teaching of Gotama,\nwhichever sect teachers used to answer me, saying:\n\"This reason was like this, it will be like this,\"\nall those answers were talk based on tradition;\nall those answers only caused various thoughts to arise.\n(I therefore took no great delight in those answers.)\n[1143]\nGotama sits as the solitary man,\ndestroying darkness, resplendent, radiating rays of light—\nGotama possessing broad knowledge,\nGotama possessing broad wisdom.\n[1144]\nWhich Dhamma has nothing anywhere to compare with it;\nwhich Blessed One taught the Dhamma\nvisible to oneself, timeless,\nthe ending of craving, without danger to me.\n[1145]\n(Brahmin Bāvarī spoke to Venerable Piṅgiya thus:)\n\"Venerable Piṅgiya, for what reason indeed\ndo you dwell apart from that Gotama,\nwho possesses broad knowledge, who possesses broad wisdom, even for a moment?\"\n\n¹ narrow vision in this context means having little wisdom (Khu.su.a. 2/1141/456)\nvagga]",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse, by the number of Thai lines printed under it (or by its speaker label)."
+    },
+    {
+      "pdf_page": 728,
+      "old": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n570\n[302]\n[303]\n[304]\n[305]\n[306]\nThey practiced various observances of conduct in the world, aiming for the people to encounter happiness and safety. Later, those brahmins came to have a mistaken notion because they saw only slight happiness born of low strands of sensual pleasure: the magnificent possessions of the king and beautifully adorned women, carriages yoked with thoroughbred horses that were well decorated and exquisitely carved with patterns, and large and small houses that were well proportioned. Those mistaken brahmins desired to own that human wealth, which was vast, teeming with herds of cattle, and accompanied by groups of excellent women. Those brahmins therefore composed mantras aiming for those various riches, and then went to approach King Okkāka and addressed him: ‘Your Majesty has abundant wealth and grain. May Your Majesty offer a sacrifice! Your Majesty will have even more gems, rings, silver, gold, agricultural produce, and food.’ And when the king, who was mighty and great, consented according to the word of those brahmins, he offered sacrifices, namely, Assamedha, Purisamedha, Sammāpāsa, Vājapeyya, and Niraggaḷa.¹ When it was completed, he bestowed wealth upon those brahmins.\n\n¹ See footnote 1, page 373 in this volume.",
+      "new": "Sutta Piṭaka Khuddakanikāya Khuddakapāṭha-Dhammapada-Udāna-Itivuttaka-Suttanipāta\n[2. Cūḷa\n570\nThey practiced various observances of conduct in the world, aiming for the people to encounter happiness and safety.\n[302]\nLater, those brahmins came to have a mistaken notion because they saw only slight happiness born of low strands of sensual pleasure: the magnificent possessions of the king and beautifully adorned women,\n[303]\ncarriages yoked with thoroughbred horses that were well decorated and exquisitely carved with patterns, and large and small houses that were well proportioned.\n[304]\nThose mistaken brahmins desired to own that human wealth, which was vast, teeming with herds of cattle, and accompanied by groups of excellent women.\n[305]\nThose brahmins therefore composed mantras aiming for those various riches, and then went to approach King Okkāka and addressed him: ‘Your Majesty has abundant wealth and grain. May Your Majesty offer a sacrifice! Your Majesty will have even more gems, rings, silver, gold, agricultural produce, and food.’\n[306]\nAnd when the king, who was mighty and great, consented according to the word of those brahmins, he offered sacrifices, namely, Assamedha, Purisamedha, Sammāpāsa, Vājapeyya, and Niraggaḷa.¹ When it was completed, he bestowed wealth upon those brahmins.\n\n¹ See footnote 1, page 373 in this volume.",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse (by the stanzas the Thai prints). Text unchanged."
+    },
+    {
+      "pdf_page": 783,
+      "old": "Vagga]\n625\n6. Sabhiya Sutta\n[536]\n[537]\n[538]\nThen Sabhiya the wanderer and so on asked the Blessed One a further question:\n[539]\nA person having examined and known through wisdom the defilements that cause delay, and mentality-materiality internally within oneself, and the defilements that are the grounds for disease externally, is one liberated from all bonds that are the grounds for disease, is one who is stable, maintaining oneself in such a way, the wise call one who knows in accordance.\nIn this world, a person who abstains from all evil, who has transcended suffering in hell, possessing effort, is one who is stable, maintaining oneself in such a way, the wise call one possessing energy, determined, a sage.\nA person having cut the bond¹ that is the ground for the clinging defilements, both internally and externally, is one liberated from all bonds that are the ground for the clinging defilements, is one who is stable, maintaining oneself in such a way, the wise call a thoroughbred person.\nHaving attained what does the wise call one who has learning?\nIn what manner do the wise call a person a noble one?\nBehaving how do the wise call one who has conduct?\nAnd practicing how do the wise call one a wanderer?\nVenerable sir, I have asked; may the Blessed One please answer the question that has been asked.\n\n¹ Bond in this context refers to defilements, beginning with lust. (Khu.Su.A. 2/538/257)",
+      "new": "Vagga]\n625\n6. Sabhiya Sutta\n[536]\nA person having examined and known through wisdom the defilements that cause delay, and mentality-materiality internally within oneself, and the defilements that are the grounds for disease externally, is one liberated from all bonds that are the grounds for disease, is one who is stable, maintaining oneself in such a way, the wise call one who knows in accordance.\n[537]\nIn this world, a person who abstains from all evil, who has transcended suffering in hell, possessing effort, is one who is stable, maintaining oneself in such a way, the wise call one possessing energy, determined, a sage.\n[538]\nA person having cut the bond¹ that is the ground for the clinging defilements, both internally and externally, is one liberated from all bonds that are the ground for the clinging defilements, is one who is stable, maintaining oneself in such a way, the wise call a thoroughbred person.\nThen Sabhiya the wanderer and so on asked the Blessed One a further question:\n[539]\nHaving attained what does the wise call one who has learning?\nIn what manner do the wise call a person a noble one?\nBehaving how do the wise call one who has conduct?\nAnd practicing how do the wise call one a wanderer?\nVenerable sir, I have asked; may the Blessed One please answer the question that has been asked.\n\n¹ Bond in this context refers to defilements, beginning with lust. (Khu.Su.A. 2/538/257)",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "the page image: each [number] stands at the start of its verse, in order",
+      "basis": "the Thai text layer lists the verse numbers together; each is put back before its own verse (by the stanzas the Thai prints). Text unchanged."
+    },
+    {
+      "pdf_page": 893,
+      "old": "[983]\n[984]\n[985]\n[986]\n[987]\n5. Pārāyanavagga\nSection on the Dhamma That Leads to the Far Shore\nIntroductory Story¹\nBrahmin Bāvarī Sent Disciples to Ask Questions\nThe story of brahmin Bāvarī, who had mastered the mantras,\nwishing to be one without worry,\njourneyed away from the delightful Kosala country\nto the Dakkhiṇāpatha region.\nHe resided on the bank of the Godhāvarī River,\nwhich was the shared border between the Assaka country and the Muḷaka country,\n(maintaining life) by wandering for alms and gathering fruits.\nRelying on that very brahmin,\nthe village prospered and flourished.\nHe performed a great sacrifice\nwith the income generated from that village.\nHaving completed the worship of the great sacrifice, he returned to the hermitage.\nWhen he had returned to the hermitage,\nanother brahmin arrived.\nThe brahmin who came to meet him had feet that rubbed together as he walked,\na frightening appearance, coated teeth,\nand a head smeared with filth.\nHaving approached brahmin Bāvarī,\nhe asked for five hundred kahāpaṇas.\n\n¹ See comparative Khuddakanikāya Cūḷaniddesa (Translation) 30/1-56/1-10",
+      "new": "5. Pārāyanavagga\nSection on the Dhamma That Leads to the Far Shore\nIntroductory Story¹\nBrahmin Bāvarī Sent Disciples to Ask Questions\n[983]\nThe story of brahmin Bāvarī, who had mastered the mantras,\nwishing to be one without worry,\njourneyed away from the delightful Kosala country\nto the Dakkhiṇāpatha region.\n[984]\nHe resided on the bank of the Godhāvarī River,\nwhich was the shared border between the Assaka country and the Muḷaka country,\n(maintaining life) by wandering for alms and gathering fruits.\n[985]\nRelying on that very brahmin,\nthe village prospered and flourished.\nHe performed a great sacrifice\nwith the income generated from that village.\n[986]\nHaving completed the worship of the great sacrifice, he returned to the hermitage.\nWhen he had returned to the hermitage,\nanother brahmin arrived.\n[987]\nThe brahmin who came to meet him had feet that rubbed together as he walked,\na frightening appearance, coated teeth,\nand a head smeared with filth.\nHaving approached brahmin Bāvarī,\nhe asked for five hundred kahāpaṇas.\n\n¹ See comparative Khuddakanikāya Cūḷaniddesa (Translation) 30/1-56/1-10",
+      "defect": "Verse numbers gathered together by the scan order, not placed with their verses",
+      "thai_evidence": "page image: [983]-[987] each stand beside their own stanza",
+      "basis": "each number is put back before its stanza (4, 3, 4, 3 and 5 Thai lines). Text unchanged."
+    }
+  ]
+}

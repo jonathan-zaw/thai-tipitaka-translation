@@ -1,0 +1,106 @@
+{
+ "note": "Reviewed settings for Volume 27's contents pages: scan misreadings corrected from the page images.",
+ "thai_fixes": [
+  {
+   "pdf_page": 89,
+   "old": "ดาสิงสวรรค",
+   "new": "๖. อาสิงสวรรค",
+   "basis": "page image: the chapter title is ๖. อาสิงสวรรค; the scan lost the number and misread the first letter"
+  },
+  {
+   "pdf_page": 114,
+   "old": "๙.กาฬพาหุชาดก",
+   "new": "๙. กาฬพาหุชาดก",
+   "basis": "the scan dropped the space after the list number"
+  },
+  {
+   "pdf_page": 122,
+   "old": "๑๐.กุมมาสปิณฑิชาดก",
+   "new": "๑๐. กุมมาสปิณฑิชาดก",
+   "basis": "the scan dropped the space after the list number"
+  },
+  {
+   "pdf_page": 86,
+   "old": "ว่าด้วยพระเจ้ามฆเทวะ",
+   "new": "ว่าด้วยพระเจ้ามฆเทวะ\n๔",
+   "basis": "page image: the text layer lost the page numbers printed on the first eight rows (4, 4, 5, 5, 5, 6, 6, 6); they are put back beside their rows"
+  },
+  {
+   "pdf_page": 86,
+   "old": "ว่าด้วยการอยู่เป็นสุข",
+   "new": "ว่าด้วยการอยู่เป็นสุข\n๔",
+   "basis": "page image: the text layer lost the page numbers printed on the first eight rows (4, 4, 5, 5, 5, 6, 6, 6); they are put back beside their rows"
+  },
+  {
+   "pdf_page": 86,
+   "old": "๒. สิลวรรค\nหมวดว่าด้วยศีล",
+   "new": "๒. สิลวรรค\n๕\nหมวดว่าด้วยศีล",
+   "basis": "page image: the text layer lost the page numbers printed on the first eight rows (4, 4, 5, 5, 5, 6, 6, 6); they are put back beside their rows"
+  },
+  {
+   "pdf_page": 85,
+   "old": "ว่าด้วยคามณิกุมาร\n๔\nสารบัญ",
+   "new": "ว่าด้วยคามณิกุมาร\n๔",
+   "basis": "the text layer put the page title สารบัญ at the end of the page; the page image has it at the top"
+  },
+  {
+   "pdf_page": 85,
+   "old": "คำปรารภ\n[๑]",
+   "new": "สารบัญ\nคำปรารภ\n[๑]",
+   "basis": "the text layer put the page title สารบัญ at the end of the page; the page image has it at the top"
+  }
+ ],
+ "number_fixes": [
+  {
+   "pdf_page": 122,
+   "thai_title": "๑. กัจจานิวรรค",
+   "ocr": "258",
+   "correct": "285",
+   "basis": "page image: the chapter starts on the page of its first story, 285 (the scan misread the digits)"
+  }
+ ],
+ "page_numbers": [
+  {
+   "pdf_page": 86,
+   "numbers": [
+    "4",
+    "4",
+    "5",
+    "5",
+    "5",
+    "6",
+    "6",
+    "6",
+    "7",
+    "7",
+    "8",
+    "8",
+    "8"
+   ],
+   "basis": "page image: the text layer kept only the last five page numbers (7,7,8,8,8) and lost the first eight"
+  },
+  {
+   "pdf_page": 131,
+   "numbers": [
+    "566",
+    "572",
+    "577",
+    "583",
+    "584",
+    "595",
+    "602",
+    "611",
+    "618",
+    "627",
+    "637",
+    "699",
+    "701"
+   ],
+   "basis": "page image: the text layer lost the page number of story 9 and misread 572 as 592"
+  }
+ ],
+ "contents_pages": [
+  85
+ ],
+ "first_contents_page": 85
+}

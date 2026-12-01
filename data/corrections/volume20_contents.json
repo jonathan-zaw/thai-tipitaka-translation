@@ -1,0 +1,22 @@
+{
+  "note": "Reviewed readings of Volume 20 contents pages, read against the Thai text layer of data/input/20.*.",
+  "page_numbers": [
+    {
+      "pdf_page": 94,
+      "numbers": [
+        "114",
+        "116",
+        "120",
+        "123",
+        "125",
+        "130",
+        "133",
+        "134",
+        "139",
+        "139",
+        "140"
+      ],
+      "evidence": "The scan reads the page of ๒. ลักขณสูตร as ๒๔๐; it follows ๑. ภยสูตร on 139 and the next sutta starts on page 140, so it is ๑๔๐."
+    }
+  ]
+}

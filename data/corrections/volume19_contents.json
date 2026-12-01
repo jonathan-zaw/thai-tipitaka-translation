@@ -1,0 +1,24 @@
+{
+  "note": "Reviewed readings of Volume 19 contents pages, read against the Thai text layer of data/input/19.*.",
+  "page_numbers": [
+    {
+      "pdf_page": 142,
+      "numbers": [
+        "449",
+        "450",
+        "450",
+        "451",
+        "451",
+        "453",
+        "453",
+        "454",
+        "455",
+        "456",
+        "456",
+        "457",
+        "458"
+      ],
+      "evidence": "The scan reads the page of the อานาปานสติ ๑๖ ขั้น entry as ๔๕๑ (a misread ๔๕๔); the entries before and after are 453 and 455, and the Thai pages run in order."
+    }
+  ]
+}

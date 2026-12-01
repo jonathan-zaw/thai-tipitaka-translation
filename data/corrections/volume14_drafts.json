@@ -1,0 +1,549 @@
+{
+  "note": "Reviewed corrections to Volume 14 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 413,
+      "old": "See comparative องฺ.ติก.(แปล) 20/3/141\n²",
+      "new": "See comparative Aṅ.Tika. (translation) 20/3/141\n²",
+      "defect": "A Thai citation left in a footnote",
+      "thai_evidence": "๑ ดูเทียบ องฺ.ติก.(แปล) ๒๐/๓/๑๔๑",
+      "basis": "Thai Pali-text abbreviation written in Latin as the other footnotes of this volume do"
+    },
+    {
+      "pdf_page": 413,
+      "old": "(3) wrong view (erroneous view) (ม.อุ.อ. 3/246/152, องฺ.ติก.อ. 2/3/79)",
+      "new": "(3) wrong view (erroneous view) (M.U.A. 3/246/152, Aṅ.Tika.A. 2/3/79)",
+      "defect": "A Thai citation left in a footnote",
+      "thai_evidence": "(ม.อุ.อ. ๓/๒๔๖/๑๕๒, อง.ติก.อ. ๒/๓/๗๙)",
+      "basis": "Thai Pali-text abbreviation written in Latin as the other footnotes of this volume do"
+    },
+    {
+      "pdf_page": 413,
+      "old": "(4) frivolous talk (idle chatter) (ม.อุ.อ. 3/246/152, องฺ.ติก.อ. 2/3/79)",
+      "new": "(4) frivolous talk (idle chatter) (M.U.A. 3/246/152, Aṅ.Tika.A. 2/3/79)",
+      "defect": "A Thai citation left in a footnote",
+      "thai_evidence": "(ม.อุ.อ. ๓/๒๔๖/๑๕๒, องฺ.ติก.อ. ๒/๓/๗๙)",
+      "basis": "Thai Pali-text abbreviation written in Latin as the other footnotes of this volume do"
+    },
+    {
+      "pdf_page": 413,
+      "old": "(3) sexual misconduct (committing sexual misconduct) (ม.อุ.อ. 3/246/152, องฺ.ติก.อ. 2/3/79)",
+      "new": "(3) sexual misconduct (committing sexual misconduct) (M.U.A. 3/246/152, Aṅ.Tika.A. 2/3/79)",
+      "defect": "A Thai citation left in a footnote",
+      "thai_evidence": "(ม.อุ.อ. ๓/๒๔๖/๑๕๒, อง.ติก.อ. ๒/๓/๗๙)",
+      "basis": "Thai Pali-text abbreviation written in Latin as the other footnotes of this volume do"
+    },
+    {
+      "pdf_page": 413,
+      "old": "See comparative องฺ.ติก.(แปล) 20/3/141-142",
+      "new": "See comparative Aṅ.Tika. (translation) 20/3/141-142",
+      "defect": "A Thai citation left in a footnote",
+      "thai_evidence": "๕ ดูเทียบ องฺ.ติก.(แปล) ๒o/๓/๑๔๑-๑๔๒",
+      "basis": "Thai Pali-text abbreviation written in Latin as the other footnotes of this volume do"
+    },
+    {
+      "pdf_page": 413,
+      "old": "See comparative องฺ.ทสก.(แปล) 24/92/212-213",
+      "new": "See comparative Aṅ.Dasaka. (translation) 24/92/212-213",
+      "defect": "A Thai citation left in a footnote",
+      "thai_evidence": "๖ ดูเทียบ องฺ.ทสก.(แปล) ๒๔/๙๒/๒๑๒-๒๑๓",
+      "basis": "Thai Pali-text abbreviation written in Latin as the other footnotes of this volume do"
+    },
+    {
+      "pdf_page": 689,
+      "old": "ลำด้น",
+      "new": "Trunk",
+      "defect": "An index headword left in Thai",
+      "thai_evidence": "ลำด้น ๒๘๑/๓๓๕ between ลาภ and ลำไส้",
+      "basis": "OCR spelling of ลำต้น, the trunk of a tree; the entry sits in that place in the alphabetical index"
+    },
+    {
+      "pdf_page": 616,
+      "old": "in an excellent manner, the teacher of devas",
+      "new": "494\nSutta Piṭaka Majjhimanikāya Uparipaṇṇāsaka [5. Saḷāyatana\n\nin an excellent manner, the teacher of devas",
+      "defect": "The running header and page number were dropped",
+      "thai_evidence": "๔๙๔ and พระสุตตันตปิฎก มัชฌิมนิกาย อุปริปัณณาสก์ [๕. สฬายตน at the end of the page's text layer",
+      "basis": "the printed running header of the page"
+    },
+    {
+      "pdf_page": 622,
+      "old": "[5. Saḷāyatana\n500\n",
+      "new": "500\nSutta Piṭaka Majjhimanikāya Uparipaṇṇāsaka [5. Saḷāyatana\n",
+      "defect": "The running header lost its title",
+      "thai_evidence": "๕๐๐ and พระสุตตันตปิฎก มัชฌิมนิกาย อุปริปัณณาสก์ [๕. สฬายตน",
+      "basis": "the printed running header of the page"
+    },
+    {
+      "pdf_page": 111,
+      "old": "Milindapañh प्रकरण",
+      "new": "Milindapañhapakaraṇa",
+      "defect": "Devanagari letters in a Pali name",
+      "thai_evidence": "มิลินฺทปญฺหปกรณ์ in the page's text layer",
+      "basis": "Pali ปกรณ์, pakaraṇa; the abbreviation table of volume 12 gives Milindapañhapakaraṇa"
+    },
+    {
+      "pdf_page": 116,
+      "old": "Ground of Dispute, Legal Issues and Methods for Settling Legal Issues",
+      "new": "Ground of Dispute\nLegal Issues and Methods for Settling Legal Issues",
+      "defect": "Two contents lines joined into one",
+      "thai_evidence": "มูลเหตุแห่งการวิวาท and อธิกรณ์และวิธีระงับอธิกรณ์ are separate lines",
+      "basis": "one English line per Thai contents line"
+    },
+    {
+      "pdf_page": 120,
+      "old": "\nHeading\n",
+      "new": "\n",
+      "defect": "The word Heading written as if it were a title",
+      "thai_evidence": "No such line on the page; the subtitle ว่าด้วยผู้มีราตรีเดียวเจริญ follows the sutta name",
+      "basis": "invented line"
+    },
+    {
+      "pdf_page": 116,
+      "old": "4. Gopakamoggallāna Sutta",
+      "new": "8. Gopakamoggallāna Sutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "๔. โคปกโมคคัลลานสูตร between ๗. and ๙. in the contents",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 8. Gopakamoggallāna Sutta (pages 207-231) and the contents run 7, 8, 9"
+    },
+    {
+      "pdf_page": 117,
+      "old": "9. Sevitabbāsevitabbasutta",
+      "new": "4. Sevitabbāsevitabbasutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "๙. เสวิตัพพาเสวิตัพพสูตร after ๓. สัปปุริสสูตร; the page image prints ๔",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 4. Sevitabbāsevitabba Sutta (pages 257-273) and the vagga runs 1, 2, 3, 4"
+    },
+    {
+      "pdf_page": 120,
+      "old": "4. Uddesavibhaṅga Sutta",
+      "new": "8. Uddesavibhaṅga Sutta",
+      "defect": "A sutta number misread by the scan",
+      "thai_evidence": "๔. อุทเทสวิภังคสูตร between ๗. and ๙. in the contents",
+      "basis": "The text layer misreads the sutta number; the sutta's own running headers in the body of this volume print 8. Uddesavibhaṅga Sutta (pages 502-554) and the contents run 7, 8, 9"
+    },
+    {
+      "pdf_page": 45,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "กับอุทเทส(ที่ ๑) ว่า รูป เสียง กลิ่น รส โผฏฐัพพะ และธรรมารมณ์ แต่ละประการมี",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 148,
+      "old": "no other task for the sake of this state again.’⁴\nBhikkhus, effort that bears fruit, striving that bears fruit, is like this.\nBhikkhus, the Tathāgata has such an assertion. That statement and the ten statements made in succession of the Tathāgata who has such an assertion are therefore grounds for receiving praise.\n\n[20]\nBhikkhus, namely:\n1. If beings experience pleasure and pain on account of past deeds done in a previous life, the Tathāgata must certainly have done good deeds in a previous life, which is the reason why the Tathāgata experiences such pleasant feeling devoid of taints at present.\n\n¹ Taint refers to defilement that accumulates or is fermented in the mental continuum, flowing through and staining the mind when encountering various sense objects. There are 4 kinds: (1) the taint of sensuality, taint which is sensuality, (2) the taint of existence, taint which is existence, (3) the taint of views, taint which is view, (4) the taint of ignorance, taint which is ignorance (Abhi.Vi. (Thai) 35/937/586-587). However, in the suttas they are classified into 3 kinds by subsuming the taint of views under the taint of existence (Ma.Mū.A. 1/14/68).\n² The celibate life has been completed means the task of practice to utterly destroy the defilements of taint has reached complete perfection. There is no task left to do for oneself, but there still remain duties for others. One who achieves this stage is called an asekha person (Dī.Sī.A. 1/248/203, Ma.Mū.A. 1/54/138).\n³ What should be done has been done in this context refers to the duties regarding the 4 noble truths: fully understanding suffering, abandoning the cause of the arising of suffering, realizing the cessation of suffering, and developing the noble eightfold path (Dī.Sī.A. 1/284/203, Ma.Mū.A. 1/54/138).\n⁴ There is no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore.’⁴\nBhikkhus, effort that bears fruit, striving that bears fruit, is like this.\nBhikkhus, the Tathāgata has such an assertion. That statement and the ten statements made in succession of the Tathāgata who has such an assertion are therefore grounds for receiving praise.\n\n[20]\nBhikkhus, namely:\n1. If beings experience pleasure and pain on account of past deeds done in a previous life, the Tathāgata must certainly have done good deeds in a previous life, which is the reason why the Tathāgata experiences such pleasant feeling devoid of taints at present.\n\n¹ Taint refers to defilement that accumulates or is fermented in the mental continuum, flowing through and staining the mind when encountering various sense objects. There are 4 kinds: (1) the taint of sensuality, taint which is sensuality, (2) the taint of existence, taint which is existence, (3) the taint of views, taint which is view, (4) the taint of ignorance, taint which is ignorance (Abhi.Vi. (Thai) 35/937/586-587). However, in the suttas they are classified into 3 kinds by subsuming the taint of views under the taint of existence (Ma.Mū.A. 1/14/68).\n² The celibate life has been completed means the task of practice to utterly destroy the defilements of taint has reached complete perfection. There is no task left to do for oneself, but there still remain duties for others. One who achieves this stage is called an asekha person (Dī.Sī.A. 1/248/203, Ma.Mū.A. 1/54/138).\n³ What should be done has been done in this context refers to the duties regarding the 4 noble truths: fully understanding suffering, abandoning the cause of the arising of suffering, realizing the cessation of suffering, and developing the noble eightfold path (Dī.Sī.A. 1/284/203, Ma.Mū.A. 1/54/138).\n⁴ There is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว๒ ทำกิจที่ควรทำเสร็จแล้ว๓ ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 161,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๑ กามสังโยชน์ ในที่นี้หมายถึงความทะยานอยากในกามคุณ ๕ (คือ รูป เสียง กลิ่น รส โผฏฐัพพะที่น่าใคร่)",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 184,
+      "old": "nothing further for the sake of this state,” then approached the Blessed One at his dwelling place, paid homage to him, sat down at a suitable place,¹ and said to the Blessed One:\n“Venerable sir, I have heard: ‘A great number of bhikkhus have declared arahantship in the presence of the Blessed One, saying: “We clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for the sake of this state.’”’ Those bhikkhus who declared arahantship in the presence of the Blessed One, saying: ‘We clearly know: “Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for the sake of this state,”’ did they declare arahantship rightly, or did some bhikkhus declare arahantship out of conceit of having attained, Blessed One?”\n[56]\nThe Blessed One said, “Sunakkhatta, of those bhikkhus who declared arahantship in my presence, saying: ‘We clearly know: “Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore,” then approached the Blessed One at his dwelling place, paid homage to him, sat down at a suitable place,¹ and said to the Blessed One:\n“Venerable sir, I have heard: ‘A great number of bhikkhus have declared arahantship in the presence of the Blessed One, saying: “We clearly know: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore.’”’ Those bhikkhus who declared arahantship in the presence of the Blessed One, saying: ‘We clearly know: “Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore,”’ did they declare arahantship rightly, or did some bhikkhus declare arahantship out of conceit of having attained, Blessed One?”\n[56]\nThe Blessed One said, “Sunakkhatta, of those bhikkhus who declared arahantship in my presence, saying: ‘We clearly know: “Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 185,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. กลิ่นที่พึงรู้แจ้งทางจมูก ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 189,
+      "old": "tangibles through the body that are unsuitable, he would constantly pursue cognizing mental phenomena through the mind that are unsuitable. When that bhikkhu constantly pursues seeing forms through the eye that are unsuitable, constantly pursues listening to sounds through the ear that are unsuitable, constantly pursues smelling odors through the nose that are unsuitable, constantly pursues tasting flavors through the tongue that are unsuitable, constantly pursues experiencing tangibles",
+      "new": "tangible objects through the body that are unsuitable, he would constantly pursue cognizing mental phenomena through the mind that are unsuitable. When that bhikkhu constantly pursues seeing forms through the eye that are unsuitable, constantly pursues listening to sounds through the ear that are unsuitable, constantly pursues smelling odors through the nose that are unsuitable, constantly pursues tasting flavors through the tongue that are unsuitable, constantly pursues experiencing tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "การดมกลิ่นอันไม่เป็นสัปปายะทางจมูกเนือง ๆ พึงประกอบการลิ้มรสอันไม่เป็น",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 191,
+      "old": "tangibles through the body, and do not constantly engage in cognizing unwholesome mental phenomena through the mind. When they do not constantly engage in seeing unwholesome forms through the eye, do not constantly engage in hearing unwholesome sounds through the ear, do not constantly engage in smelling unwholesome odors through the nose, do not constantly engage in tasting unwholesome flavors through the tongue, do not constantly engage in touching unwholesome tangibles",
+      "new": "tangible objects through the body, and do not constantly engage in cognizing unwholesome mental phenomena through the mind. When they do not constantly engage in seeing unwholesome forms through the eye, do not constantly engage in hearing unwholesome sounds through the ear, do not constantly engage in smelling unwholesome odors through the nose, do not constantly engage in tasting unwholesome flavors through the tongue, do not constantly engage in touching unwholesome tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ไม่ประกอบการดมกลิ่นอันไม่เป็นสัปปายะทางจมูกเนือง ๆ ไม่ประกอบการลิ้มรส",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 192,
+      "old": "tangibles that are unsuitable through the body. He does not frequently engage in cognizing mental objects that are unsuitable through the mind. When that bhikkhu does not frequently engage in seeing sights that are unsuitable through the eye, does not frequently engage in hearing sounds that are unsuitable through the ear, does not frequently engage in smelling odors that are unsuitable through the nose, does not frequently engage in tasting flavors that are unsuitable through the tongue, does not frequently engage in touching tangibles",
+      "new": "tangible objects that are unsuitable through the body. He does not frequently engage in cognizing mental objects that are unsuitable through the mind. When that bhikkhu does not frequently engage in seeing sights that are unsuitable through the eye, does not frequently engage in hearing sounds that are unsuitable through the ear, does not frequently engage in smelling odors that are unsuitable through the nose, does not frequently engage in tasting flavors that are unsuitable through the tongue, does not frequently engage in touching tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ทางหูเนือง ๆ ไม่ประกอบการดมกลิ่นอันไม่เป็นกัปปายะทางจมูกเนือง ๆ ไม่ประกอบ",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 194,
+      "old": "sound, smell",
+      "new": "sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๑ กาม ในที่นี้หมายถึงวัตถุกาม (ได้แก่ รูป เสียง กลิ่น รส โผฏฐัพพะ และกิเลสคาม (คือ ความพอใจ",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 238,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 242,
+      "old": "tangibles\n6. The mind (mano) paired with mental phenomena\n‘Friend, these internal bases and external bases, six each, have been well proclaimed by the Blessed One, the One who knows, the One who sees, who is that Arahant, the Fully Enlightened One. Now, knowing how, seeing how, is the mind of that friend liberated from taints through non-clinging with regard to these internal bases and external bases, six each?’\nBhikkhus, a bhikkhu who is one who has destroyed the taints, who has lived the celibate life, done what had to be done, laid down the burden, attained his own true goal by degrees, utterly destroyed the fetter of existence, and is liberated through right knowledge, is considered to possess a quality that may properly be answered: ‘Friend, I clearly know: “My mind is liberated” because of the ending, because of the fading away, because of the cessation, because of the relinquishment, and because of the complete giving up of desire, lust, delight, craving, holding, clinging, and the underlying tendencies of determination and fixation toward the eye, toward forms, toward eye-consciousness, and toward mental phenomena that are to be known through eye-consciousness.\nI clearly know: “My mind is liberated” because of the ending, because of the fading away, because of the cessation, because of the relinquishment, and because of the complete giving up of desire, lust, delight, craving, holding, clinging, and the underlying tendencies of determination and fixation toward the mind, toward mental phenomena, toward mind-consciousness, and toward mental phenomena that are to be known through mind-consciousness. Friend, knowing in this way, seeing in this way, my mind is liberated from taints through non-clinging with regard to these internal bases and external bases, six each.’\nI clearly know and so on toward the ear, toward sounds, toward ear-consciousness, and so on\nI clearly know and so on toward the nose, toward odors, toward nose-consciousness, and so on\nI clearly know and so on toward the tongue, toward tastes, toward tongue-consciousness, and so on\nI clearly know and so on toward the body, toward tangibles",
+      "new": "tangible objects\n6. The mind (mano) paired with mental phenomena\n‘Friend, these internal bases and external bases, six each, have been well proclaimed by the Blessed One, the One who knows, the One who sees, who is that Arahant, the Fully Enlightened One. Now, knowing how, seeing how, is the mind of that friend liberated from taints through non-clinging with regard to these internal bases and external bases, six each?’\nBhikkhus, a bhikkhu who is one who has destroyed the taints, who has lived the celibate life, done what had to be done, laid down the burden, attained his own true goal by degrees, utterly destroyed the fetter of existence, and is liberated through right knowledge, is considered to possess a quality that may properly be answered: ‘Friend, I clearly know: “My mind is liberated” because of the ending, because of the fading away, because of the cessation, because of the relinquishment, and because of the complete giving up of desire, lust, delight, craving, holding, clinging, and the underlying tendencies of determination and fixation toward the eye, toward forms, toward eye-consciousness, and toward mental phenomena that are to be known through eye-consciousness.\nI clearly know: “My mind is liberated” because of the ending, because of the fading away, because of the cessation, because of the relinquishment, and because of the complete giving up of desire, lust, delight, craving, holding, clinging, and the underlying tendencies of determination and fixation toward the mind, toward mental phenomena, toward mind-consciousness, and toward mental phenomena that are to be known through mind-consciousness. Friend, knowing in this way, seeing in this way, my mind is liberated from taints through non-clinging with regard to these internal bases and external bases, six each.’\nI clearly know and so on toward the ear, toward sounds, toward ear-consciousness, and so on\nI clearly know and so on toward the nose, toward odors, toward nose-consciousness, and so on\nI clearly know and so on toward the tongue, toward tastes, toward tongue-consciousness, and so on\nI clearly know and so on toward the body, toward tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. ฆานะ(จมูก)คู่กับคันธะ(กลิ่น)",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 273,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เรากล่าวกลิ่นที่พึงรู้แจ้งทางจมูกไว้ ๒ ประการ คือ",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 319,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓ อันอาศัยเรือน หมายถึงอาศัยกามคุณ ๕ (คือ รูป เสียง กลิ่น รส โผฏฐัพพะ) (ม.อุ.อ.",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 342,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "แก้ว ทำกิจที่ควรทำเสร็จแก้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 367,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ปัจจุบัน รู้ชัดว่า “ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 375,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๑ ปกติที่ยังผูกพันอยู่กับเรือน ในที่นี้หมายถึงปกติที่อาศัยกามคุณ ๕ (คือ รูป เสียง กลิ่น รส และ",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 376,
+      "old": "nothing further for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 460,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ตั้งจิตเพื่อจะได้สิ่งที่ตนยังไม่ได้ว่า ‘ในอนาคต เราพึงมีฆานะอย่างนี้ มีกลิ่น",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 462,
+      "old": "nose and smells",
+      "new": "nose and odors",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "วิญญาณไม่มีความผูกพันกับฉันทราคะในฆานะและกลิ่น ...",
+      "basis": "odors is the form used in most places. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 491,
+      "old": "smell base (the base that is odor)\n4. The taste base (the base that is flavor)\n5. The touch base (the base that is tactile object",
+      "new": "odor base (the base that is odor)\n4. The taste base (the base that is flavor)\n5. The touch base (the base that is tangible object",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. ศันธายตนะ (อายตนะคือกลิ่น)",
+      "basis": "odor base is the majority form; one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 494,
+      "old": "odours",
+      "new": "odors",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "๓. โสมนัสย่อมเกิดขึ้นแก่บุคคลผู้ทราบความที่กลิ่นทั้งหลายนั่นแล ...",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 495,
+      "old": "non-obtaining of smells cognizable by the nose ...\n4. Mental pain arises in one who sees the non-obtaining of tastes cognizable by the tongue ...\n5. Mental pain arises in one who sees the non-obtaining of tangibles",
+      "new": "non-obtaining of odors cognizable by the nose ...\n4. Mental pain arises in one who sees the non-obtaining of tastes cognizable by the tongue ...\n5. Mental pain arises in one who sees the non-obtaining of tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. โทมนัสย่อมเกิดขึ้นแก่บุคคลผู้เห็นความไม่ได้เฉพาะซึ่งกลิ่นที่พึงรู้",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 496,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. โทมนัสย่อมเกิดขึ้นแก่บุคคลผู้ทราบความที่กลิ่นทั้งหลายนั่นแล ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 497,
+      "old": "tactile sensations through the body and so on\n6. Because of cognizing mental phenomena through the mind, equanimity arises in an ordinary person who is foolish, bewildered, who has not yet overcome defilement, has not yet overcome vipāka, who does not see the danger, has not heard, being a person of dense defilements. Such equanimity cannot yet transcend mental phenomena. Therefore, we call that equanimity equanimity based on the household life. These are the 6 kinds of equanimity based on the household life.\nAmong those 36 positions of beings, what are the 6 kinds of equanimity based on renunciation¹? That is:\n1. Equanimity arises in a person who knows the impermanence of those very forms, seeing that alteration, fading away, and cessation according to reality with right wisdom in this way: 'All those forms in the past and at present are impermanent, suffering, and subject to alteration by nature.' Such equanimity can transcend forms. Therefore, we call that equanimity equanimity based on renunciation.\n2. Equanimity arises in a person who knows that very impermanence of sounds and so on\n3. Equanimity arises in a person who knows that very impermanence of odors and so on\n4. Equanimity arises in a person who knows that very impermanence of tastes and so on\n5. Equanimity arises in a person who knows that very impermanence of tactile sensations",
+      "new": "tangible objects through the body and so on\n6. Because of cognizing mental phenomena through the mind, equanimity arises in an ordinary person who is foolish, bewildered, who has not yet overcome defilement, has not yet overcome vipāka, who does not see the danger, has not heard, being a person of dense defilements. Such equanimity cannot yet transcend mental phenomena. Therefore, we call that equanimity equanimity based on the household life. These are the 6 kinds of equanimity based on the household life.\nAmong those 36 positions of beings, what are the 6 kinds of equanimity based on renunciation¹? That is:\n1. Equanimity arises in a person who knows the impermanence of those very forms, seeing that alteration, fading away, and cessation according to reality with right wisdom in this way: 'All those forms in the past and at present are impermanent, suffering, and subject to alteration by nature.' Such equanimity can transcend forms. Therefore, we call that equanimity equanimity based on renunciation.\n2. Equanimity arises in a person who knows that very impermanence of sounds and so on\n3. Equanimity arises in a person who knows that very impermanence of odors and so on\n4. Equanimity arises in a person who knows that very impermanence of tastes and so on\n5. Equanimity arises in a person who knows that very impermanence of tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๕. เพราะถูกต้องโผฏฐ้พพะทางกาย ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 499,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "คือ อุเบกขาในรูปก็มี อุเบกขาในเสียงก็มี อุเบกขาในกลิ่นก็มี อุเบกขา",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 533,
+      "old": "nothing further for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 557,
+      "old": "cling to smells ...\nTherefore, you should train yourself in this matter thus: ‘We will not cling to tastes ...\nTherefore, you should train yourself in this matter thus: ‘We will not cling to tangibles",
+      "new": "cling to odors ...\nTherefore, you should train yourself in this matter thus: ‘We will not cling to tastes ...\nTherefore, you should train yourself in this matter thus: ‘We will not cling to tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เพราะเหตุนั้น ท่านพึงสำเหนียกในเรื่องนี้อย่างนี้ว่า ‘เราจักไม่ยึดมั่นฆานะ",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 597,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "จรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 599,
+      "old": "nose and smells, nose-consciousness arises.\n4. Dependent on the tongue and tastes, tongue-consciousness arises.\n5. Dependent on the body and tangibles",
+      "new": "nose and odors, nose-consciousness arises.\n4. Dependent on the tongue and tastes, tongue-consciousness arises.\n5. Dependent on the body and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓. เพราะอาศัยฆานะและกลิ่น ฆานวิญญาณจึงเกิด",
+      "basis": "odors is the form used in most places; one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 609,
+      "old": "tangibles and so on\nHe grows weary even of the mind, grows weary even of mind-objects, grows weary even of mind-consciousness, grows weary even of mind-contact, grows weary even of feeling, grows weary even of craving.\nWhen he grows weary, he becomes dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge: ‘It is liberated.’ He clearly knows: ‘Birth is ended, the celibate life has been lived, what was to be done is done, there is no further work for the sake of this state",
+      "new": "tangible objects and so on\nHe grows weary even of the mind, grows weary even of mind-objects, grows weary even of mind-consciousness, grows weary even of mind-contact, grows weary even of feeling, grows weary even of craving.\nWhen he grows weary, he becomes dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge: ‘It is liberated.’ He clearly knows: ‘Birth is ended, the celibate life has been lived, what was to be done is done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ย่อมเบื่อหน่ายแม้ในฆานะ ย่อมเบื่อหน่ายแม้ในกลิ่น ...",
+      "basis": "one wording, tangible objects, is used in every volume; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 617,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ปราศจากโมหะในกลิ่นที่พึงรู้แจ้งทางจมูก...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 618,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "กลิ่นที่พึงรู้แจ้งทางจมูก ...",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 619,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ย่อมใช้สอยเสนาสนะอันสงัด คือป่าดงอันเป็นที่ไม่มีกลิ่นที่พึงรู้แจ้งทางจมูก",
+      "basis": "one wording, tangible objects, is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 622,
+      "old": "odours cognizable by the nose?\nDo we have any liking, lust, irritation, delusion, or mental resentment toward tastes cognizable by the tongue?\nDo we have any liking, lust, irritation, delusion, or mental resentment toward tangibles",
+      "new": "odors cognizable by the nose?\nDo we have any liking, lust, irritation, delusion, or mental resentment toward tastes cognizable by the tongue?\nDo we have any liking, lust, irritation, delusion, or mental resentment toward tangible objects",
+      "defect": "British spelling odour in an American-spelling book; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "เรามีฉันทะ ราคะ โทสะ โมหะหรือปฏิฆะแห่งใจในกลิ่นที่พึงรู้แจ้งทางจมูกบ้างไหม",
+      "basis": "one wording, tangible objects, is used in every volume; the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 585,
+      "old": "Is tactile sensation permanent",
+      "new": "Is tangible object permanent",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "“โผฏฐัพพะเที่ยงหรือไม่เที่ยง”",
+      "basis": "one wording, tangible object(s), is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 88,
+      "old": "[88]\n8.3 Form of the Su",
+      "new": "[84]\n8.3 Form of the Su",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๘๘]",
+      "basis": "the paragraph numbers run 83, [84], 85; the number printed in the scan layer (88) is a misread"
+    },
+    {
+      "pdf_page": 133,
+      "old": "uitless Strivings\n\n[4]\n\nNigaṇṭha friends,",
+      "new": "uitless Strivings\n\n[8]\n\nNigaṇṭha friends,",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔] นิครนถ์ผู้มีอายุทั้งหลาย ได้ยินว่า",
+      "basis": "the paragraph numbers run 7, [8], 9; the number printed in the scan layer (4) is a misread"
+    },
+    {
+      "pdf_page": 178,
+      "old": "naya in this way.\n\n[40]\nWhat is amūḷhavina",
+      "new": "naya in this way.\n\n[50]\nWhat is amūḷhavina",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๙] สติวินัย เป็นอย่างไร",
+      "basis": "the paragraph numbers run 49, [50], 51; the number printed in the scan layer (40) is a misread"
+    },
+    {
+      "pdf_page": 211,
+      "old": "nspire Confidence\n\n[42]\n“There are, brahmi",
+      "new": "nspire Confidence\n\n[82]\n“There are, brahmi",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๒] “มีอยู่ พราหมณ์ พระผู้มีพระภาคผู้ทรงรู้ทรงเห็น เป็นพระอรหันต-",
+      "basis": "the paragraph numbers run 81, [82], 83; the number printed in the scan layer (42) is a misread"
+    },
+    {
+      "pdf_page": 341,
+      "old": "re, is like this.\n\n[142]\nFurthermore, a bhi",
+      "new": "re, is like this.\n\n[182]\nFurthermore, a bhi",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๘๑] อีกประการหนึ่ง ภิกษุไม่ใส่ใจความสำคัญว่าวิญญาณัญจายตนะ ไม,",
+      "basis": "the paragraph numbers run 181, [182], 183; the number printed in the scan layer (142) is a misread"
+    },
+    {
+      "pdf_page": 425,
+      "old": "-turning monarch.\n\n[657]\nBhikkhus, then the",
+      "new": "-turning monarch.\n\n[257]\nBhikkhus, then the",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๕๗] ภิกษุทั้งหลาย จากนั้น จักรแก้วก็หมุนไปจรดมหาสมุทรด้านทิศ",
+      "basis": "the paragraph numbers run 256, [257], 258; the number printed in the scan layer (657) is a misread"
+    },
+    {
+      "pdf_page": 447,
+      "old": "us single night.”’\n[677]\nHow does a person ",
+      "new": "us single night.”’\n[277]\nHow does a person ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๗๗] บุคคลคำนึงถึงสิ่งที่ล่วงไปแล้ว เป็นอย่างไร",
+      "basis": "the paragraph numbers run 276, [277], 278; the number printed in the scan layer (677) is a misread"
+    },
+    {
+      "pdf_page": 496,
+      "old": "d on renunciation.\n[304]\nAmong those thirty",
+      "new": "d on renunciation.\n[308]\nAmong those thirty",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๐๔] ในสัตตบท ๓๖ นั่น อุเบกขาอาศัยเรือน๑ ๖ ประการ อะไรบ้าง คือ",
+      "basis": "the paragraph numbers run 307, [308], 309; the number printed in the scan layer (304) is a misread"
+    },
+    {
+      "pdf_page": 511,
+      "old": "er that meaning.”\n\n[362]\nThen those bhikkhu",
+      "new": "er that meaning.”\n\n[322]\nThen those bhikkhu",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๓๖๒] ครั้งนั้น ภิกษุเหล่านั้นมีใจยินดีต่างชื่นชมภาษิตของท่านพระมหา",
+      "basis": "the paragraph numbers run 321, [322], 323; the number printed in the scan layer (362) is a misread"
+    },
+    {
+      "pdf_page": 52,
+      "old": "elihood is fitting.\n4. When there is righ",
+      "new": "elihood is fitting.\n5. When there is righ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. เมื่อมีสัมมาทิฏฐิ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 135,
+      "old": "4. The white class of birth: ascetics who call themselves Ājīvakas and Ājīvikās.\n6. The supremely white class of birth: the sect leaders named Nandavaccha Gotra, Saṅkicca Gotra, and Makkhali Gosāla.\n2. The classes of birth spoken by the Blessed One are of 6 kinds:\n1. An individual who is of a black class of birth and practices dark dhammas: one who is born into an outcaste family and so on, and furthermore conducts misconduct by body, speech, and mind, and upon death is reborn in the plane of misery.\n2. An individual who is of a black class of birth but practices bright dhammas: one who is born into an outcaste family and so on, but he conducts good conduct by body, speech, and mind, and upon death is reborn in a good destination.\n3. An individual who is of a black class of birth but attains Nibbāna, which is a dhamma neither dark nor bright: one who is born into an outcaste family, but they go forth as an ascetic, abandon the hindrances, develop the foundations of mindfulness and the factors of enlightenment until they awaken to the Dhamma in accordance with reality, and in the end attain Nibbāna.\n4. An individual who is of a white class of birth but practices dark dhammas: one who is born into a khattiya family and so on, and then conducts misconduct by body, speech, and mind, and upon death is reborn in the plane of misery.\n5. An individual who is of a white class of birth and practices bright dhammas: one who is born into a khattiya family and so on, and then conducts good conduct by body, speech, and mind, and upon death is reborn in a good destination.\n6. An individual who is of a white class of birth and attains Nibbāna, which is a dhamma neither dark nor bright: one who is born into a khattiya family and so on, and then goes forth as an ascetic, abandons the hindrances, develops the foundations of mindfulness and the factors of enlightenment until they awaken to the Dhamma in accordance with reality, and in the end attains Nibbāna. (Dī.Pā. (Thai translation) 11/329/369, Aṅ.Chakka. (Thai translation) 22/57/543-547) In this context, it refers to the 6 classes of birth prescribed by Pūraṇa Kassapa (M.U.A. 3/9/6, M.U.Ṭīkā 3/9/256)\n\n¹ There are 2 kinds of these classes of birth: 1. The classes of birth prescribed by Pūraṇa Kassapa are of 6 kinds: 1. The black class of birth: goat-slaughterers, pig-slaughterers, bird-slaughterers, deer-hunters, fishermen, thieves, executioners, prison wardens, or low and coarse workers. 2. The blue class of birth: bhikkhus who devote themselves to the dark Dhamma, those who uphold the doctrine of action, as well as others who uphold the doctrine of efficacy of action. 3. The red class of birth: the Nigaṇṭhas who wear a single cloth. 4. The yellow class of birth: white-clothed householders who are disciples of the acelakas (naked ascetics). 4",
+      "new": "5. The white class of birth: ascetics who call themselves Ājīvakas and Ājīvikās.\n6. The supremely white class of birth: the sect leaders named Nandavaccha Gotra, Saṅkicca Gotra, and Makkhali Gosāla.\n2. The classes of birth spoken by the Blessed One are of 6 kinds:\n1. An individual who is of a black class of birth and practices dark dhammas: one who is born into an outcaste family and so on, and furthermore conducts misconduct by body, speech, and mind, and upon death is reborn in the plane of misery.\n2. An individual who is of a black class of birth but practices bright dhammas: one who is born into an outcaste family and so on, but he conducts good conduct by body, speech, and mind, and upon death is reborn in a good destination.\n3. An individual who is of a black class of birth but attains Nibbāna, which is a dhamma neither dark nor bright: one who is born into an outcaste family, but they go forth as an ascetic, abandon the hindrances, develop the foundations of mindfulness and the factors of enlightenment until they awaken to the Dhamma in accordance with reality, and in the end attain Nibbāna.\n4. An individual who is of a white class of birth but practices dark dhammas: one who is born into a khattiya family and so on, and then conducts misconduct by body, speech, and mind, and upon death is reborn in the plane of misery.\n5. An individual who is of a white class of birth and practices bright dhammas: one who is born into a khattiya family and so on, and then conducts good conduct by body, speech, and mind, and upon death is reborn in a good destination.\n6. An individual who is of a white class of birth and attains Nibbāna, which is a dhamma neither dark nor bright: one who is born into a khattiya family and so on, and then goes forth as an ascetic, abandons the hindrances, develops the foundations of mindfulness and the factors of enlightenment until they awaken to the Dhamma in accordance with reality, and in the end attains Nibbāna. (Dī.Pā. (Thai translation) 11/329/369, Aṅ.Chakka. (Thai translation) 22/57/543-547) In this context, it refers to the 6 classes of birth prescribed by Pūraṇa Kassapa (M.U.A. 3/9/6, M.U.Ṭīkā 3/9/256)\n\n¹ There are 2 kinds of these classes of birth: 1. The classes of birth prescribed by Pūraṇa Kassapa are of 6 kinds: 1. The black class of birth: goat-slaughterers, pig-slaughterers, bird-slaughterers, deer-hunters, fishermen, thieves, executioners, prison wardens, or low and coarse workers. 2. The blue class of birth: bhikkhus who devote themselves to the dark Dhamma, those who uphold the doctrine of action, as well as others who uphold the doctrine of efficacy of action. 3. The red class of birth: the Nigaṇṭhas who wear a single cloth. 4. The yellow class of birth: white-clothed householders who are disciples of the acelakas (naked ascetics). 5",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. เทวทหสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 226,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับ เห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในรูป",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 245,
+      "old": "gent and messenger.\n21. Refraining from bu",
+      "new": "gent and messenger.\n23. Refraining from bu",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๖. เว้นขาดจากการรับสตรีและกุมารี",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 444,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "คือ อริยสาวกในธรรมวินัยนี้ ผู้ได้สดับ ได้เห็นพระอริยะ ฉลาดในธรรมของ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 449,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "คือ อริยสาวกในพระธรรมวินัยนี้ ผู้ได้สดับ ได้เห็นพระอริยะ ฉลาดใน",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 470,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "คือ อริยสาวกในธรรมวินัยนี้ ผู้ได้สดับ ได้เห็นพระอริยะ ฉลาดในธรรมของ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 492,
+      "old": "through the tongue)\n4. Body-contact (cont",
+      "new": "through the tongue)\n5. Body-contact (cont",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "ฟังเสียงทางหูแล้ว ...",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 596,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "[๔๑๙] “ราหุล อริยสาวกผู้ได้สดับ เห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    }
+  ]
+}

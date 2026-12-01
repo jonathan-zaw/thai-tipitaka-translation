@@ -1,0 +1,2285 @@
+{
+  "note": "Reviewed corrections to Volume 23 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 12,
+      "old": "sutta\n7. Saññāsutta\n4. Paṭhamaparihānisut",
+      "new": "sutta\n7. Saññāsutta\n8. Paṭhamaparihānisut",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. วัชชิสัตตกวรรค มี ๑๑ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 27,
+      "old": "an educated noble disciple who does not give rise to doubt and perplexity, and does not declare what should not be declared. Those qualities of an educated noble disciple",
+      "new": "an instructed noble disciple who does not give rise to doubt and perplexity, and does not declare what should not be declared. Those qualities of an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "๑. อัพยากตสูตร ว่าด้วยเรื่องที่เป็นเหตุให้อริยสาวกไม่พยากรณ์ คือ ทรง",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 59,
+      "old": "sounds, smells, tastes, and tangibles",
+      "new": "sounds, odors, tastes, and tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "บุญกุศล ซึ่งหลงไหลนำความสุข กล่าวคือ รูป เสียง กลิ่น รส และโผฏฐัพพะที่น่า",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 78,
+      "old": "\n7. Passaddhi Sutta\n4. Anupubbapassaddhi ",
+      "new": "\n7. Passaddhi Sutta\n8. Anupubbapassaddhi ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. สัตตาวาสวรรค มี ๑๑ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 88,
+      "old": "no other task for the sake of this state further.” The term “bhikkhu who has well developed the mind with wisdom” refers to a bhikkhu who has well developed the mind to the level of knowing that: (1) the mind is free from lust, (2) ... irritation, (3) ... delusion, (4) the mind has no lust, (5) ... irritation, (6) ... delusion, (7) the mind does not return to sensual existence, (8) ... to form existence, (9) ... to formless existence.\n\n6. Silāyūpa Sutta: On the Mind Compared to a Stone Pillar. That is, the Venerable Sāriputta conversed with the Venerable Candikāputta on the development of the mind, that the developed mind of a khīṇāsava is a mind that is not shaken by each coarse sense object among the 6 sense objects, namely, forms, sounds, odors, tastes, tangibles, and mental objects",
+      "new": "no other task for the sake of this state anymore.” The term “bhikkhu who has well developed the mind with wisdom” refers to a bhikkhu who has well developed the mind to the level of knowing that: (1) the mind is free from lust, (2) ... irritation, (3) ... delusion, (4) the mind has no lust, (5) ... irritation, (6) ... delusion, (7) the mind does not return to sensual existence, (8) ... to form existence, (9) ... to formless existence.\n\n6. Silāyūpa Sutta: On the Mind Compared to a Stone Pillar. That is, the Venerable Sāriputta conversed with the Venerable Candikāputta on the development of the mind, that the developed mind of a khīṇāsava is a mind that is not shaken by each coarse sense object among the 6 sense objects, namely, forms, sounds, odors, tastes, tangible objects, and mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The closing formula is worded several ways across the volumes; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีก",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 116,
+      "old": "Venerable Devadatta\n4. Uttaravipattisutta",
+      "new": "Venerable Devadatta\n8. Uttaravipattisutta",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. ปฐมปัณณาสก์",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 125,
+      "old": " On Applied Thought\n4. Gaṇḍasutta: On the",
+      "new": " On Applied Thought\n5. Gaṇḍasutta: On the",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๒. สีหนาทวรรค",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 140,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 142,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 148,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 152,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 154,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 156,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 158,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 160,
+      "old": "usion in the future\n4. Has strong liking ",
+      "new": "usion in the future\n5. Has strong liking ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "(ญาณอันตามเห็นความสลาย) (องฺ.ปญฺจก.อ. ๓/๒๐/๑๖๕. องฺ.สตฺตก.ฏีกา ๓/๒๐/๑๙๒) หรือด้วยอำนาจ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 162,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 164,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 166,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระะสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 168,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตต้นตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 170,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 172,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 174,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 176,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 180,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 182,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 184,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 186,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 188,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 192,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 194,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระะสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 198,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 200,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 202,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 204,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 206,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 208,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 210,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 212,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 214,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 220,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 222,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 224,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 226,
+      "old": "ta\n7. Methuna Sutta\n4. Saṁyoga Sutta\n9. D",
+      "new": "ta\n7. Methuna Sutta\n8. Saṁyoga Sutta\n9. D",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. สัตตวิญญาณฏฐิติสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 227,
+      "old": "a learned noble disciple does not have doubt and perplexity regarding undeclared matters?”\nThe Blessed One answered: “Bhikkhu, because view¹ has ceased, a learned noble disciple",
+      "new": "an instructed noble disciple does not have doubt and perplexity regarding undeclared matters?”\nThe Blessed One answered: “Bhikkhu, because view¹ has ceased, an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ข้าแต่พระองค์ผู้เจริญ อะไรหนอเป็นเหตุเป็นปัจจัยให้พระอริยสาวกผู้ได้สดับ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 228,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 229,
+      "old": "an educated noble disciple clearly knows remorse, clearly knows the origin of remorse, clearly knows the cessation of remorse, clearly knows the practice leading to the cessation of remorse. That noble disciple's remorse ceases. He is freed from birth and so on. I say that he is freed from suffering. An educated noble disciple, knowing thus and seeing thus, does not declare: 'After death the Tathāgata is born again and so on, does not declare: 'After death the Tathāgata neither is born again nor is not born again.'\nAn educated noble disciple, knowing thus and seeing thus, is one who normally does not declare in undeclared matters in this way. An educated noble disciple, knowing thus and seeing thus, is not terrified, is not shaken, does not tremble, is not alarmed regarding undeclared matters.\nBhikkhu, this is the reason, this is the condition whereby an educated noble disciple",
+      "new": "an instructed noble disciple clearly knows remorse, clearly knows the origin of remorse, clearly knows the cessation of remorse, clearly knows the practice leading to the cessation of remorse. That noble disciple's remorse ceases. He is freed from birth and so on. I say that he is freed from suffering. An instructed noble disciple, knowing thus and seeing thus, does not declare: 'After death the Tathāgata is born again and so on, does not declare: 'After death the Tathāgata neither is born again nor is not born again.'\nAn instructed noble disciple, knowing thus and seeing thus, is one who normally does not declare in undeclared matters in this way. An instructed noble disciple, knowing thus and seeing thus, is not terrified, is not shaken, does not tremble, is not alarmed regarding undeclared matters.\nBhikkhu, this is the reason, this is the condition whereby an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ส่วนอริยสาวกผู้ได้สดับย่อมรู้ชัดวิปปฏิสาร รู้ชัดเหตุเกิด",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 230,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 232,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 234,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 236,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 238,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 240,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 242,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 244,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 246,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 248,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 249,
+      "old": "no other task for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 252,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 256,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 258,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 262,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 264,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 266,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 268,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 270,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 272,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 274,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 276,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 278,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 280,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 282,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 284,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 286,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 288,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 290,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 292,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 294,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 296,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 298,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 302,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 304,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 306,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 308,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 312,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 313,
+      "old": "92",
+      "new": "94",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๙๓] ภิกษุทั้งหลาย อสัทธรรม ๗ ประการนี้",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 316,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 317,
+      "old": "tangibles ... in mental phenomena and so on (49-96)\nin eye-consciousness and so on ... in ear-consciousness ... in nose-consciousness ... in tongue-consciousness ... in body-consciousness ... in mind-consciousness and so on (97-144)\nin eye-contact and so on ... in ear-contact ... in nose-contact ... in tongue-contact ... in body-contact ... in mind-contact and so on (145-192)\nin feeling born of eye-contact and so on ... in feeling born of ear-contact ... in feeling born of nose-contact ... in feeling born of tongue-contact ... in feeling born of body-contact ... in feeling born of mind-contact and so on (193-240)\nin perception of sights and so on ... in perception of sounds ... in perception of smells ... in perception of tastes ... in perception of tangibles ... in perception of mental phenomena and so on (241-288)\nin intention regarding sights and so on ... in intention regarding sounds ... in intention regarding smells ... in intention regarding tastes ... in intention regarding tangibles ... in intention regarding mental phenomena and so on (289-336)\nin craving for sights and so on ... in craving for sounds ... in craving for smells ... in craving for tastes ... in craving for tangibles ... in craving for mental phenomena and so on (337-384)\nin applied thought regarding sights and so on ... in applied thought regarding sounds ... in applied thought regarding smells ... in applied thought regarding tastes ... in applied thought regarding tangibles ... in applied thought regarding mental phenomena and so on (385-432)\nin sustained thought regarding sights and so on ... in sustained thought regarding sounds ... in sustained thought regarding smells ... in sustained thought regarding tastes ... in sustained thought regarding tangibles",
+      "new": "tangible objects ... in mental phenomena and so on (49-96)\nin eye-consciousness and so on ... in ear-consciousness ... in nose-consciousness ... in tongue-consciousness ... in body-consciousness ... in mind-consciousness and so on (97-144)\nin eye-contact and so on ... in ear-contact ... in nose-contact ... in tongue-contact ... in body-contact ... in mind-contact and so on (145-192)\nin feeling born of eye-contact and so on ... in feeling born of ear-contact ... in feeling born of nose-contact ... in feeling born of tongue-contact ... in feeling born of body-contact ... in feeling born of mind-contact and so on (193-240)\nin perception of sights and so on ... in perception of sounds ... in perception of odors ... in perception of tastes ... in perception of tangible objects ... in perception of mental phenomena and so on (241-288)\nin intention regarding sights and so on ... in intention regarding sounds ... in intention regarding odors ... in intention regarding tastes ... in intention regarding tangible objects ... in intention regarding mental phenomena and so on (289-336)\nin craving for sights and so on ... in craving for sounds ... in craving for odors ... in craving for tastes ... in craving for tangible objects ... in craving for mental phenomena and so on (337-384)\nin applied thought regarding sights and so on ... in applied thought regarding sounds ... in applied thought regarding odors ... in applied thought regarding tastes ... in applied thought regarding tangible objects ... in applied thought regarding mental phenomena and so on (385-432)\nin sustained thought regarding sights and so on ... in sustained thought regarding sounds ... in sustained thought regarding odors ... in sustained thought regarding tastes ... in sustained thought regarding tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "ในรูปอยู่ ฯลฯ ในเสียงอยู่ ... ในกลิ่นอยู่ ... ในรสอยู่ ... ในโผฏฐัพพะอยู่ ...",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 318,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 320,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 322,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Sattakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย สัตตกนิบาต",
+      "basis": "the Thai header line names สัตตกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 324,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 326,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 328,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 330,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 336,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 338,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 340,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 342,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 344,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 346,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 349,
+      "old": "sound, smell, taste, and touch, and was thus a person without taste, that is, not delighting in form, sound, smell",
+      "new": "sound, odor, taste, and touch, and was thus a person without taste, that is, not delighting in form, sound, odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "พระองค์ทรงละอัสสาทะ ความพอใจในรูป เสียง กลิ่น รส สัมผัสได้แล้ว จึงเป็นคนไม่มีรส คือ ไม่ยินดี",
+      "basis": "odors is the form used in most places. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 350,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[1. Paṭhama\n\nThe Blessed One replied: “Brahmin, there is a basis on which one might accuse me: ‘The ascetic Gotama is a man devoid of taste.’ Because the Tathāgata has entirely abandoned the tastes of form, sound, smell, taste, and tangible object, cut them off at the root, like an uprooted palmyra tree made ground only, rendered non-existent, unable to arise further. Indeed, there is this basis on which one might accuse me: ‘The ascetic Gotama is a man devoid of taste,’ but it is not what you spoke of.”\n\n2. The brahmin further said: “Master Gotama is a man without possessions.”\nThe Blessed One replied: “Brahmin, there is a basis on which one might accuse me: ‘The ascetic Gotama is a man without possessions.’ Because the Tathāgata has entirely abandoned possessions, that is, form, sound, smell",
+      "new": "Aṭṭhakanipāta\n[1. Paṭhama\n\nThe Blessed One replied: “Brahmin, there is a basis on which one might accuse me: ‘The ascetic Gotama is a man devoid of taste.’ Because the Tathāgata has entirely abandoned the tastes of form, sound, odor, taste, and tangible object, cut them off at the root, like an uprooted palmyra tree made ground only, rendered non-existent, unable to arise further. Indeed, there is this basis on which one might accuse me: ‘The ascetic Gotama is a man devoid of taste,’ but it is not what you spoke of.”\n\n2. The brahmin further said: “Master Gotama is a man without possessions.”\nThe Blessed One replied: “Brahmin, there is a basis on which one might accuse me: ‘The ascetic Gotama is a man without possessions.’ Because the Tathāgata has entirely abandoned possessions, that is, form, sound, odor",
+      "defect": "The running header names the whole volume, not the nipāta the page is in; The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "odors is the form used in most places; the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 352,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 354,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 355,
+      "old": "no further work for the sake of this state.’²\n\nBrahmin, this third true knowledge indeed was attained by us in the third watch of the night. The dense darkness that is ignorance was eliminated by us; the light that is true knowledge arose in us, just as light arises in a person who is heedful, energetic, dedicating body and mind.\n\nBrahmin, this was our third breaking out of the eggshell of ignorance, like a chick’s breaking out of the eggshell.\n\nVerañja the Brahmin Declares Himself a Lay Follower\n\nWhen the Blessed One had spoken thus, Verañja the brahmin addressed the Blessed One as follows: The venerable Gotama is the eldest brother, is the most supreme. Venerable Gotama, the words of the venerable Gotama are clear and exceedingly delightful. Venerable Gotama, the words of the venerable Gotama are clear and exceedingly delightful. The venerable Gotama makes the Dhamma clear in various ways, just like a person turning upright what was overturned, revealing what was hidden, telling the way to someone who is lost, or lighting a lamp in the dark, thinking, ‘Those with good eyes will see visible forms.’ I here go to the venerable Gotama together with the Dhamma and the Saṅgha for refuge. May the venerable Gotama remember me as a lay follower who has gone for refuge from this day forth for as long as life lasts.\n\nThe first discourse, the Verañjasutta, is finished.\n\n¹what had to be done in this context refers to the tasks regarding the 4 noble truths, namely: the full understanding of suffering, the abandoning of the origin of suffering, the realization of the cessation of suffering, and the developing of the noble eightfold path (Dī.Sī.Aṭṭha. 1/298/203)\n²there is no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’²\n\nBrahmin, this third true knowledge indeed was attained by us in the third watch of the night. The dense darkness that is ignorance was eliminated by us; the light that is true knowledge arose in us, just as light arises in a person who is heedful, energetic, dedicating body and mind.\n\nBrahmin, this was our third breaking out of the eggshell of ignorance, like a chick’s breaking out of the eggshell.\n\nVerañja the Brahmin Declares Himself a Lay Follower\n\nWhen the Blessed One had spoken thus, Verañja the brahmin addressed the Blessed One as follows: The venerable Gotama is the eldest brother, is the most supreme. Venerable Gotama, the words of the venerable Gotama are clear and exceedingly delightful. Venerable Gotama, the words of the venerable Gotama are clear and exceedingly delightful. The venerable Gotama makes the Dhamma clear in various ways, just like a person turning upright what was overturned, revealing what was hidden, telling the way to someone who is lost, or lighting a lamp in the dark, thinking, ‘Those with good eyes will see visible forms.’ I here go to the venerable Gotama together with the Dhamma and the Saṅgha for refuge. May the venerable Gotama remember me as a lay follower who has gone for refuge from this day forth for as long as life lasts.\n\nThe first discourse, the Verañjasutta, is finished.\n\n¹what had to be done in this context refers to the tasks regarding the 4 noble truths, namely: the full understanding of suffering, the abandoning of the origin of suffering, the realization of the cessation of suffering, and the developing of the noble eightfold path (Dī.Sī.Aṭṭha. 1/298/203)\n²there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำ๑เสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 356,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 358,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 360,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 362,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 364,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 366,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 368,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 370,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 372,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 374,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[1. Paṭhama\n7. Paṭhamabandhana Sutta\nOn Modes of Entrapment: The First Discourse\n[17]\nBhikkhus, a woman can bind a man in 8 ways. What 8 ways? That is:\n1. A woman can bind a man with crying.\n2. A woman can bind a man with a smile.\n1",
+      "new": "Aṭṭhakanipāta\n[1. Paṭhama\n7. Paṭhamabandhana Sutta\nOn Modes of Entrapment: The First Discourse\n[17]\nBhikkhus, a woman can bind a man in 8 ways. What 8 ways? That is:\n1. A woman can bind a man with crying.\n2. A woman can bind a man with a smile.\n3",
+      "defect": "List number copied from a misread scan digit; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต; the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 376,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 378,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 380,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 382,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 384,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 388,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 390,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 392,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 400,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 402,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 404,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 406,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 408,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 410,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 412,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 414,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 416,
+      "old": ". Paṭhamabala Sutta\n4. Dutiyabala Sutta\n9",
+      "new": ". Paṭhamabala Sutta\n8. Dutiyabala Sutta\n9",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "เกิดขึ้นได้ และไปได้ (องฺ.อฏฺฐก.อ. ๓/๓๑/๒๕๓)",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 417,
+      "old": "y will give to me.’\n4. Some person gives ",
+      "new": "y will give to me.’\n5. Some person gives ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. ทานวรรค ๑. ปฐมทานสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 418,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 422,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 424,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 426,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 428,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 430,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 434,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 436,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 438,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 440,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 442,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 444,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 446,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 448,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 450,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 452,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 456,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 462,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 464,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 466,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 468,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 470,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 474,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 476,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 478,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 480,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 482,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 484,
+      "old": "hama Āhuneyya Sutta\n4. Dutiya Āhuneyya Su",
+      "new": "hama Āhuneyya Sutta\n8. Dutiya Āhuneyya Su",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. โคตมีสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 486,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 488,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 490,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 492,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 494,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[2. Dutiya\n\nWhenever, indeed, this concentration has been developed, well developed in this way by you, then wherever you walk, you will walk at ease; wherever you stand, you will stand at ease; wherever you sit, you will sit at ease; wherever you lie down, you will lie down at ease.¹\n\nThen that bhikkhu, having been instructed by the Blessed One with this exhortation, rose from his seat, paid homage to the Blessed One, circumambulated him, and departed. Dwelling alone, diligent, ardent, resolute in body and mind, before long he directly realized for himself in the present life through higher knowledge, entered upon, and dwelled in that supreme goal, the consummation of the celibate life, for the sake of which sons of good family rightly go forth from home into homelessness, knowing clearly: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is nothing further for this state of being",
+      "new": "Aṭṭhakanipāta\n[2. Dutiya\n\nWhenever, indeed, this concentration has been developed, well developed in this way by you, then wherever you walk, you will walk at ease; wherever you stand, you will stand at ease; wherever you sit, you will sit at ease; wherever you lie down, you will lie down at ease.¹\n\nThen that bhikkhu, having been instructed by the Blessed One with this exhortation, rose from his seat, paid homage to the Blessed One, circumambulated him, and departed. Dwelling alone, diligent, ardent, resolute in body and mind, before long he directly realized for himself in the present life through higher knowledge, entered upon, and dwelled in that supreme goal, the consummation of the celibate life, for the sake of which sons of good family rightly go forth from home into homelessness, knowing clearly: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 496,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 497,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 498,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 500,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระะสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 502,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 504,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 506,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 510,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 512,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 514,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 516,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 518,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 520,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระะสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 522,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 524,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 526,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 528,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 530,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 532,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 536,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 538,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 542,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระะสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 544,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 546,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 548,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 554,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Aṭṭhakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย อัฏฐกนิบาต",
+      "basis": "the Thai header line names อัฏฐกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 556,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 558,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 560,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 562,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 564,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 566,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 568,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 570,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 572,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 574,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 576,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 578,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 582,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 584,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 586,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 588,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 590,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 592,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 594,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 596,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 598,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 600,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 606,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 608,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 610,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 612,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 613,
+      "old": "nothing further for this state of existence.’”\n\nHow is a bhikkhu one who has well cultivated the mind with wisdom?\n\nThat is, a bhikkhu has well cultivated the mind with wisdom:\n\n1. Our mind is rid of lust.\n2. Our mind is rid of irritation.\n3. Our mind is rid of delusion.\n4. Our mind is by nature without lust.\n5. Our mind is by nature without irritation.\n6. Our mind is by nature without delusion.\n7. Our mind is by nature not returning to the sensuous existence.\n8. Our mind is by nature not returning to the fine-material existence.\n9. Our mind is by nature not returning to the immaterial existence.\n\nBhikkhus, whenever a bhikkhu has well cultivated the mind with wisdom, then that bhikkhu should say: “I clearly know: ‘Birth is ended, the celibate life has been lived to completion, what was to be done has been done, there is nothing further for this state",
+      "new": "no other task for the sake of this state anymore of existence.’”\n\nHow is a bhikkhu one who has well cultivated the mind with wisdom?\n\nThat is, a bhikkhu has well cultivated the mind with wisdom:\n\n1. Our mind is rid of lust.\n2. Our mind is rid of irritation.\n3. Our mind is rid of delusion.\n4. Our mind is by nature without lust.\n5. Our mind is by nature without irritation.\n6. Our mind is by nature without delusion.\n7. Our mind is by nature not returning to the sensuous existence.\n8. Our mind is by nature not returning to the fine-material existence.\n9. Our mind is by nature not returning to the immaterial existence.\n\nBhikkhus, whenever a bhikkhu has well cultivated the mind with wisdom, then that bhikkhu should say: “I clearly know: ‘Birth is ended, the celibate life has been lived to completion, what was to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "เสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 614,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[1. Paṭhama\n6. Silāyūpasutta\nOn the Mind Compared to a Stone Pillar\n[26]\nAt one time the Venerable Sāriputta and the Venerable Candikāputta were dwelling at the Bamboo Grove, the Squirrels’ Sanctuary,¹ in the domain of Rājagaha. There the Venerable Candikāputta addressed the bhikkhus: “Venerable friends, Devadatta teaches the Dhamma to the bhikkhus in this way: ‘Venerable friends, when a bhikkhu develops the mind by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is nothing further for this state of being.’”’”\n\nWhen the Venerable Candikāputta said this, the Venerable Sāriputta said to the Venerable Candikāputta: “Friend Candikāputta, Devadatta does not teach the Dhamma to the bhikkhus in this way: ‘When a bhikkhu develops the mind by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is nothing further for this state of being.’”’ Rather, Devadatta teaches the Dhamma to the bhikkhus in this way: ‘Venerable friends, when a bhikkhu develops the mind well by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is nothing further for this state of being.’”’”\n\nEven a second time and so on\n\nEven a third time, the Venerable Candikāputta addressed the bhikkhus: “Venerable friends, Devadatta teaches the Dhamma to the bhikkhus in this way: ‘Venerable friends, when a bhikkhu develops the mind by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is nothing further for this state of being",
+      "new": "Navakanipāta\n[1. Paṭhama\n6. Silāyūpasutta\nOn the Mind Compared to a Stone Pillar\n[26]\nAt one time the Venerable Sāriputta and the Venerable Candikāputta were dwelling at the Bamboo Grove, the Squirrels’ Sanctuary,¹ in the domain of Rājagaha. There the Venerable Candikāputta addressed the bhikkhus: “Venerable friends, Devadatta teaches the Dhamma to the bhikkhus in this way: ‘Venerable friends, when a bhikkhu develops the mind by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is no other task for the sake of this state anymore.’”’”\n\nWhen the Venerable Candikāputta said this, the Venerable Sāriputta said to the Venerable Candikāputta: “Friend Candikāputta, Devadatta does not teach the Dhamma to the bhikkhus in this way: ‘When a bhikkhu develops the mind by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is no other task for the sake of this state anymore.’”’ Rather, Devadatta teaches the Dhamma to the bhikkhus in this way: ‘Venerable friends, when a bhikkhu develops the mind well by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is no other task for the sake of this state anymore.’”’”\n\nEven a second time and so on\n\nEven a third time, the Venerable Candikāputta addressed the bhikkhus: “Venerable friends, Devadatta teaches the Dhamma to the bhikkhus in this way: ‘Venerable friends, when a bhikkhu develops the mind by means of the mind, then that bhikkhu should declare: “I clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done has been completed, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 615,
+      "old": "no further work for the sake of this state.’”’ But Devadatta teaches the Dhamma to the bhikkhus in this way: Friends, when a bhikkhu develops the mind well with the mind, then that bhikkhu should declare thus: “I clearly know: ‘Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”’ But Devadatta teaches the Dhamma to the bhikkhus in this way: Friends, when a bhikkhu develops the mind well with the mind, then that bhikkhu should declare thus: “I clearly know: ‘Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีก",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 616,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[1. Paṭhama\n\nwould not shake, tremble, or rock that stone pillar. For what reason? Because the hole is deep and the stone pillar is well buried, in the same way, even if coarse forms cognizable by the eye come into the eye-door of a bhikkhu whose mind is rightly liberated like this, those forms cannot overwhelm his mind. His mind is not mixed with those forms at all; it is a mind established, unshaken, and he contemplates the decay of that form, just so.\nEven if coarse sounds cognizable by the ear and so on\nEven if coarse odors cognizable by the nose and so on\nEven if coarse tastes cognizable by the tongue and so on\nEven if coarse tactile objects cognizable by the body and so on\nEven if coarse mental objects cognizable by the mind come into the mind-door of a bhikkhu whose mind is rightly liberated like this, those mental objects cannot overwhelm his mind. His mind is not mixed with those mental objects at all; it is a mind established, unshaken, and he contemplates the decay of that mental object",
+      "new": "Navakanipāta\n[1. Paṭhama\n\nwould not shake, tremble, or rock that stone pillar. For what reason? Because the hole is deep and the stone pillar is well buried, in the same way, even if coarse forms cognizable by the eye come into the eye-door of a bhikkhu whose mind is rightly liberated like this, those forms cannot overwhelm his mind. His mind is not mixed with those forms at all; it is a mind established, unshaken, and he contemplates the decay of that form, just so.\nEven if coarse sounds cognizable by the ear and so on\nEven if coarse odors cognizable by the nose and so on\nEven if coarse tastes cognizable by the tongue and so on\nEven if coarse tangible objects cognizable by the body and so on\nEven if coarse mental phenomena cognizable by the mind come into the mind-door of a bhikkhu whose mind is rightly liberated like this, those mental phenomena cannot overwhelm his mind. His mind is not mixed with those mental phenomena at all; it is a mind established, unshaken, and he contemplates the decay of that mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; tangible objects is the one wording used in every volume; the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 618,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 620,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 622,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 626,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 628,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 630,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 632,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 634,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 636,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 638,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 640,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 642,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 644,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[1. Paṭhama\nthe ear (ear) will be called that very ear; that is, those sounds will not experience that base, and that base will not experience those sounds.\nThe nose (nose) will be called that very nose; that is, those odors will not experience that base, and that base will not experience those odors.\nThe tongue (tongue) will be called that very tongue; that is, those tastes will not experience that base, and that base will not experience those tastes.\nThe body will be called that very body; that is, those tangibles will not experience that base, and that base will not experience those tangibles",
+      "new": "Navakanipāta\n[1. Paṭhama\nthe ear (ear) will be called that very ear; that is, those sounds will not experience that base, and that base will not experience those sounds.\nThe nose (nose) will be called that very nose; that is, those odors will not experience that base, and that base will not experience those odors.\nThe tongue (tongue) will be called that very tongue; that is, those tastes will not experience that base, and that base will not experience those tastes.\nThe body will be called that very body; that is, those tangible objects will not experience that base, and that base will not experience those tangible objects",
+      "defect": "The running header names the whole volume, not the nipāta the page is in; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "tangible objects is the one wording used in every volume; the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 646,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 648,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 652,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 654,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 656,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 658,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 660,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 664,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 666,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 668,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 670,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 674,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 678,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 680,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta\n[2. Dutiya\n2. contemplates feelings in feeling, and so on\n3. contemplates mind in mind, and so on\n4. contemplates mind-objects in mind-objects",
+      "new": "Navakanipāta\n[2. Dutiya\n2. contemplates feelings in feeling, and so on\n3. contemplates mind in mind, and so on\n4. contemplates mental phenomena in mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์; The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "mental phenomena is the form chosen for the books; the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 682,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 684,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 686,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 692,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 694,
+      "old": "Sattaka-Aṭṭhaka-Navakanipāta",
+      "new": "Navakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย นวกนิบาต",
+      "basis": "the Thai header line names นวกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 715,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 346,
+      "old": "saṁv समझौते / saṁvāsanāsana",
+      "new": "saṁvāsanāsana",
+      "defect": "A stray Devanagari word inside a Pali term",
+      "thai_evidence": "(๓) สังวาสนาสนะ(ให้ฉิบหายจากสังวาส)",
+      "basis": "the Thai gives only สังวาสนาสนะ; the stray word is not in the source"
+    },
+    {
+      "pdf_page": 352,
+      "old": "Eggshell (กระเปาะ) refers",
+      "new": "Eggshell (krapao) refers",
+      "defect": "A Thai word left in the English footnote",
+      "thai_evidence": "กระเปาะ",
+      "basis": "the footnote explains the Thai word กระเปาะ; it is romanised instead of left in Thai script"
+    },
+    {
+      "pdf_page": 352,
+      "old": "The word ‘กระเปาะ’ means",
+      "new": "The word ‘krapao’ means",
+      "defect": "A Thai word left in the English footnote",
+      "thai_evidence": "กระเปาะ",
+      "basis": "the footnote explains the Thai word กระเปาะ; it is romanised instead of left in Thai script"
+    },
+    {
+      "pdf_page": 352,
+      "old": "are called กระเปาะ, such as",
+      "new": "are called krapao, such as",
+      "defect": "A Thai word left in the English footnote",
+      "thai_evidence": "กระเปาะ",
+      "basis": "the footnote explains the Thai word กระเปาะ; it is romanised instead of left in Thai script"
+    },
+    {
+      "pdf_page": 472,
+      "old": "[๒. ทุติย",
+      "new": "[2. Second",
+      "defect": "Thai header fragment left in the English",
+      "thai_evidence": "[๒. ทุติย",
+      "basis": "the fragment is the running header's section number, rendered '[2. Second' on the other pages"
+    },
+    {
+      "pdf_page": 508,
+      "old": "relinquished the life-formation, this earth shook, trembled, quaked, and resounded. This is the",
+      "new": "relinquished the life-formation, this earth shook, trembled, quaked, and resounded. This is the seventh cause and condition that makes the earth shake violently.\n8. The occasion when the Tathāgata attained final Nibbāna with the Nibbāna element without residue remaining, this earth shook, trembled, quaked, and resounded. This is the eighth cause and condition that makes the earth shake violently.\nĀnanda, these are the eight causes and conditions that make the earth shake violently.\nThe tenth Bhūmicāla Sutta ends.\nThe second Bhūmicālavagga ends.\nSummary of the suttas in this vagga, namely:",
+      "defect": "The model stopped at its output limit (MAX_TOKENS) and the draft ends mid-sentence; the rest of the page was written from the Thai",
+      "thai_evidence": "๗. ... นี้เป็นเหตุปัจจัยประการที่ ๗ ที่ทำให้แผ่นดินไหวอย่างรุนแรง / ๘. คราวที่ตถาคตปรินิพพานด้วยอนุปาทิเสสนิพพานธาตุ ... / อานนท์ เหตุปัจจัย ๘ ประการนี้แล ... / ภูมิจาลสูตรที่ ๑๐ จบ / ภูมิจาลวรรคที่ ๒ จบ / รวมพระสูตรที่มีในวรรคนี้ คือ",
+      "basis": "the missing lines translated directly from the Thai in the draft's own wording; no API call"
+    },
+    {
+      "pdf_page": 688,
+      "old": "mindful, having removed",
+      "new": "mindful, having removed covetousness and distress in the world.\n2. Contemplates feelings in feelings, and so on.\n3. Contemplates the mind in the mind, and so on.\n4. Contemplates phenomena in phenomena, ardent, clearly comprehending, mindful, having removed covetousness and distress in the world.\nBhikkhus, a bhikkhu should develop these four establishments of mindfulness for the abandoning of these five mental fetters.\nThe tenth Cetosovinibandhasutta ends.\nThe second Satipaṭṭhānavagga ends.\nSummary of the suttas in this vagga, namely:",
+      "defect": "The model stopped at its output limit (MAX_TOKENS) and the draft ends mid-sentence; the rest of the page was written from the Thai",
+      "thai_evidence": "๑. พิจารณาเห็นกายในกาย ... กำจัดอภิชฌาและโทมนัสในโลกได้ / ๒. ... ฯลฯ / ๓. ... ฯลฯ / ๔. ... / ภิกษุพึงเจริญสติปัฏฐาน ๔ ประการนี้ เพื่อละกิเลสเครื่องผูกใจ ๕ ประการนี้แล / เจตโสวินิพันธสูตรที่ ๑๐ จบ / สติปัฏฐานวรรคที่ ๒ จบ",
+      "basis": "the missing lines translated directly from the Thai in the draft's own wording; no API call"
+    },
+    {
+      "pdf_page": 129,
+      "old": "7. Passaddhisutta\n8.",
+      "new": "7. Passaddhisutta\nOn the reason for being called tranquility (passaddhi)\n8.",
+      "defect": "Contents subtitles the Thai prints were left out",
+      "thai_evidence": "ว่าด้วยเหตุให้ตรัสเรียกว่า ปัสสัทธิ / นิโรธ / อนุปุพพนิโรธ; ว่าด้วยมัจฉริยะ; ว่าด้วยอุทธัมภาคิยสังโยชน์",
+      "basis": "each contents entry has a subtitle line in the Thai; the draft dropped these five, so the page could not be paired with the Thai lines"
+    },
+    {
+      "pdf_page": 129,
+      "old": "9. Nirodhasutta\n10. Anupubbanirodhasutta\n11.",
+      "new": "9. Nirodhasutta\nOn the reason for being called cessation (nirodha)\n10. Anupubbanirodhasutta\nOn the reason for being called progressive cessation (anupubbanirodha)\n11.",
+      "defect": "Contents subtitles the Thai prints were left out",
+      "thai_evidence": "ว่าด้วยเหตุให้ตรัสเรียกว่า ปัสสัทธิ / นิโรธ / อนุปุพพนิโรธ; ว่าด้วยมัจฉริยะ; ว่าด้วยอุทธัมภาคิยสังโยชน์",
+      "basis": "each contents entry has a subtitle line in the Thai; the draft dropped these five, so the page could not be paired with the Thai lines"
+    },
+    {
+      "pdf_page": 129,
+      "old": "7. Macchariyasutta\n8. Uddhambhāgiyasutta",
+      "new": "7. Macchariyasutta\nOn stinginess\n8. Uddhambhāgiyasutta\nOn the higher fetters",
+      "defect": "Contents subtitles the Thai prints were left out",
+      "thai_evidence": "ว่าด้วยเหตุให้ตรัสเรียกว่า ปัสสัทธิ / นิโรธ / อนุปุพพนิโรธ; ว่าด้วยมัจฉริยะ; ว่าด้วยอุทธัมภาคิยสังโยชน์",
+      "basis": "each contents entry has a subtitle line in the Thai; the draft dropped these five, so the page could not be paired with the Thai lines"
+    },
+    {
+      "pdf_page": 342,
+      "old": "r ... arisen loss of honor ... arisen evil desire ... continually overcome arisen having evil friends, taints and distress that cause vexation would arise",
+      "new": "r ... arisen loss of honor ... arisen evil desire ... arisen having evil friends, taints and distress that cause vexation would arise",
+      "defect": "A positive 'continually overcome' inserted inside a negated sentence",
+      "thai_evidence": "ภิกษุทั้งหลาย เพราะเมื่อภิกษุไม่ครอบงำ ... ความมีมิตรชั่วที่เกิดขึ้นอยู่ อาสวะและความเร่าร้อน ... พึงเกิดขึ้น",
+      "basis": "the single ไม่ครอบงำ governs the whole abbreviated list; the last item has no verb of its own"
+    },
+    {
+      "pdf_page": 554,
+      "old": "ce) and so on.\nBhikkhus, a bhikkhu should develop these 4 qualities for the relinquishment of heedlessness",
+      "new": "ce) and so on.\nBhikkhus, a bhikkhu should develop these 8 qualities for the relinquishment of heedlessness",
+      "defect": "Number copied from a scan misread (๔ for ๘)",
+      "thai_evidence": "ธรรม ๔ ประการนี้ เพื่อความสละคืนปมาทะ",
+      "basis": "this is the Aṭṭhakanipāta; the other two closing lines on the page read ๘ ประการ"
+    },
+    {
+      "pdf_page": 554,
+      "old": "4\nSutta Piṭaka Aṅguttaranikāya Aṭṭhakanipāta\n\n... for the fading away of lust",
+      "new": "4\nSutta Piṭaka Aṅguttaranikāya Aṭṭhakanipāta\n\n... for the decay of lust",
+      "defect": "เสื่อมไป and คลายไป rendered almost alike",
+      "thai_evidence": "... เพื่อความเสื่อมไปแห่งราคะ / ... เพื่อความคลายไปแห่งราคะ",
+      "basis": "เสื่อมไป is rendered 'decay' on page 694; คลายไป stays 'fading'"
+    },
+    {
+      "pdf_page": 554,
+      "old": "itation\n... for the destruction of irritation\n... for the fading away of irritation",
+      "new": "itation\n... for the destruction of irritation\n... for the decay of irritation",
+      "defect": "เสื่อมไป and คลายไป rendered almost alike",
+      "thai_evidence": "... เพื่อความเสื่อมไปแห่งโทสะ",
+      "basis": "เสื่อมไป is rendered 'decay' on page 694"
+    },
+    {
+      "pdf_page": 619,
+      "old": "sconduct ...\n4. A person who speaks falsehood ...\n4. A person who consumes intoxicants",
+      "new": "sconduct ...\n4. A person who speaks falsehood ...\n5. A person who consumes intoxicants",
+      "defect": "List number copied from the Thai (4 twice)",
+      "thai_evidence": "๑ ๒ ๓ ๔ and ๔ again for the surā item",
+      "basis": "the fifth precept follows the fourth (falsehood)"
+    },
+    {
+      "pdf_page": 694,
+      "old": "ing down on others) ... intoxication (vanity) ... negligence (heedlessness), and so on",
+      "new": "ing down on others) ... intoxication (vanity) ... heedlessness (negligence), and so on",
+      "defect": "Term order differs from the rest of the volume",
+      "thai_evidence": "ปมาทะ(ความประมาท)",
+      "basis": "pages 517 and 554 render ปมาทะ 'heedlessness (negligence)'"
+    },
+    {
+      "pdf_page": 694,
+      "old": "Bhikkhus, a bhikkhu should develop these 9 things for the relinquishment of negligence",
+      "new": "Bhikkhus, a bhikkhu should develop these 9 things for the relinquishment of heedlessness",
+      "defect": "Term differs from the rest of the volume",
+      "thai_evidence": "เพื่อความสละคืนปมาทะ",
+      "basis": "ปมาทะ is 'heedlessness' elsewhere"
+    },
+    {
+      "pdf_page": 174,
+      "old": " standing, long ordained, who take up the burden. They will attend to that duty,",
+      "new": " standing, long ordained, who take up the burden. They will become evident through that duty,",
+      "defect": "ปรากฏ rendered as 'attend to'",
+      "thai_evidence": "ท่านเหล่านั้นจักปรากฏด้วยกิจนั้น",
+      "basis": "จักปรากฏ means 'will appear / be manifest'; the Thai does not say they will do the task"
+    },
+    {
+      "pdf_page": 300,
+      "old": "a\n4. The Dhammaññū Sutta\n5. The Pārisattaka Sutta\n6. The Sakkasacca Sutta",
+      "new": "a\n4. The Dhammaññū Sutta\n5. The Pārisattaka Sutta\n6. The Sakkacca Sutta",
+      "defect": "Sutta name copied from a scan misread",
+      "thai_evidence": "๖. สักสัจจสูตร (scan) / สักกัจจสูตร on page 280",
+      "basis": "the sutta is Sakkaccasutta where it is taught on page 280"
+    },
+    {
+      "pdf_page": 300,
+      "old": "cannot find food does not consume food.\nBhikkhus, in this way we have determined",
+      "new": "cannot find food does not consume food.\nBhikkhus, in this way I have determined",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "ภิกษุทั้งหลาย ... เราได้กำหนด",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 300,
+      "old": "ot become remorseful (burning with regret) later. This is our instruction to you.",
+      "new": "ot become remorseful (burning with regret) later. This is my instruction to you.",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "นี้เป็นอนุสาสนีของเรา",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 207,
+      "old": "yaññavagga 6. Dutiyasaññāsutta\n\nIt is in this way that we said:",
+      "new": "yaññavagga 6. Dutiyasaññāsutta\n\nIt is in this way that I said:",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เรากล่าวว่า",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 207,
+      "old": "that perception of death.\n\nIt was for this reason that we said:",
+      "new": "that perception of death.\n\nIt was for this reason that I said:",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เรากล่าวว่า",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 207,
+      "old": "hless as its culmination.” (2)\n\nIt is in this way that we said:",
+      "new": "hless as its culmination.” (2)\n\nIt is in this way that I said:",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เรากล่าวว่า",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 610,
+      "old": "Sutta\nOn Things Rooted in Craving¹\n[23]\nBhikkhus, we will teach 9 things",
+      "new": "Sutta\nOn Things Rooted in Craving¹\n[23]\nBhikkhus, I will teach 9 things",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เราจักแสดง",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 610,
+      "old": "ters upon them and abides in them in the present. We say this is his",
+      "new": "ters upon them and abides in them in the present. I say this is his",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เรากล่าวว่านี้เป็น",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 610,
+      "old": "bhivinaya, he can answer without being at a loss. We say this is his",
+      "new": "bhivinaya, he can answer without being at a loss. I say this is his",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เรากล่าวว่านี้เป็น",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 610,
+      "old": "nd requisites for sickness as medicinal supplies. We say this is his",
+      "new": "nd requisites for sickness as medicinal supplies. I say this is his",
+      "defect": "The Buddha's 'I' rendered 'we'",
+      "thai_evidence": "เรากล่าวว่านี้เป็น",
+      "basis": "เรา is the Buddha's singular"
+    },
+    {
+      "pdf_page": 7,
+      "old": "om.\nIn B.E. 2527, Somdet Phra Ariyavangsagatayana (Vasana Vānamahāthera)",
+      "new": "om.\nIn B.E. 2527, Somdet Phra Ariyavangsagatayana (Vāsana Vāsanamahāthera)",
+      "defect": "Name garbled",
+      "thai_evidence": "วาสน์ วาสนมหาเถร",
+      "basis": "the epithet is Vāsanamahāthera"
+    },
+    {
+      "pdf_page": 699,
+      "old": "e, child\n11/453\nManaging work well\n49/324, 50/328\nCāndikāputta, Venerable",
+      "new": "e, child\n11/453\nManaging work well\n49/324, 50/328\nCandikāputta, Venerable",
+      "defect": "Name misspelled",
+      "thai_evidence": "จันทิกาบุตร",
+      "basis": "จันทิกา is Candikā"
+    }
+  ]
+}

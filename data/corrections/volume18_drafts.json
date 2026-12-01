@@ -1,0 +1,2533 @@
+{
+  "note": "Reviewed corrections to Volume 18 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 125,
+      "old": "s, seeing thus, an educated noble disciple does not long f",
+      "new": "s, seeing thus, an instructed noble disciple does not long f",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 125,
+      "old": "uffering, not to speak of sights that are present. Seeing thus, an educated noble disciple does not long for sights that are past, does not delight in sig",
+      "new": "uffering, not to speak of sights that are present. Seeing thus, an instructed noble disciple does not long for sights that are past, does not delight in sig",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 125,
+      "old": " nonself, not to speak of sights that are present. Seeing thus, an educated noble disciple does not long for sights that are past, does not delight in sig",
+      "new": " nonself, not to speak of sights that are present. Seeing thus, an instructed noble disciple does not long for sights that are past, does not delight in sig",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 144,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 145,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ข้าพเจ้าได้สดับมาอย่างนี้",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 152,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 154,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ ...",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 159,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม่ในจักขุ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 184,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ภิกษุ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ ฯลฯ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 196,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“อานนท์ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ ย่อม",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 205,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“พาหิยะ อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ ย่อม",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 239,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "“ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม่ในจักขุ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 292,
+      "old": "tana\n\nBhikkhus, an educated noble disciple, seeing thus, b",
+      "new": "tana\n\nBhikkhus, an instructed noble disciple, seeing thus, b",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 292,
+      "old": "ness?\nBhikkhus, an educated noble disciple, seeing thus, a",
+      "new": "ness?\nBhikkhus, an instructed noble disciple, seeing thus, a",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมเบื่อหน่ายแม้ในจักขุ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 329,
+      "old": "ht wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an educated noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Forty",
+      "new": "ht wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Forty",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 329,
+      "old": "ht wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an educated noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Fifty",
+      "new": "ht wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Fifty",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 329,
+      "old": " Bhikkhus, seeing thus, an educated noble disciple and so on knows clearly",
+      "new": " Bhikkhus, seeing thus, an instructed noble disciple and so on knows clearly",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 331,
+      "old": "ring.\nBhikkhus, an educated noble disciple seeing thus and",
+      "new": "ring.\nBhikkhus, an instructed noble disciple seeing thus and",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 331,
+      "old": "self.\nBhikkhus, an educated noble disciple seeing thus and",
+      "new": "self.\nBhikkhus, an instructed noble disciple seeing thus and",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 392,
+      "old": "se that learned noble disciple clearly",
+      "new": "se that instructed noble disciple clearly",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เพราะอริยสาวกผู้ได้สดับนั้นรู้ชัดเครื่องสลัดออกจากทุกขเวทนา เว้นจาก",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 392,
+      "old": "s, this learned noble disciple is call",
+      "new": "s, this instructed noble disciple is call",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เพราะอริยสาวกผู้ได้สดับนั้นรู้ชัดเครื่องสลัดออกจากทุกขเวทนา เว้นจาก",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 392,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เพราะอริยสาวกผู้ได้สดับนั้นรู้ชัดเครื่องสลัดออกจากทุกขเวทนา เว้นจาก",
+      "basis": "the volume's other pages and Volumes 12–17 render the hearer-disciple as the instructed noble disciple"
+    },
+    {
+      "pdf_page": 48,
+      "old": "In the Pali language, ฯเปฯ (pronounced pe) is used for abbreviating text. In the Thai language, ฯลฯ (pronounced la) is used, called paiyān yai, used for abbreviating text; but if abbreviating a word, ฯ is used, called paiyān nōi, such as Krung Thep ฯ.",
+      "new": "In the Pali language, the sign ‘…pe…’ (pronounced pe) is used for abbreviating text. In the Thai language, the sign ‘…la…’ (pronounced la) is used, called paiyān yai, used for abbreviating text; but if abbreviating a word, the sign called paiyān nōi is used, as in the abbreviated Krung Thep.",
+      "defect": "Thai characters left in the English",
+      "thai_evidence": "๓.๑ ปฐมเปยยาลวรรค",
+      "basis": "the Thai signs ฯเปฯ, ฯลฯ and ฯ are named by their Thai names and readings, as the sentence itself gives them"
+    },
+    {
+      "pdf_page": 291,
+      "old": "7. Ajjhattaniccเหตุsutta",
+      "new": "7. Ajjhattaniccahetusutta",
+      "defect": "Thai letters inside a sutta title",
+      "thai_evidence": "๗. อัชฌัตตอนิจจเหตุสูตร",
+      "basis": "เหตุ is hetu; the same title is spelled Ajjhattaniccahetusutta on its other pages"
+    },
+    {
+      "pdf_page": 13,
+      "old": "bles, and mind-objects that are ",
+      "new": "bles, and mental phenomena that are ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รส โผฏฐัพพะ ธรรมารมณ์ที่เป็นอดีตและอนาคตไม่เที่ยง เป็นทุกข์ เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 13,
+      "old": "he gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangibles, and mind-objects. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n3-4. Paṭ",
+      "new": "he gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangibles, and mental phenomena. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n3-4. Paṭ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รส โผฏฐัพพะ ธรรมารมณ์ที่เป็นอดีตและอนาคตไม่เที่ยง เป็นทุกข์ เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 13,
+      "old": "he gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangibles, and mind-objects. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n5-6. Paṭ",
+      "new": "he gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangibles, and mental phenomena. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n5-6. Paṭ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รส โผฏฐัพพะ ธรรมารมณ์ที่เป็นอดีตและอนาคตไม่เที่ยง เป็นทุกข์ เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 14,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะ ธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 19,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะ ธรรมารมณ์ ชื่อว่าผู้มีปกติอยู่กับเพื่อน ผู้ไม่เพลิดเพลินด้วยอายตนะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 31,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "๒๓) มโนธาตุ มโนวิญญาณธาตุ ธัมมธาตุ (ธรรมารมณ์และหทัยวัตถุ)",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 125,
+      "old": " long for mental objects that are ",
+      "new": " long for mental phenomena that are ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 125,
+      "old": "elight in mental objects that are ",
+      "new": "elight in mental phenomena that are ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 125,
+      "old": "sation of mental objects that are ",
+      "new": "sation of mental phenomena that are ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 125,
+      "old": "Mental objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 125,
+      "old": " speak of mental objects that are ",
+      "new": " speak of mental phenomena that are ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ย่อมไม่เยื่อใยธรรมารมณ์ที่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 133,
+      "old": "cation in mental object, beings w",
+      "new": "cation in mental phenomenon, beings w",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ถ้าคุณของธรรมารมณ์จักไม่มีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 133,
+      "old": "harmed by mental object. But beca",
+      "new": "harmed by mental phenomenon. But beca",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ถ้าคุณของธรรมารมณ์จักไม่มีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 133,
+      "old": "cation in mental object, beings a",
+      "new": "cation in mental phenomenon, beings a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ถ้าคุณของธรรมารมณ์จักไม่มีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 133,
+      "old": "harmed by mental object.\n\n¹ Here,",
+      "new": "harmed by mental phenomenon.\n\n¹ Here,",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ถ้าคุณของธรรมารมณ์จักไม่มีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 135,
+      "old": "lights in mental objects is said t",
+      "new": "lights in mental phenomena is said t",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ผู้ที่เพลิดเพลินธรรมารมณ์ ชื่อว่าเพลิดเพลินทุกข์ ผู้ที่เพลิดเพลินทุกข์ เรา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 135,
+      "old": "elight in mental objects is said n",
+      "new": "elight in mental phenomena is said n",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ผู้ที่เพลิดเพลินธรรมารมณ์ ชื่อว่าเพลิดเพลินทุกข์ ผู้ที่เพลิดเพลินทุกข์ เรา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 137,
+      "old": "tation of mind-objects—this is t",
+      "new": "tation of mental phenomena—this is t",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ความเกิดขึ้น ความตั้งอยู่ ความบังเกิด ความปรากฏแห่งธรรมารมณ์ นี้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 137,
+      "old": "arance of mind-objects—this is t",
+      "new": "arance of mental phenomena—this is t",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ความเกิดขึ้น ความตั้งอยู่ ความบังเกิด ความปรากฏแห่งธรรมารมณ์ นี้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 138,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "(๔) กายกับโผฏฐัพพะ (๖) มโนกับธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 139,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโน๑เป็นสิ่งที่ควรละ ธรรมารมณ์เป็นสิ่งที่ควรละ มโนวิญญาณ๒เป็นสิ่งที่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 140,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนเป็นสิ่งที่ควรรู้ยิ่ง กำหนดรู้แล้วละ ธรรมารมณ์เป็นสิ่งที่ควรรู้ยิ่ง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 141,
+      "old": "mind objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพื่อความสิ้นทุกข์ ... ธรรมารมณ์ ฯลฯ มโนวิญญาณ ฯลฯ มโนสัมผัส ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 143,
+      "old": "-consciousness, and mind-objects to be cognized by e",
+      "new": "-consciousness, and mental phenomena to be cognized by e",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ จักขุ รูป จักขุวิญญาณ และธรรมารมณ์ที่พึงรู้แจ้งทางจักขุวิญญาณ ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 143,
+      "old": "-consciousness, and mind-objects to be cognized by t",
+      "new": "-consciousness, and mental phenomena to be cognized by t",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ จักขุ รูป จักขุวิญญาณ และธรรมารมณ์ที่พึงรู้แจ้งทางจักขุวิญญาณ ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 143,
+      "old": "-consciousness, and mind-objects to be cognized by b",
+      "new": "-consciousness, and mental phenomena to be cognized by b",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ จักขุ รูป จักขุวิญญาณ และธรรมารมณ์ที่พึงรู้แจ้งทางจักขุวิญญาณ ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 143,
+      "old": "ss; mind, mind-objects, mind-con",
+      "new": "ss; mind, mental phenomena, mind-con",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ จักขุ รูป จักขุวิญญาณ และธรรมารมณ์ที่พึงรู้แจ้งทางจักขุวิญญาณ ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 143,
+      "old": "-consciousness, and mind-objects to be cognized by m",
+      "new": "-consciousness, and mental phenomena to be cognized by m",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ จักขุ รูป จักขุวิญญาณ และธรรมารมณ์ที่พึงรู้แจ้งทางจักขุวิญญาณ ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 152,
+      "old": "o on\n“Are mind-objects and so on",
+      "new": "o on\n“Are mental phenomena and so on",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "“ธรรมารมณ์ ฯลฯ มโนวิญญาณ ฯลฯ มโนสัมผัส เที่ยงหรือไม่เที่ยง”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 152,
+      "old": "en toward mind-objects, experien",
+      "new": "en toward mental phenomena, experien",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "“ธรรมารมณ์ ฯลฯ มโนวิญญาณ ฯลฯ มโนสัมผัส เที่ยงหรือไม่เที่ยง”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 154,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนมีความเกิดเป็นธรรมดา ธรรมารมณ์มีความเกิดเป็นธรรมดา มโนวิญญาณ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 156,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนมีความดับไปเป็นธรรมดา ธรรมารมณ์มีความดับไปเป็นธรรมดา มโน-",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 159,
+      "old": "ppressed, mind-objects are oppre",
+      "new": "ppressed, mental phenomena are oppre",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนถูกเบียดเบียน ธรรมารมณ์ถูกเบียดเบียน มโนวิญญาณถูกเบียดเบียน",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 159,
+      "old": "even with mind-objects, becomes ",
+      "new": "even with mental phenomena, becomes ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนถูกเบียดเบียน ธรรมารมณ์ถูกเบียดเบียน มโนวิญญาณถูกเบียดเบียน",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 161,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "อวิชชาได้ วิชชาจึงจะเกิดขึ้น เมื่อรู้เห็นธรรมารมณ์ มโนวิญญาณ มโนสัมผัส แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 162,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เมื่อรู้เห็นโสตะ ... ฆานะ ... ชิวหา ... กาย ... มโน ... ธรรมารมณ์ ...",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 165,
+      "old": " mind and mind-objects, mind-con",
+      "new": " mind and mental phenomena, mind-con",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพราะอาศัยมโนและธรรมารมณ์ มโนวิญญาณจึงเกิด ความประจวบแห่งธรรม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 165,
+      "old": "even with mind-objects, becomes ",
+      "new": "even with mental phenomena, becomes ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพราะอาศัยมโนและธรรมารมณ์ มโนวิญญาณจึงเกิด ความประจวบแห่งธรรม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 168,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ในธรรมารมณ์ ย่อมเบื่อหน่ายแม้ในมโนวิญญาณ ย่อมเบื่อหน่ายแม้ในมโนสัมผัส",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 170,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชักให้ใคร่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 170,
+      "old": "d to that mind-object, when he ",
+      "new": "d to that mental phenomenon, when he ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชักให้ใคร่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 170,
+      "old": "d to that mind-object, delight ",
+      "new": "d to that mental phenomenon, delight ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชักให้ใคร่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 174,
+      "old": "the mind, mind-objects, mind-con",
+      "new": "the mind, mental phenomena, mind-con",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ชิวหา ฯลฯ มโน ธรรมารมณ์ มโนวิญญาณ ธรรมที่พึงรู้แจ้งทางมโนวิญญาณ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 174,
+      "old": " mind, no mind-objects, no mind-",
+      "new": " mind, no mental phenomena, no mind-",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ชิวหา ฯลฯ มโน ธรรมารมณ์ มโนวิญญาณ ธรรมที่พึงรู้แจ้งทางมโนวิญญาณ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 186,
+      "old": "Mental objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ความพอใจในมโนนั้น ธรรมารมณ์ ... มโนวิญญาณ ... มโนสัมผัส ... แม้ความ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 188,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ฯลฯ มโน ... ธรรมารมณ์ ... มโนวิญญาณ ... มโนสัมผัส ... แม้ความเสวย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 193,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนมีความแตกสลายเป็นธรรมดา ธรรมารมณ์มีความแตกสลายเป็นธรรมดา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 201,
+      "old": "there are and so on\nThere are mind-objects cognizable by the mind that a",
+      "new": "there are and so on\nThere are mental phenomena cognizable by the mind that a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 201,
+      "old": "ns clinging to that mind-object, when he delights i",
+      "new": "ns clinging to that mental phenomenon, when he delights i",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 201,
+      "old": "ns clinging to that mind-object, delight arises. I ",
+      "new": "ns clinging to that mental phenomenon, delight arises. I ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 201,
+      "old": " ceases.’ and so on\nThere are mind-objects cognizable by the mind that a",
+      "new": " ceases.’ and so on\nThere are mental phenomena cognizable by the mind that a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 201,
+      "old": "in clinging to that mind-object, when he does not d",
+      "new": "in clinging to that mental phenomenon, when he does not d",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 201,
+      "old": "in clinging to that mind-object, delight ceases. I ",
+      "new": "in clinging to that mental phenomenon, delight ceases. I ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 209,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ไม่พึงกำหนดหมายธรรมารมณ์ ฯลฯ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 210,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "(๕) กายกับโผฏฐัพพะ (๖) มโนกับธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 216,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจเหล่าใด",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 217,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กำหนัด หรือรักใคร่ในธรรมารมณ์เหล่านั้นหรือ”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 220,
+      "old": "g known a mental object, has mind",
+      "new": "g known a mental phenomenon, has mind",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บุคคลนั้นรู้ธรรมารมณ์แล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 220,
+      "old": "oward the mental object, has a mi",
+      "new": "oward the mental phenomenon, has a mi",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บุคคลนั้นรู้ธรรมารมณ์แล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 220,
+      "old": "e knows a mental object and exper",
+      "new": "e knows a mental phenomenon and exper",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บุคคลนั้นรู้ธรรมารมณ์แล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 221,
+      "old": "g known a mind-object,\nbeing mi",
+      "new": "g known a mental phenomenon,\nbeing mi",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บุคคลนั้นรู้ธรรมารมณ์แล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 221,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บุคคลนั้นรู้ธรรมารมณ์แล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 221,
+      "old": "e knows a mind-object and exper",
+      "new": "e knows a mental phenomenon and exper",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บุคคลนั้นรู้ธรรมารมณ์แล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 222,
+      "old": "ise in a bhikkhu because of cognizing a mind-object with the mind. If the bhikkhu allows th",
+      "new": "ise in a bhikkhu because of cognizing a mental phenomenon with the mind. If the bhikkhu allows th",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ย่อมเกิดขึ้นแก่ภิกษุ เพราะรู้แจ้งธรรมารมณ์ทางใจ ถ้าภิกษุให้กิเลสนั้นอาศัยอยู่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 222,
+      "old": "ise in a bhikkhu because of cognizing a mind-object with the mind. If the bhikkhu does not ",
+      "new": "ise in a bhikkhu because of cognizing a mental phenomenon with the mind. If the bhikkhu does not ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ย่อมเกิดขึ้นแก่ภิกษุ เพราะรู้แจ้งธรรมารมณ์ทางใจ ถ้าภิกษุให้กิเลสนั้นอาศัยอยู่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 225,
+      "old": "ness ... and so on.\nThere are mind-objects cognizable by the mind that a",
+      "new": "ness ... and so on.\nThere are mental phenomena cognizable by the mind that a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 225,
+      "old": "s to that mind-object, in this ",
+      "new": "s to that mental phenomenon, in this ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 225,
+      "old": "ngue ... and so on.\nThere are mind-objects cognizable by the mind that a",
+      "new": "ngue ... and so on.\nThere are mental phenomena cognizable by the mind that a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 225,
+      "old": "g to that mind-object, in this ",
+      "new": "g to that mental phenomenon, in this ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 238,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เพราะอาศัยมโนและธรรมารมณ์ มโนวิญญาณจึงเกิด ความประจวบแห่ง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 251,
+      "old": "eption of mind-objects (percepti",
+      "new": "eption of mental phenomena (percepti",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ว่า ‘มโนดับในที่ใด ธรรมสัญญา (ความหมายรู้ในธรรมารมณ์) ก็ดับในที่นั้น”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 251,
+      "old": "eption in mind-objects) also cea",
+      "new": "eption in mental phenomena) also cea",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ว่า ‘มโนดับในที่ใด ธรรมสัญญา (ความหมายรู้ในธรรมารมณ์) ก็ดับในที่นั้น”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 251,
+      "old": "eption of mind-objects also ceas",
+      "new": "eption of mental phenomena also ceas",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ว่า ‘มโนดับในที่ใด ธรรมสัญญา (ความหมายรู้ในธรรมารมณ์) ก็ดับในที่นั้น”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 253,
+      "old": " Blessed One spoke an exposition in brief: ‘Bhikkhus, therefore indeed, one should know the base, that is, one should know the base: “Where the eye ceases, perception of forms also ceases there, and so on. One should know the base: ‘Where the mind ceases, perception of mind-objects also ceases there’,” and without having analyzed the meaning in detail, rose from the Buddha seat and entered the vihāra.\nReverend sirs, I understand the meaning in detail of this exposition that the Blessed One spoke in brief, without having analyzed it in detail. The",
+      "new": " Blessed One spoke an exposition in brief: ‘Bhikkhus, therefore indeed, one should know the base, that is, one should know the base: “Where the eye ceases, perception of forms also ceases there, and so on. One should know the base: ‘Where the mind ceases, perception of mental phenomena also ceases there’,” and without having analyzed the meaning in detail, rose from the Buddha seat and entered the vihāra.\nReverend sirs, I understand the meaning in detail of this exposition that the Blessed One spoke in brief, without having analyzed it in detail. The",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมสัญญาก็ดับในที่นั้น’ ไม่ทรงจำแนกเนื้อความไว้โดยพิสดาร เสด็จลุกขึ้นจาก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 253,
+      "old": "he mind ceases, perception of mind-objects also ceases there’,” was spok",
+      "new": "he mind ceases, perception of mental phenomena also ceases there’,” was spok",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมสัญญาก็ดับในที่นั้น’ ไม่ทรงจำแนกเนื้อความไว้โดยพิสดาร เสด็จลุกขึ้นจาก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 253,
+      "old": " Blessed One spoke an exposition in brief: ‘Bhikkhus, therefore indeed, one should know the base, that is, one should know the base: “Where the eye ceases, perception of forms also ceases there, and so on. One should know the base: ‘Where the mind ceases, perception of mind-objects also ceases there’,” and without having analyzed the meaning in detail, rose from the Buddha seat and entered the vihāra.\nReverend sirs, I understand the meaning in detail of this exposition that the Blessed One spoke in brief, without having analyzed it in detail, in ",
+      "new": " Blessed One spoke an exposition in brief: ‘Bhikkhus, therefore indeed, one should know the base, that is, one should know the base: “Where the eye ceases, perception of forms also ceases there, and so on. One should know the base: ‘Where the mind ceases, perception of mental phenomena also ceases there’,” and without having analyzed the meaning in detail, rose from the Buddha seat and entered the vihāra.\nReverend sirs, I understand the meaning in detail of this exposition that the Blessed One spoke in brief, without having analyzed it in detail, in ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมสัญญาก็ดับในที่นั้น’ ไม่ทรงจำแนกเนื้อความไว้โดยพิสดาร เสด็จลุกขึ้นจาก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 254,
+      "old": " of taste ceases there and so on One should know the base: ‘Wherever the mind ceases, perception of mind-objects ceases there,’ without having analyzed the meaning in detail, rose from the Buddha's seat and enter",
+      "new": " of taste ceases there and so on One should know the base: ‘Wherever the mind ceases, perception of mental phenomena ceases there,’ without having analyzed the meaning in detail, rose from the Buddha's seat and enter",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมสัญญาก็ดับในที่นั้น’ ไม่ทรงจำแนกเนื้อความไว้โดยพิสดาร เสด็จลุกขึ้นจาก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 254,
+      "old": "n of form ceases there and so on One should know the base: ‘Wherever the mind ceases, perception of mind-objects ceases there,’ without having analyzed the meaning in detail, rose from the Buddha's seat and enter",
+      "new": "n of form ceases there and so on One should know the base: ‘Wherever the mind ceases, perception of mental phenomena ceases there,’ without having analyzed the meaning in detail, rose from the Buddha's seat and enter",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมสัญญาก็ดับในที่นั้น’ ไม่ทรงจำแนกเนื้อความไว้โดยพิสดาร เสด็จลุกขึ้นจาก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 262,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "“ธรรมารมณ์เที่ยงหรือไม่เที่ยง”",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 263,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ย่อมเบื่อหน่ายแม้ในมโน ย่อมเบื่อหน่ายแม้ในธรรมารมณ์ ฯลฯ ย่อมเบื่อ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 264,
+      "old": "There are mind-objects cognizabl",
+      "new": "There are mental phenomena cognizabl",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 264,
+      "old": "for those mind-objects is called",
+      "new": "for those mental phenomena is called",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 267,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 267,
+      "old": "g to that mind-object, when he ",
+      "new": "g to that mental phenomenon, when he ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 267,
+      "old": "g to that mind-object, consciou",
+      "new": "g to that mental phenomenon, consciou",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจที่น่าปรารถนา น่าใคร่ น่าพอใจ ชวนให้รัก ชัก",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 270,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ฯลฯ รู้แจ้งธรรมารมณ์ทางใจแล้วอย่ารวบถือ อย่าแยกถือ จงปฏิบัติเพื่อสำรวม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 273,
+      "old": " pleasant mental objects, and mind",
+      "new": " pleasant mental phenomena, and mind",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนธาตุ ธรรมารมณ์ที่น่าพอใจ และมโนวิญญาณมีอยู่ เพราะอาศัยผัสสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 273,
+      "old": "npleasant mental objects, and mind",
+      "new": "npleasant mental phenomena, and mind",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนธาตุ ธรรมารมณ์ที่น่าพอใจ และมโนวิญญาณมีอยู่ เพราะอาศัยผัสสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 273,
+      "old": " element, mental objects that are ",
+      "new": " element, mental phenomena that are ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนธาตุ ธรรมารมณ์ที่น่าพอใจ และมโนวิญญาณมีอยู่ เพราะอาศัยผัสสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 279,
+      "old": "gnizing a mind-object with the ",
+      "new": "gnizing a mental phenomenon with the ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ทางใจแล้วย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อมยินร้าย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 279,
+      "old": "appealing mind-object, dislikes",
+      "new": "appealing mental phenomenon, dislikes",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ทางใจแล้วย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อมยินร้าย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 279,
+      "old": "appealing mind-object, abides w",
+      "new": "appealing mental phenomenon, abides w",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ทางใจแล้วย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อมยินร้าย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 280,
+      "old": "ognized a mind-object with the ",
+      "new": "ognized a mental phenomenon with the ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมไม่ยินดีในธรรมารมณ์ที่น่ารัก ไม่ยินร้าย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 280,
+      "old": " pleasing mind-object, not disp",
+      "new": " pleasing mental phenomenon, not disp",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมไม่ยินดีในธรรมารมณ์ที่น่ารัก ไม่ยินร้าย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 280,
+      "old": "npleasing mind-object, dwells w",
+      "new": "npleasing mental phenomenon, dwells w",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมไม่ยินดีในธรรมารมณ์ที่น่ารัก ไม่ยินร้าย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 285,
+      "old": "There are mind-objects to be cog",
+      "new": "There are mental phenomena to be cog",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจ น่ารื่นรมย์ใจบ้าง ไม่น่ารื่นรมย์ใจบ้างมีอยู่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 285,
+      "old": "in, those mind-objects do not ob",
+      "new": "in, those mental phenomena do not ob",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ที่พึงรู้แจ้งทางใจ น่ารื่นรมย์ใจบ้าง ไม่น่ารื่นรมย์ใจบ้างมีอยู่",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "elight in mind-objects, rejoice ",
+      "new": "elight in mental phenomena, rejoice ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "ejoice in mind-objects, enjoy mi",
+      "new": "ejoice in mental phenomena, enjoy mi",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "sation of mind-objects, the deva",
+      "new": "sation of mental phenomena, the deva",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "cape from mind-objects, does not",
+      "new": "cape from mental phenomena, does not",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "elight in mind-objects, does not",
+      "new": "elight in mental phenomena, does not",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "ejoice in mind-objects, does not",
+      "new": "ejoice in mental phenomena, does not",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "not enjoy mind-objects. Because ",
+      "new": "not enjoy mental phenomena. Because ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "sation of mind-objects, the Tath",
+      "new": "sation of mental phenomena, the Tath",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "bles, and mind-objects,\nall desi",
+      "new": "bles, and mental phenomena,\nall desi",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 293,
+      "old": "bject ... mental object is imperm",
+      "new": "bject ... mental phenomenon is imperm",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 293,
+      "old": "ng of the mental object is imperm",
+      "new": "ng of the mental phenomenon is imperm",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 293,
+      "old": "manent. How could a mental object arisen from an impe",
+      "new": "manent. How could a mental phenomenon arisen from an impe",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 293,
+      "old": "bject ... mental object is suffer",
+      "new": "bject ... mental phenomenon is suffer",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 293,
+      "old": "ng of the mental object is suffer",
+      "new": "ng of the mental phenomenon is suffer",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 293,
+      "old": "fering. How could a mental object arisen from a cause",
+      "new": "fering. How could a mental phenomenon arisen from a cause",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 294,
+      "old": "bject ... mental object is non-se",
+      "new": "bject ... mental phenomenon is non-se",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 294,
+      "old": "ng of the mental object is non-se",
+      "new": "ng of the mental phenomenon is non-se",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 294,
+      "old": "w could a mental object arisen fr",
+      "new": "w could a mental phenomenon arisen fr",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 294,
+      "old": "even with mental object. When dis",
+      "new": "even with mental phenomenon. When dis",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 298,
+      "old": "mental objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "‘ธรรมารมณ์เป็นอนัตตา’ เห็นว่า ‘มโนวิญญาณเป็นอนัตตา’ เห็นว่า ‘มโนสัมผัส",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 301,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ย่อมไม่เกิดขึ้นแก่ภิกษุ เพราะรู้แจ้งธรรมารมณ์ทางใจ ธรรมที่เป็นบาปอกุศล",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 313,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนไม่เที่ยง เธอพึงละฉันทะในมโนนั้น ธรรมารมณ์ไม่เที่ยง เธอพึงละ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 313,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนไม่เที่ยง เธอพึงละฉันทะในมโนนั้น ธรรมารมณ์ไม่เที่ยง เธอพึงละ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 315,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนเป็นอนัตตา เธอพึงละฉันทะในมโนนั้น ธรรมารมณ์เป็นอนัตตา เธอพึง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 315,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "มโนเป็นอนัตตา เธอพึงละฉันทะในมโนนั้น ธรรมารมณ์เป็นอนัตตา เธอพึง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 317,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ ... มโนวิญญาณ ... มโนสัมผัส ... เมื่อรู้ เห็นแม้ความเสวย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 322,
+      "old": "Mental object",
+      "new": "Mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา เธอ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 322,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา เธอ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 325,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นอนัตตา สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ที่เป็นอดีต",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 330,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 339,
+      "old": "\n\nLust in mind-objects to be cog",
+      "new": "\n\nLust in mental phenomena to be cog",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 339,
+      "old": "tation in mind-objects to be cog",
+      "new": "tation in mental phenomena to be cog",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 339,
+      "old": "lusion in mind-objects to be cog",
+      "new": "lusion in mental phenomena to be cog",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 339,
+      "old": "n if more mind-objects to be cog",
+      "new": "n if more mental phenomena to be cog",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 339,
+      "old": "ely small mind-objects.\n\nFor wha",
+      "new": "ely small mental phenomena.\n\nFor wha",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 340,
+      "old": "no lust of any bhikkhu or bhikkhunī for mind-objects cognizable by the mind, there is no irr",
+      "new": "no lust of any bhikkhu or bhikkhunī for mental phenomena cognizable by the mind, there is no irr",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 340,
+      "old": "itation of any bhikkhu or bhikkhunī for mind-objects cognizable by the mind, there is no del",
+      "new": "itation of any bhikkhu or bhikkhunī for mental phenomena cognizable by the mind, there is no del",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 340,
+      "old": " any bhikkhu or bhikkhunī for mind-objects cognizable by the mind; that ",
+      "new": " any bhikkhu or bhikkhunī for mental phenomena cognizable by the mind; that ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 340,
+      "old": "ngly many mind-objects cognizabl",
+      "new": "ngly many mental phenomena cognizabl",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 340,
+      "old": "re slight mind-objects.\nFor what",
+      "new": "re slight mental phenomena.\nFor what",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ราคะของภิกษุหรือภิกษุณีรูปใดรูปหนึ่งในธรรมารมณ์ที่พึงรู้แจ้งทางใจไม่มี โทสะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 341,
+      "old": "cted with mind-objects, are mind",
+      "new": "cted with mental phenomena, are mind",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กับรส รสเกี่ยวข้องกับลิ้น ฯลฯ ใจเกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์เกี่ยว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 341,
+      "old": "d lust, and so on.\nThe mind is not connected with mind-objects, nor are mind-objects connected with the mind, bu",
+      "new": "d lust, and so on.\nThe mind is not connected with mental phenomena, nor are mind-objects connected with the mind, bu",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กับรส รสเกี่ยวข้องกับลิ้น ฯลฯ ใจเกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์เกี่ยว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 341,
+      "old": "ts, desire and lust arise; therefore the mind and mind-objects are connected in that desire and lust.\n\nFriend, j",
+      "new": "ts, desire and lust arise; therefore the mind and mental phenomena are connected in that desire and lust.\n\nFriend, j",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กับรส รสเกี่ยวข้องกับลิ้น ฯลฯ ใจเกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์เกี่ยว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 341,
+      "old": "tastes, and so on.\nThe mind is not connected with mind-objects, nor are mind-objects connected with the mind, bu",
+      "new": "tastes, and so on.\nThe mind is not connected with mental phenomena, nor are mind-objects connected with the mind, bu",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กับรส รสเกี่ยวข้องกับลิ้น ฯลฯ ใจเกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์เกี่ยว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 341,
+      "old": "ts, desire and lust arise; therefore the mind and mind-objects are connected in that desire and lust.\n\nFriend, i",
+      "new": "ts, desire and lust arise; therefore the mind and mental phenomena are connected in that desire and lust.\n\nFriend, i",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กับรส รสเกี่ยวข้องกับลิ้น ฯลฯ ใจเกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์เกี่ยว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 343,
+      "old": " cognizes mental objects with the ",
+      "new": " cognizes mental phenomena with the ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 343,
+      "old": " bound to mental objects, mental o",
+      "new": " bound to mental phenomena, mental o",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 343,
+      "old": " mind and mental objects, desire a",
+      "new": " mind and mental phenomena, desire a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 343,
+      "old": " mind and mental objects are bound",
+      "new": " mind and mental phenomena are bound",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 343,
+      "old": " bound to mental objects, are ment",
+      "new": " bound to mental phenomena, are ment",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 349,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ไม่เที่ยง มโนวิญญาณไม่เที่ยง มโนสัมผัสไม่เที่ยง แม้ความเสวย",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 356,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "โผฏฐัพพะทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้ว ไม่รวบถือ ไม่แยกถือ ปฏิบัติ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 366,
+      "old": "regarding mind-objects cognizabl",
+      "new": "regarding mental phenomena cognizabl",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นผู้ไม่ชุ่มด้วยกิเลสในธรรมารมณ์ที่พึงรู้แจ้งทางใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 366,
+      "old": "overcomes mind-objects; mind-obj",
+      "new": "overcomes mental phenomena; mind-obj",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นผู้ไม่ชุ่มด้วยกิเลสในธรรมารมณ์ที่พึงรู้แจ้งทางใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 366,
+      "old": "overcomes mind-objects, but is n",
+      "new": "overcomes mental phenomena, but is n",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นผู้ไม่ชุ่มด้วยกิเลสในธรรมารมณ์ที่พึงรู้แจ้งทางใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 366,
+      "old": "bles, and mind-objects. He has o",
+      "new": "bles, and mental phenomena. He has o",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นผู้ไม่ชุ่มด้วยกิเลสในธรรมารมณ์ที่พึงรู้แจ้งทางใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 368,
+      "old": "ognized a mind-object with the ",
+      "new": "ognized a mental phenomenon with the ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บาปอกุศลที่เกิดขึ้นแล้วแก่เธอ ฯลฯ ลิ้มรสทางลิ้น ฯลฯ รู้แจ้งธรรมารมณ์ทาง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 368,
+      "old": " charming mind-object and is di",
+      "new": " charming mental phenomenon and is di",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บาปอกุศลที่เกิดขึ้นแล้วแก่เธอ ฯลฯ ลิ้มรสทางลิ้น ฯลฯ รู้แจ้งธรรมารมณ์ทาง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 368,
+      "old": "ncharming mind-object, dwells a",
+      "new": "ncharming mental phenomenon, dwells a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บาปอกุศลที่เกิดขึ้นแล้วแก่เธอ ฯลฯ ลิ้มรสทางลิ้น ฯลฯ รู้แจ้งธรรมารมณ์ทาง",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 369,
+      "old": "ognized a mental object with the ",
+      "new": "ognized a mental phenomenon with the ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บาปอกุศลเหล่านั้นที่เกิดขึ้นแล้วแก่เธอ ฯลฯ ลิ้มรสทางลิ้น ฯลฯ รู้แจ้งธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 369,
+      "old": " charming mental object, is not r",
+      "new": " charming mental phenomenon, is not r",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บาปอกุศลเหล่านั้นที่เกิดขึ้นแล้วแก่เธอ ฯลฯ ลิ้มรสทางลิ้น ฯลฯ รู้แจ้งธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 369,
+      "old": "ncharming mental object, is one w",
+      "new": "ncharming mental phenomenon, is one w",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "บาปอกุศลเหล่านั้นที่เกิดขึ้นแล้วแก่เธอ ฯลฯ ลิ้มรสทางลิ้น ฯลฯ รู้แจ้งธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 379,
+      "old": "ognizes a mind-object with the ",
+      "new": "ognizes a mental phenomenon with the ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 379,
+      "old": "endearing mind-object, displeas",
+      "new": "endearing mental phenomenon, displeas",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 379,
+      "old": "endearing mind-object, dwells w",
+      "new": "endearing mental phenomenon, dwells w",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 379,
+      "old": "agreeable mind-objects, and disa",
+      "new": "agreeable mental phenomena, and disa",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 379,
+      "old": "agreeable mind-objects are loath",
+      "new": "agreeable mental phenomena are loath",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ทางกาย ... รู้แจ้งธรรมารมณ์ทางใจแล้ว ย่อมยินดีในธรรมารมณ์ที่น่ารัก ย่อม",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 381,
+      "old": "agreeable mental objects, disagree",
+      "new": "agreeable mental phenomena, disagree",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจย่อมไม่ฉุดภิกษุนั้นไปในธรรมารมณ์ที่น่าพอใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 381,
+      "old": "agreeable mental objects do not be",
+      "new": "agreeable mental phenomena do not be",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจย่อมไม่ฉุดภิกษุนั้นไปในธรรมารมณ์ที่น่าพอใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 393,
+      "old": "emplating mind-objects in mind-o",
+      "new": "emplating mental phenomena in mind-o",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้พิจารณาเห็นกายในกายอยู่ มีความเพียร มีสัมปชัญญะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 393,
+      "old": "Mind-objects",
+      "new": "Mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้พิจารณาเห็นกายในกายอยู่ มีความเพียร มีสัมปชัญญะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 396,
+      "old": "emplating mind-objects in mind-o",
+      "new": "emplating mental phenomena in mind-o",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้พิจารณาเห็นกายในกายอยู่ มีความเพียร มีสัมปชัญญะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 488,
+      "old": " bound to mind-objects, and mind",
+      "new": " bound to mental phenomena, and mind",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจไม่เกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์ก็ไม่เกี่ยวข้องกับใจ แต่เพราะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 488,
+      "old": " mind and mind-objects, desire a",
+      "new": " mind and mental phenomena, desire a",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจไม่เกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์ก็ไม่เกี่ยวข้องกับใจ แต่เพราะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 488,
+      "old": " mind and mind-objects are bound",
+      "new": " mind and mental phenomena are bound",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจไม่เกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์ก็ไม่เกี่ยวข้องกับใจ แต่เพราะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 489,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 627,
+      "old": "Mental object",
+      "new": "Mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering (260 against 131 mind-objects and 29 mental objects)"
+    },
+    {
+      "pdf_page": 287,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 341,
+      "old": "mena, are mind-objects connected",
+      "new": "mena, are mental phenomena connected",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "กับรส รสเกี่ยวข้องกับลิ้น ฯลฯ ใจเกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์เกี่ยว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 343,
+      "old": "henomena, mental objects are not b",
+      "new": "henomena, mental phenomena are not b",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 343,
+      "old": "mena, are mental objects bound to ",
+      "new": "mena, are mental phenomena bound to ",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์ด้วยพระมนัส แต่ไม่ทรงมีฉันทราคะเลย ทรงมีจิตหลุดพ้นดีแล้ว",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 366,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "เป็นผู้ไม่ชุ่มด้วยกิเลสในธรรมารมณ์ที่พึงรู้แจ้งทางใจ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 393,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้พิจารณาเห็นกายในกายอยู่ มีความเพียร มีสัมปชัญญะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 396,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "คือ ภิกษุในธรรมวินัยนี้พิจารณาเห็นกายในกายอยู่ มีความเพียร มีสัมปชัญญะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 488,
+      "old": "mind-objects",
+      "new": "mental phenomena",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจไม่เกี่ยวข้องกับธรรมารมณ์ ธรรมารมณ์ก็ไม่เกี่ยวข้องกับใจ แต่เพราะ",
+      "basis": "the user chose mental phenomena, the volume's majority rendering"
+    },
+    {
+      "pdf_page": 341,
+      "old": "tastes are connected in that desire and lust, and so on.\nThe mind is not connected with mental phenomena, nor are mind-objects connected with the mind, but dependent on both the mind and mind-objects,",
+      "new": "tastes are connected in that desire and lust, and so on.\nThe mind is not connected with mental phenomena, nor are mental phenomena connected with the mind, but dependent on both the mind and mental phenomena,",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจไม่เกี่ยวข้องกับธรรมารมณ์ ...",
+      "basis": "the user chose mental phenomena, the volume's majority rendering; the sentence is repeated, so each copy is isolated by the line before it"
+    },
+    {
+      "pdf_page": 341,
+      "old": "The tongue is not connected with tastes, and so on.\nThe mind is not connected with mental phenomena, nor are mind-objects connected with the mind, but dependent on both the mind and mind-objects,",
+      "new": "The tongue is not connected with tastes, and so on.\nThe mind is not connected with mental phenomena, nor are mental phenomena connected with the mind, but dependent on both the mind and mental phenomena,",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ใจไม่เกี่ยวข้องกับธรรมารมณ์ ...",
+      "basis": "the user chose mental phenomena, the volume's majority rendering; the sentence is repeated, so each copy is isolated by the line before it"
+    },
+    {
+      "pdf_page": 332,
+      "old": "7-9. Aniccachandādi Suttas",
+      "new": "7-9. Anattachandādi Suttas",
+      "defect": "Wrong sutta name read from an OCR-damaged Thai title",
+      "thai_evidence": "๗-๙. อนิตตฉันทาทิสูตร (the text layer reads อนิตต for อนัตต)",
+      "basis": "the same title is printed ๗-๙. อนัตตฉันทาทิสูตร in the contents (page 97), which gives Anattachandādisutta"
+    },
+    {
+      "pdf_page": 332,
+      "old": "3. Ajjhattaniccchandarāga Sutta",
+      "new": "3. Ajjhattaniccachandarāga Sutta",
+      "defect": "Misspelled sutta name (a doubled c)",
+      "thai_evidence": "๓. อัชฌัตตอนิจจฉันทราคสูตร",
+      "basis": "the contents and the headings spell it Ajjhattaniccachandarāgasutta"
+    },
+    {
+      "pdf_page": 24,
+      "old": "n.\n2. The Mālunkyaputtasutta, on ",
+      "new": "n.\n2. The Mālukyaputtasutta, on ",
+      "defect": "Name spelled with an extra n",
+      "thai_evidence": "๒. มาลุกยปุตตสูตร",
+      "basis": "the Thai has no n; page 221 spells it Mālukyaputta. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 24,
+      "old": "Venerable Mālunkyaputta: that is,",
+      "new": "Venerable Mālukyaputta: that is,",
+      "defect": "Name spelled with an extra n",
+      "thai_evidence": "๒. มาลุกยปุตตสูตร",
+      "basis": "the Thai has no n; page 221 spells it Mālukyaputta. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 24,
+      "old": "Venerable Mālunkyaputta asked the",
+      "new": "Venerable Mālukyaputta asked the",
+      "defect": "Name spelled with an extra n",
+      "thai_evidence": "๒. มาลุกยปุตตสูตร",
+      "basis": "the Thai has no n; page 221 spells it Mālukyaputta. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 267,
+      "old": "ivagga 3. Nāḷandhasutta\n151\n\n3.\nt",
+      "new": "ivagga 3. Nāḷandasutta\n151\n\n3.\nt",
+      "defect": "Sutta name with an invented dh",
+      "thai_evidence": "๓. นาฬันทสูตร",
+      "basis": "the Thai is นาฬันท, as the place name Nāḷandā. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 267,
+      "old": "shed.\n\n3. Nāḷandhasutta\nOn the Ho",
+      "new": "shed.\n\n3. Nāḷandasutta\nOn the Ho",
+      "defect": "Sutta name with an invented dh",
+      "thai_evidence": "๓. นาฬันทสูตร",
+      "basis": "the Thai is นาฬันท, as the place name Nāḷandā. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 599,
+      "old": "Catutthe Sāriputtakoṭṭhitasutta",
+      "new": "Catutthasāriputtakoṭṭhitasutta",
+      "defect": "Sutta name with a stray form 'Catutthe'",
+      "thai_evidence": "๖. จตุตถสารีปุตตโกฏฐิตสูตร",
+      "basis": "the sibling suttas read Paṭhama, Dutiya and Tatiya with the name joined. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 79,
+      "old": "Milindapañhapakarana",
+      "new": "Milindapañhapakaraṇa",
+      "defect": "Missing dot in pakaraṇa",
+      "thai_evidence": "มิลินฺทปญฺหปกรณ",
+      "basis": "the same word is spelled pakaraṇa in Nettipakaraṇa on the page. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 221,
+      "old": "Dutiapaṇṇāsaka",
+      "new": "Dutiyapaṇṇāsaka",
+      "defect": "Header spelled without its y",
+      "thai_evidence": "๒. ทุติยปัณณาสก์",
+      "basis": "the other headers read Dutiyapaṇṇāsaka. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 84,
+      "old": "5. Paṭhamanocēassādasutta\nOn t",
+      "new": "5. Paṭhamanoceassādasutta\nOn t",
+      "defect": "Macron added to a Pali word",
+      "thai_evidence": "ปฐมโนเจอัสสาทสูตร",
+      "basis": "the Pali is noce, with no macron. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 84,
+      "old": "\n6. Dutiyanocēassādasutta\nOn t",
+      "new": "\n6. Dutiyanoceassādasutta\nOn t",
+      "defect": "Macron added to a Pali word",
+      "thai_evidence": "ปฐมโนเจอัสสาทสูตร",
+      "basis": "the Pali is noce, with no macron. Found in the Thai-against-English sample review (independent reviewer); verified against the Thai page by hand before applying."
+    },
+    {
+      "pdf_page": 12,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ด้วยปัญญาอันชอบตามความเป็นจริงว่า รูป สัททะ คันธะ รส โผฏฐัพพะ",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 13,
+      "old": "tangibles, and mental phenomena that are past and future are impermanent, suffering, and non-self, not to mention external sense bases that are present.\n\n1.1.2 Yamakavagga\nYamakavagga means the section dealing with pairs. The name of the vagga is given according to the essential content of all 10 suttas in this vagga, which can be arranged into pairs as 5 pairs. Each sutta has its meaning and essential theme as follows:\n1-2. Paṭhamapubbesambodhasutta and Dutiyapubbesambodhasutta both deal with the thought prior to enlightenment, but have different details; that is, in the Paṭhamapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; whereas in the Dutiyapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangibles, and mental phenomena. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n3-4. Paṭhamassādapariyesanasutta and Dutiyassādapariyesanasutta both deal with the search for the gratification of the sense bases, but have different details; that is, in the Paṭhamassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; and in the Dutiyassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangibles",
+      "new": "tangible objects, and mental phenomena that are past and future are impermanent, suffering, and non-self, not to mention external sense bases that are present.\n\n1.1.2 Yamakavagga\nYamakavagga means the section dealing with pairs. The name of the vagga is given according to the essential content of all 10 suttas in this vagga, which can be arranged into pairs as 5 pairs. Each sutta has its meaning and essential theme as follows:\n1-2. Paṭhamapubbesambodhasutta and Dutiyapubbesambodhasutta both deal with the thought prior to enlightenment, but have different details; that is, in the Paṭhamapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; whereas in the Dutiyapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangible objects, and mental phenomena. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n3-4. Paṭhamassādapariyesanasutta and Dutiyassādapariyesanasutta both deal with the search for the gratification of the sense bases, but have different details; that is, in the Paṭhamassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; and in the Dutiyassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "รส โผฏฐัพพะ ธรรมารมณ์ที่เป็นอดีตและอนาคตไม่เที่ยง เป็นทุกข์ เป็นอนัตตา",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 14,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "โผฏฐัพพะ ธรรมารมณ์",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 19,
+      "old": "tactile objects",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "โผฏฐัพพะ ธรรมารมณ์ ชื่อว่าผู้มีปกติอยู่กับเพื่อน ผู้ไม่เพลิดเพลินด้วยอายตนะ",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 31,
+      "old": "tactile element",
+      "new": "tangible element",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "(สุขเวทนา ทุกขเวทนา อทุกขมสุขเวทนา) (๑๗-๒๐) กายธาตุ โผฏฐัพพธาตุ",
+      "basis": "โผฏฐัพพธาตุ, the element of tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 32,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ซึ่งหมายรวมถึงสัททะ คันธะ รส โผฏฐัพพะ และธรรมารมณ์ คือ พระผู้มีพระภาค",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 55,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "และโผฏฐัพพะทิพย์",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 118,
+      "old": "nothing further for the sake of this state.’”³\n\nAjjhattaniccasutta the First is finished.\n\n¹ The celibate life has been lived means the task of practice to completely destroy the corruptions is completely finished. There is no task to be done for oneself, but duties for others still remain. One who has lived this celibate life is called an asekha person. (Dī.Sī.A. 1/248/203)\n² What should be done in this context means the tasks regarding the four noble truths: the full understanding of suffering, the abandoning of the cause of suffering, the realization of the cessation of suffering, and the cultivating of the eightfold path. (Dī.Sī.A. 1/248/203)\n³ There is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”³\n\nAjjhattaniccasutta the First is finished.\n\n¹ The celibate life has been lived means the task of practice to completely destroy the corruptions is completely finished. There is no task to be done for oneself, but duties for others still remain. One who has lived this celibate life is called an asekha person. (Dī.Sī.A. 1/248/203)\n² What should be done in this context means the tasks regarding the four noble truths: the full understanding of suffering, the abandoning of the cause of suffering, the realization of the cessation of suffering, and the cultivating of the eightfold path. (Dī.Sī.A. 1/248/203)\n³ There is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว๑ ทำกิจที่ควรทำ๒ เสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 119,
+      "old": "no other task for this state anymore",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ...ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 120,
+      "old": "no other task for the sake of this state again.’”\n\nThe third, the Ajjhattānattasutta, is finished.\n\n4. Bāhirāniccasutta\nOn the External Sense Bases as Impermanent\n\n[4] “Bhikkhus, forms are impermanent. Whatever is impermanent, that is suffering. Whatever is suffering, that is not-self. Whatever is not-self, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nSounds (sound) and so on\nSmells (smell) and so on\nTastes and so on\nTangibles (objects touched by the body) and so on\n\nMental phenomena¹ are impermanent. Whatever is impermanent, that is suffering. Whatever is suffering, that is not-self. Whatever is not-self, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple becomes disenchanted even with forms and so on becomes disenchanted even with mental phenomena. Becoming disenchanted, he becomes dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge that ‘It is liberated.’ He clearly knows that ‘Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore.’”\n\nThe third, the Ajjhattānattasutta, is finished.\n\n4. Bāhirāniccasutta\nOn the External Sense Bases as Impermanent\n\n[4] “Bhikkhus, forms are impermanent. Whatever is impermanent, that is suffering. Whatever is suffering, that is not-self. Whatever is not-self, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nSounds (sound) and so on\nOdors (odor) and so on\nTastes and so on\nTangibles (objects touched by the body) and so on\n\nMental phenomena¹ are impermanent. Whatever is impermanent, that is suffering. Whatever is suffering, that is not-self. Whatever is not-self, that you should see with right wisdom according to reality in this way: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple becomes disenchanted even with forms and so on becomes disenchanted even with mental phenomena. Becoming disenchanted, he becomes dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge that ‘It is liberated.’ He clearly knows that ‘Birth is destroyed, the celibate life has been lived, what was to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume; The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ...ไม่มีกิจอื่น",
+      "basis": "odors is the volume's form (about 70 places); the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 121,
+      "old": "no other task for this state anymore",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 131,
+      "old": "tactile sensations",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "เราได้เที่ยวแสวงหาคุณของโผฏฐัพพะ ฯลฯ",
+      "basis": "the sense-object list reads tangible objects elsewhere. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 133,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ถ้าคุณของสัททะ ฯลฯ ของคันธะ ฯลฯ ของรส ฯลฯ ของโผฏฐัพพะ ฯลฯ",
+      "basis": "tangible object matches the plural tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 136,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "แห่งคันธะ ฯลฯ แห่งรส ฯลฯ แห่งโผฏฐัพพะ ฯลฯ",
+      "basis": "tangible object matches the plural tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 137,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "แห่งรส ฯลฯ แห่งโผฏฐัพพะ ฯลฯ",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 143,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "กาย โผฏฐัพพะ กายวิญญาณ และธรรมารมณ์ที่พึงรู้แจ้งทางกายวิญญาณ",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 156,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ฯลฯ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 168,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 172,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "รู้ชัดว่า “ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 184,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ฯลฯ ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 205,
+      "old": "nothing further for the sake of this state.’”\nThen the venerable Bāhiya greatly rejoiced in the Blessed One’s words, rose from his seat, paid homage to the Blessed One, performed circumambulation, and departed. Later on, the venerable Bāhiya, living alone, secluded, diligent, ardent, dedicated in body and mind, before long realized for himself through direct knowledge, attained, and dwelt in the present life in that supreme benefit, the culmination of the celibate life, for the sake of which sons of good family rightly leave home and go forth into homelessness. He clearly knew: “Birth is ended, the celibate life has been lived out, what should be done has been done, there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\nThen the venerable Bāhiya greatly rejoiced in the Blessed One’s words, rose from his seat, paid homage to the Blessed One, performed circumambulation, and departed. Later on, the venerable Bāhiya, living alone, secluded, diligent, ardent, dedicated in body and mind, before long realized for himself through direct knowledge, attained, and dwelt in the present life in that supreme benefit, the culmination of the celibate life, for the sake of which sons of good family rightly leave home and go forth into homelessness. He clearly knew: “Birth is ended, the celibate life has been lived out, what should be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 207,
+      "old": "nothing further for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 210,
+      "old": "nothing further for this state of being.’”\nThe eighth Dutiya-ejā Sutta ended.\n\n9. Paṭhamadvaya Sutta\nOn the Pairs, Sutta 1\n[92]\n“Bhikkhus, I will expound the pairs to you. Listen.\nAnd what are called the pairs?\nNamely: (1) eye and forms, (2) ear and sounds, (3) nose and odors, (4) tongue and tastes, (5) body and tactile objects",
+      "new": "no other task for the sake of this state anymore.’”\nThe eighth Dutiya-ejā Sutta ended.\n\n9. Paṭhamadvaya Sutta\nOn the Pairs, Sutta 1\n[92]\n“Bhikkhus, I will expound the pairs to you. Listen.\nAnd what are called the pairs?\nNamely: (1) eye and forms, (2) ear and sounds, (3) nose and odors, (4) tongue and tastes, (5) body and tangible objects",
+      "defect": "The closing formula is worded two ways in the volume; The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 215,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "๑ เรือน ในที่นี่ได้แก่ กามคุณ ๕ (รูป เสึยง กลิ่น รส โผฏฐัพพะ) (สํ.สฬา.อ. ๓/๙๔/๓๒)",
+      "basis": "odors is the volume's form (about 70 places); tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 216,
+      "old": "tactile objects cognizable by the body that you have not touched, have never touched, do not touch, and even the determination ‘we should touch’ does not exist for you, would you have desire, lust, or affection for those tactile objects",
+      "new": "tangible objects cognizable by the body that you have not touched, have never touched, do not touch, and even the determination ‘we should touch’ does not exist for you, would you have desire, lust, or affection for those tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "“โผฏฐัพพะที่พึงรู้แจ้งทางกายเหล่าใด เธอไม่ได้ถูกต้อง ไม่เคยถูกต้อง ย่อม",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 218,
+      "old": "tangibles, one loses mindfulness.\nWhen paying attention to an endearing sign,\none experiences that object with an impassioned mind and remains attached to that object.\nMany feelings born of tangibles",
+      "new": "tangible objects, one loses mindfulness.\nWhen paying attention to an endearing sign,\none experiences that object with an impassioned mind and remains attached to that object.\nMany feelings born of tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "เพราะถูกต้องโผฏฐัพพะจึงหลงลืมสติ",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 221,
+      "old": "no other task for this state anymore",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 287,
+      "old": "tangibles ... delight in mental phenomena, rejoice in mental phenomena, enjoy mental phenomena. Because of the change, fading away, and cessation of mental phenomena, the devas and human beings dwell in suffering.\nBhikkhus, but the Tathāgata, the Arahant, the Fully Enlightened One, having understood as they truly are the arising, cessation, gratification, danger, and escape from forms, does not delight in forms, does not rejoice in forms, does not enjoy forms. Because of the change, fading away, and cessation of forms, the Tathāgata dwells happily.\nThe Tathāgata, the Arahant, the Fully Enlightened One, having understood the arising, cessation, gratification, danger, and escape from sounds ... smells ... tastes ... tangibles ... having understood as they truly are the arising, cessation, gratification, danger, and escape from mental phenomena, does not delight in mental phenomena, does not rejoice in mental phenomena, does not enjoy mental phenomena. Because of the change, fading away, and cessation of mental phenomena, the Tathāgata dwells happily.”\nThe Blessed One, the Sugata, the Teacher, having spoken this exposition, further spoke these verses:\n“Forms, sounds, smells, tastes, tangibles",
+      "new": "tangible objects ... delight in mental phenomena, rejoice in mental phenomena, enjoy mental phenomena. Because of the change, fading away, and cessation of mental phenomena, the devas and human beings dwell in suffering.\nBhikkhus, but the Tathāgata, the Arahant, the Fully Enlightened One, having understood as they truly are the arising, cessation, gratification, danger, and escape from forms, does not delight in forms, does not rejoice in forms, does not enjoy forms. Because of the change, fading away, and cessation of forms, the Tathāgata dwells happily.\nThe Tathāgata, the Arahant, the Fully Enlightened One, having understood the arising, cessation, gratification, danger, and escape from sounds ... smells ... tastes ... tangible objects ... having understood as they truly are the arising, cessation, gratification, danger, and escape from mental phenomena, does not delight in mental phenomena, does not rejoice in mental phenomena, does not enjoy mental phenomena. Because of the change, fading away, and cessation of mental phenomena, the Tathāgata dwells happily.”\nThe Blessed One, the Sugata, the Teacher, having spoken this exposition, further spoke these verses:\n“Forms, sounds, smells, tastes, tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ยินดีในคันธะ ... ยินดีในรส ... ยินดีในโผฏฐัพพะ ... ยินดีในธรรมารมณ์",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 289,
+      "old": "tactile objects .... delight in mental phenomena, take pleasure in mental phenomena, rejoice in mental phenomena. Because of the alteration, fading away, and cessation of mental phenomena, devas and human beings live in suffering.\nHowever, the Tathāgata, the Arahant, the Fully Enlightened One, has known truly according to reality the arising, the cessation, the gratification, the danger, and the escape from forms, does not delight in forms, does not take pleasure in forms, does not rejoice in forms. Because of the alteration, fading away, and cessation of forms, the Tathāgata lives in happiness.\nThe Tathāgata, the Arahant, the Fully Enlightened One, has known truly according to reality the arising, the cessation, the gratification, the danger, and the escape from sounds, and so on odors ... tastes ... tactile objects",
+      "new": "tangible objects .... delight in mental phenomena, take pleasure in mental phenomena, rejoice in mental phenomena. Because of the alteration, fading away, and cessation of mental phenomena, devas and human beings live in suffering.\nHowever, the Tathāgata, the Arahant, the Fully Enlightened One, has known truly according to reality the arising, the cessation, the gratification, the danger, and the escape from forms, does not delight in forms, does not take pleasure in forms, does not rejoice in forms. Because of the alteration, fading away, and cessation of forms, the Tathāgata lives in happiness.\nThe Tathāgata, the Arahant, the Fully Enlightened One, has known truly according to reality the arising, the cessation, the gratification, the danger, and the escape from sounds, and so on odors ... tastes ... tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "รส ... ยินดีในโผฏฐัพพะ .... ยินดีในธรรมารมณ์ รื่นรมย์ในธรรมารมณ์ เพลิดเพลิน",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 291,
+      "old": "tactile object",
+      "new": "tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่ใช่ของเธอทั้งหลาย",
+      "basis": "tangible object matches the plural tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 292,
+      "old": "nothing further for the sake of this state.’”\nThe seventh Ajjhattaniccahetu Sutta ends.\n\n8. Ajjhattadukkhahetu Sutta\nOn the Cause of the Arising of the Internal Sense Bases Being Suffering\n\n[141]\n“Bhikkhus, the eye is suffering. Even the cause and condition for the arising of the eye is suffering. How could the eye that arises from a cause that is suffering be happiness? and so on\nThe tongue is suffering. Even the cause and condition for the arising of the tongue is suffering. How could the tongue that arises from a cause that is suffering be happiness? and so on\nThe mind is suffering. Even the cause and condition for the arising of the mind is suffering. How could the mind that arises from a cause that is suffering be happiness?\nBhikkhus, an instructed noble disciple, seeing thus, and so on clearly knows that there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\nThe seventh Ajjhattaniccahetu Sutta ends.\n\n8. Ajjhattadukkhahetu Sutta\nOn the Cause of the Arising of the Internal Sense Bases Being Suffering\n\n[141]\n“Bhikkhus, the eye is suffering. Even the cause and condition for the arising of the eye is suffering. How could the eye that arises from a cause that is suffering be happiness? and so on\nThe tongue is suffering. Even the cause and condition for the arising of the tongue is suffering. How could the tongue that arises from a cause that is suffering be happiness? and so on\nThe mind is suffering. Even the cause and condition for the arising of the mind is suffering. How could the mind that arises from a cause that is suffering be happiness?\nBhikkhus, an instructed noble disciple, seeing thus, and so on clearly knows that there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 293,
+      "old": "tactile object ... mental phenomenon is impermanent. Even the cause and condition for the arising of the mental phenomenon is impermanent. How could a mental phenomenon arisen from an impermanent cause be permanent?\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ‘... there is no other task for the sake of this state anymore.’”\nThe tenth, the Bāhirāniccahetusutta, ends.\n11. Bāhiradukkhahetusutta\nOn the Cause of Arising of External Bases Being Suffering\n[144]\n“Bhikkhus, form is suffering. Even the cause and condition for the arising of form is suffering. How could form arisen from a cause that is suffering be happiness?\nSound and so on odor ... taste ... tactile object",
+      "new": "tangible object ... mental phenomenon is impermanent. Even the cause and condition for the arising of the mental phenomenon is impermanent. How could a mental phenomenon arisen from an impermanent cause be permanent?\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ‘... there is no other task for the sake of this state anymore.’”\nThe tenth, the Bāhirāniccahetusutta, ends.\n11. Bāhiradukkhahetusutta\nOn the Cause of Arising of External Bases Being Suffering\n[144]\n“Bhikkhus, form is suffering. Even the cause and condition for the arising of form is suffering. How could form arisen from a cause that is suffering be happiness?\nSound and so on odor ... taste ... tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ไม่เที่ยง แม้",
+      "basis": "tangible object matches the plural tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 294,
+      "old": "tactile object ... mental phenomenon is non-self. Even the cause and condition for the arising of the mental phenomenon is non-self. How could a mental phenomenon arisen from a cause that is non-self be self?\nBhikkhus, an instructed noble disciple seeing thus becomes disenchanted even with form, becomes disenchanted even with sound and so on even with scent ... even with taste ... even with tactile object ... becomes disenchanted even with mental phenomenon. When disenchanted, they become dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge: ‘It is liberated.’ They clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done is done, there is nothing further for this state of being",
+      "new": "tangible object ... mental phenomenon is non-self. Even the cause and condition for the arising of the mental phenomenon is non-self. How could a mental phenomenon arisen from a cause that is non-self be self?\nBhikkhus, an instructed noble disciple seeing thus becomes disenchanted even with form, becomes disenchanted even with sound and so on even with scent ... even with taste ... even with tangible object ... becomes disenchanted even with mental phenomenon. When disenchanted, they become dispassionate. Through dispassion, the mind is liberated. When the mind is liberated, there is the knowledge: ‘It is liberated.’ They clearly know: ‘Birth is ended, the celibate life has been lived, what was to be done is done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume; The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "สัททะ ฯลฯ คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา",
+      "basis": "tangible object matches the plural tangible objects; the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 305,
+      "old": "no other task for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’ เหตุนั้น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 311,
+      "old": "tactile sensations",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "เธอทั้งหลายจงมนสิการสัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... เธอทั้งหลาย",
+      "basis": "the sense-object list reads tangible objects elsewhere. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 321,
+      "old": "tangibles.\nMental phenomena are impermanent. You should abandon liking, should abandon lust, should abandon liking and lust for those mental phenomena.\nBhikkhus, whatever is impermanent, you should abandon liking, should abandon lust, should abandon liking and lust for that thing.”\nThe tenth to twelfth Bāhirāniccachandādisuttas end.\n\n13-15. Bāhiradukkhachandādisutta\nOn Abandoning Liking and So On for External Sense Bases That Are Suffering\n\n[180-142]\n“Bhikkhus, whatever is suffering, you should abandon liking, should abandon lust, should abandon liking and lust for that thing.\nAnd what is called suffering?\nThat is: visible forms are suffering. You should abandon liking, should abandon lust, should abandon liking and lust for those forms.\nSounds ... odors ... tastes ... tangibles",
+      "new": "tangible objects.\nMental phenomena are impermanent. You should abandon liking, should abandon lust, should abandon liking and lust for those mental phenomena.\nBhikkhus, whatever is impermanent, you should abandon liking, should abandon lust, should abandon liking and lust for that thing.”\nThe tenth to twelfth Bāhirāniccachandādisuttas end.\n\n13-15. Bāhiradukkhachandādisutta\nOn Abandoning Liking and So On for External Sense Bases That Are Suffering\n\n[180-142]\n“Bhikkhus, whatever is suffering, you should abandon liking, should abandon lust, should abandon liking and lust for that thing.\nAnd what is called suffering?\nThat is: visible forms are suffering. You should abandon liking, should abandon lust, should abandon liking and lust for those forms.\nSounds ... odors ... tastes ... tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "โผฏฐัพพะไม่เที่ยง เธอทั้งหลายพึงละฉันทะ พึงละราคะ พึงละฉันทราคะใน",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 324,
+      "old": "tangibles ... mental phenomena of the past, of the future, of the present are impermanent.\nBhikkhus, the instructed noble disciple seeing thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore.’”\nThe twenty-eighth to thirtieth discourses on the external of the past and so on as impermanent end.\n\n31-33. Bāhirātītādidukkhasutta\nOn External Sense Bases of the Past and So On Being Suffering\n[198-200]\n“Bhikkhus, sights of the past, of the future, of the present are suffering. Sounds ... scents ... tastes ... tangibles",
+      "new": "tangible objects ... mental phenomena of the past, of the future, of the present are impermanent.\nBhikkhus, the instructed noble disciple seeing thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore.’”\nThe twenty-eighth to thirtieth discourses on the external of the past and so on as impermanent end.\n\n31-33. Bāhirātītādidukkhasutta\nOn External Sense Bases of the Past and So On Being Suffering\n[198-200]\n“Bhikkhus, sights of the past, of the future, of the present are suffering. Sounds ... scents ... tastes ... tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ไม่เที่ยง สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ที่เป็นอดีต ที่",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 325,
+      "old": "tangibles",
+      "new": "tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "เป็นอนัตตา สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ที่เป็นอดีต",
+      "basis": "tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 329,
+      "old": "tactile objects ... mental phenomena of the past, of the future, and of the present are suffering. Whatever is suffering, that is nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Forty-ninth to Fifty-first Bāhirātītādiyaṁdukkhasuttas are finished.\n\n52–54. Bāhirātītādiyadanattasutta\nOn External Bases of the Past and So On Being Nonself\n[219–221] “Bhikkhus, forms of the past, of the future, and of the present are nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nsounds ... odors ... tastes ... tactile objects",
+      "new": "tangible objects ... mental phenomena of the past, of the future, and of the present are suffering. Whatever is suffering, that is nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Forty-ninth to Fifty-first Bāhirātītādiyaṁdukkhasuttas are finished.\n\n52–54. Bāhirātītādiyadanattasutta\nOn External Bases of the Past and So On Being Nonself\n[219–221] “Bhikkhus, forms of the past, of the future, and of the present are nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nsounds ... odors ... tastes ... tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ที่เป็นอดีต ที่เป็นอนาคต",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 330,
+      "old": "nothing further for the sake of this state.’”\nThe fifty-sixth discourse, Ajjhattāyatanadukkhasutta, is finished.\n57. Ajjhattāyatanānattasutta\nDiscourse on the Internal Bases Being Not-Self\n[224]\n“Bhikkhus, the eye is not-self, and so on. The tongue is not-self, the body is not-self, the mind is not-self.\nBhikkhus, the noble disciple who has heard and sees thus, and so on, clearly knows: ‘... there is nothing further for the sake of this state.’”\nThe fifty-seventh discourse, Ajjhattāyatanānattasutta, is finished.\n58. Bāhirāyatanāniccasutta\nDiscourse on the External Bases Being Impermanent\n[224]\n“Bhikkhus, sights are impermanent, and so on. Sounds ... smells ... tastes ... tangible objects ... mental phenomena are impermanent.\nBhikkhus, the noble disciple who has heard and sees thus, and so on, clearly knows: ‘... there is nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\nThe fifty-sixth discourse, Ajjhattāyatanadukkhasutta, is finished.\n57. Ajjhattāyatanānattasutta\nDiscourse on the Internal Bases Being Not-Self\n[224]\n“Bhikkhus, the eye is not-self, and so on. The tongue is not-self, the body is not-self, the mind is not-self.\nBhikkhus, the noble disciple who has heard and sees thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore.’”\nThe fifty-seventh discourse, Ajjhattāyatanānattasutta, is finished.\n58. Bāhirāyatanāniccasutta\nDiscourse on the External Bases Being Impermanent\n[224]\n“Bhikkhus, sights are impermanent, and so on. Sounds ... smells ... tastes ... tangible objects ... mental phenomena are impermanent.\nBhikkhus, the noble disciple who has heard and sees thus, and so on, clearly knows: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 331,
+      "old": "tactile sensations ... mental phenomena are suffering.\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ‘... there is nothing further for this state of being.’”\nThe fifty-ninth discourse, Bāhirāyatanadukkhasutta, is finished.\n\n60. Bāhirāyatanānattasutta\nDiscourse on External Sense Bases Being Non-self\n[227]\n“Bhikkhus, sights are non-self and so on sounds ... odors ... tastes ... tactile sensations ... mental phenomena are non-self.\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ‘... there is nothing further for this state of being",
+      "new": "tangible objects ... mental phenomena are suffering.\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ‘... there is no other task for the sake of this state anymore.’”\nThe fifty-ninth discourse, Bāhirāyatanadukkhasutta, is finished.\n\n60. Bāhirāyatanānattasutta\nDiscourse on External Sense Bases Being Non-self\n[227]\n“Bhikkhus, sights are non-self and so on sounds ... odors ... tastes ... tangible objects ... mental phenomena are non-self.\nBhikkhus, an instructed noble disciple seeing thus and so on understands: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume; The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "โผฏฐัพพะ ... ธรรมารมณ์เป็นทุกข์",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34); the sense-object list reads tangible objects elsewhere. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 365,
+      "old": "tactile objects. Mental phenomena overcome the bhikkhu; the bhikkhu does not overcome mental phenomena.\n\nThis bhikkhu is called one who is overcome: that is, overcome by forms, overcome by sounds, overcome by odors, overcome by tastes, overcome by tactile objects, and overcome by mental phenomena, but unable to overcome forms, sounds, odors, tastes, tactile objects",
+      "new": "tangible objects. Mental phenomena overcome the bhikkhu; the bhikkhu does not overcome mental phenomena.\n\nThis bhikkhu is called one who is overcome: that is, overcome by forms, overcome by sounds, overcome by odors, overcome by tastes, overcome by tangible objects, and overcome by mental phenomena, but unable to overcome forms, sounds, odors, tastes, tangible objects",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ครอบงำกลิ่นได้ไม่ รสครอบงำภิกษุได้ ภิกษุหาครอบงำรสได้ไม่ โผฏฐัพพะ",
+      "basis": "tangible objects is the form used in most places in the volume and in the earlier volumes. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 366,
+      "old": "tangibles; tangibles do not overcome the bhikkhu. The bhikkhu overcomes mental phenomena; mental phenomena do not overcome the bhikkhu.\nThis bhikkhu is called an overcomer, that is, he overcomes forms, overcomes sounds, overcomes smells, overcomes tastes, overcomes tangibles, and overcomes mental phenomena, but is not overcome by forms, sounds, smells, tastes, tangibles",
+      "new": "tangible objects; tangible objects do not overcome the bhikkhu. The bhikkhu overcomes mental phenomena; mental phenomena do not overcome the bhikkhu.\nThis bhikkhu is called an overcomer, that is, he overcomes forms, overcomes sounds, overcomes smells, overcomes tastes, overcomes tangible objects, and overcomes mental phenomena, but is not overcome by forms, sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ครอบงำโผฏฐัพพะได้ โผฏฐัพพะครอบงำภิกษุไม่ได้ ภิกษุครอบงำธรรมารมณ์ได้",
+      "basis": "odors is the volume's form (about 70 places); tangible objects is the form used in most places in the volume. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 479,
+      "old": "tactile object.\nGoing to the Dhamma for refuge is very good and so on.\nGoing to the Saṅgha for refuge is very good. Because going to the Saṅgha for refuge is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, namely:\n1. Divine lifespan,\n3. Divine pleasure,\n5. Divine sovereignty,\n7. Divine sound,\n2. Divine beauty,\n4. Divine renown,\n6. Divine form,\n8. Divine odor,\n9. Divine taste,\n10. Divine tactile object.”\nThen Sakka, lord of devas, together with 600 devas and so on together with 700 devas and so on together with 800 devas and so on together with 80,000 devas approached the Venerable Mahāmoggallāna at his dwelling place. Having paid homage, he stood in an appropriate place. The Venerable Mahāmoggallāna spoke to Sakka, lord of devas, as follows:\n“Lord of devas, going to the Buddha for refuge is very good. Because going to the Buddha for refuge is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, namely:\n1. Divine lifespan,\nand so on 10. Divine tactile object",
+      "new": "tangible object.\nGoing to the Dhamma for refuge is very good and so on.\nGoing to the Saṅgha for refuge is very good. Because going to the Saṅgha for refuge is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, namely:\n1. Divine lifespan,\n3. Divine pleasure,\n5. Divine sovereignty,\n7. Divine sound,\n2. Divine beauty,\n4. Divine renown,\n6. Divine form,\n8. Divine odor,\n9. Divine taste,\n10. Divine tangible object.”\nThen Sakka, lord of devas, together with 600 devas and so on together with 700 devas and so on together with 800 devas and so on together with 80,000 devas approached the Venerable Mahāmoggallāna at his dwelling place. Having paid homage, he stood in an appropriate place. The Venerable Mahāmoggallāna spoke to Sakka, lord of devas, as follows:\n“Lord of devas, going to the Buddha for refuge is very good. Because going to the Buddha for refuge is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, namely:\n1. Divine lifespan,\nand so on 10. Divine tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ฯลฯ ๑๐. โผฏฐัพพะทิพย์",
+      "basis": "tangible object matches the plural tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 480,
+      "old": "divine smell\n9. divine taste\n10. divine touch.”\n\nSakka, lord of the devas, said:\n“Venerable Moggallāna, free from suffering, going to the Buddha for refuge is truly good, and so on.\nGoing to the Dhamma for refuge is truly good, and so on.\nGoing to the Saṅgha for refuge is truly good, because going to the Saṅgha for refuge is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, that is:\n1. divine lifespan\n2. divine complexion\n3. divine happiness\n4. divine renown\n5. divine sovereignty\n6. divine form\n7. divine sound\n8. divine smell",
+      "new": "divine odor\n9. divine taste\n10. divine touch.”\n\nSakka, lord of the devas, said:\n“Venerable Moggallāna, free from suffering, going to the Buddha for refuge is truly good, and so on.\nGoing to the Dhamma for refuge is truly good, and so on.\nGoing to the Saṅgha for refuge is truly good, because going to the Saṅgha for refuge is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, that is:\n1. divine lifespan\n2. divine complexion\n3. divine happiness\n4. divine renown\n5. divine sovereignty\n6. divine form\n7. divine sound\n8. divine odor",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways",
+      "thai_evidence": "๘. กลิ่นทิพย์",
+      "basis": "the same list reads Divine odor on page 478. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 482,
+      "old": "tactile object.”\nThen Sakka, ruler of devas, along with 600 devas, and so on, along with 700 devas, and so on, along with 800 devas, and so on, along with 80,000 devas approached the Venerable Mahāmoggallāna at his dwelling. Having paid homage, he stood in a suitable place. The Venerable Mahāmoggallāna said this to Sakka, ruler of devas:\n“Ruler of devas, possessing unwavering confidence in the Buddha thus: ‘Even for this reason, that Blessed One is an arahant, fully enlightened by himself, complete with knowledge and conduct, sublime, knower of the world, unsurpassed trainer of persons to be tamed, teacher of devas and human beings, the Buddha, the Blessed One,’ is very good. Because possessing unwavering confidence in the Buddha is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, that is:\n1. Divine life span\n2. Divine bodily appearance\n3. Divine pleasure\n4. Divine glory\n5. Divine sovereignty\n6. Divine form\n7. Divine sound\n8. Divine odor\n9. Divine taste\n10. Divine tactile object",
+      "new": "tangible object.”\nThen Sakka, ruler of devas, along with 600 devas, and so on, along with 700 devas, and so on, along with 800 devas, and so on, along with 80,000 devas approached the Venerable Mahāmoggallāna at his dwelling. Having paid homage, he stood in a suitable place. The Venerable Mahāmoggallāna said this to Sakka, ruler of devas:\n“Ruler of devas, possessing unwavering confidence in the Buddha thus: ‘Even for this reason, that Blessed One is an arahant, fully enlightened by himself, complete with knowledge and conduct, sublime, knower of the world, unsurpassed trainer of persons to be tamed, teacher of devas and human beings, the Buddha, the Blessed One,’ is very good. Because possessing unwavering confidence in the Buddha is the cause, some beings in this world, after death, will be reborn in a good destination, a heavenly world. They surpass other devas in ten respects, that is:\n1. Divine life span\n2. Divine bodily appearance\n3. Divine pleasure\n4. Divine glory\n5. Divine sovereignty\n6. Divine form\n7. Divine sound\n8. Divine odor\n9. Divine taste\n10. Divine tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded three ways",
+      "thai_evidence": "ฯลฯ ๑๐. โผฏฐัพพะทิพย์”",
+      "basis": "tangible object matches the plural tangible objects. Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 507,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "เสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 592,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded two ways in the volume",
+      "thai_evidence": "พรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; 'no other task for the sake of this state anymore' is the volume's majority wording (16 of 34). Standardised within Volume 18 as the user asked."
+    },
+    {
+      "pdf_page": 13,
+      "old": "sounds, smells, tastes, tangible objects, and mental phenomena that are past and future are impermanent, suffering, and non-self, not to mention external sense bases that are present.\n\n1.1.2 Yamakavagga\nYamakavagga means the section dealing with pairs. The name of the vagga is given according to the essential content of all 10 suttas in this vagga, which can be arranged into pairs as 5 pairs. Each sutta has its meaning and essential theme as follows:\n1-2. Paṭhamapubbesambodhasutta and Dutiyapubbesambodhasutta both deal with the thought prior to enlightenment, but have different details; that is, in the Paṭhamapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; whereas in the Dutiyapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells, tastes, tangible objects, and mental phenomena. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n3-4. Paṭhamassādapariyesanasutta and Dutiyassādapariyesanasutta both deal with the search for the gratification of the sense bases, but have different details; that is, in the Paṭhamassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; and in the Dutiyassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, smells",
+      "new": "sounds, odors, tastes, tangible objects, and mental phenomena that are past and future are impermanent, suffering, and non-self, not to mention external sense bases that are present.\n\n1.1.2 Yamakavagga\nYamakavagga means the section dealing with pairs. The name of the vagga is given according to the essential content of all 10 suttas in this vagga, which can be arranged into pairs as 5 pairs. Each sutta has its meaning and essential theme as follows:\n1-2. Paṭhamapubbesambodhasutta and Dutiyapubbesambodhasutta both deal with the thought prior to enlightenment, but have different details; that is, in the Paṭhamapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; whereas in the Dutiyapubbesambodhasutta he reflected upon the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, odors, tastes, tangible objects, and mental phenomena. At the end of each sutta he showed that having directly known them, he then declared confirmation of his enlightenment.\n3-4. Paṭhamassādapariyesanasutta and Dutiyassādapariyesanasutta both deal with the search for the gratification of the sense bases, but have different details; that is, in the Paṭhamassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 internal sense bases, namely: eye, ear, nose, tongue, body, and mind; and in the Dutiyassādapariyesanasutta he spoke of wandering in search of the gratification, danger, and escape regarding the 6 external sense bases, namely: sights, sounds, odors",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 14,
+      "old": "sounds, smells",
+      "new": "sounds, odors",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 154,
+      "old": "no other task for this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 287,
+      "old": "sounds ... smells ... tastes ... tangible objects ... having understood as they truly are the arising, cessation, gratification, danger, and escape from mental phenomena, does not delight in mental phenomena, does not rejoice in mental phenomena, does not enjoy mental phenomena. Because of the change, fading away, and cessation of mental phenomena, the Tathāgata dwells happily.”\nThe Blessed One, the Sugata, the Teacher, having spoken this exposition, further spoke these verses:\n“Forms, sounds, smells",
+      "new": "sounds ... odors ... tastes ... tangible objects ... having understood as they truly are the arising, cessation, gratification, danger, and escape from mental phenomena, does not delight in mental phenomena, does not rejoice in mental phenomena, does not enjoy mental phenomena. Because of the change, fading away, and cessation of mental phenomena, the Tathāgata dwells happily.”\nThe Blessed One, the Sugata, the Teacher, having spoken this exposition, further spoke these verses:\n“Forms, sounds, odors",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 325,
+      "old": "smells ... tastes",
+      "new": "odors ... tastes",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ชัดว่า ... ไม่มีกิจ",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 330,
+      "old": "smells ... tastes",
+      "new": "odors ... tastes",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 349,
+      "old": "nothing further for this state.",
+      "new": "no other task for the sake of this state anymore.",
+      "defect": "Closing formula or smell sense-object worded a second way",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีก",
+      "basis": "standardised within Volume 18 to the majority wording (odors; no other task for the sake of this state anymore), as the user asked"
+    },
+    {
+      "pdf_page": 122,
+      "old": "no further task for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ภิกษุทั้งหลาย อริยสาวกผู้ได้สดับเห็นอยู่อย่างนี้ ฯลฯ รู้ซัดว่า ...ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 131,
+      "old": "odours",
+      "new": "odors",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "เราได้เที่ยวแสวงหาคุณของโผฏฐัพพะ ฯลฯ",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 144,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 148,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 150,
+      "old": "no other work for the sake of this state further",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีก",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 153,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 158,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "จิตหลุดพ้นแล้ว ก็รู้วา ‘หลุดพ้นแล้ว’ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 159,
+      "old": "no further task for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "จิตหลุดพ้นแล้ว ก็รู้ว่า ‘หลุดพ้นแล้ว’ รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 196,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 235,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่น",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 239,
+      "old": "no further task for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘หลุดพ้นแล้ว’ รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 263,
+      "old": "no other work for the sake of this state again",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป”",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 299,
+      "old": "no further work for this state of being",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "รู้ชัดว่า ... ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 303,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีก",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 304,
+      "old": "no further work for the sake of this state’—that reason exists.\nFurthermore, the reason relying on which a bhikkhu declares the fruit of arahantship apart from faith and so on apart from acceptance of a view that has been pondered over, clearly knowing: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no further work for the sake of this state’—what is that reason?\nThat is, in this Dhamma and Vinaya a bhikkhu having seen a form with the eye clearly knows lust, irritation, and delusion within, which exist, that ‘lust, irritation, and delusion within me exist,’ and clearly knows lust, irritation, and delusion within, which do not exist, that ‘lust, irritation, and delusion within me do not exist.’\nA bhikkhu having seen a form with the eye clearly knows lust, irritation, and delusion within, which exist, that ‘lust, irritation, and delusion within me exist,’ or clearly knows lust, irritation, and delusion within, which do not exist, that ‘lust, irritation, and delusion within me do not exist.’\nCan these dhammas be known by faith, be known by personal preference, be known by tradition, be known by rational reflection, or be known by acceptance of a view that has been pondered over?”\n“Not so, Blessed One.”\n“Can these dhammas be known through seeing with wisdom, can they not?”\n“So it is, \nBlessed One.”\n“Bhikkhus, the reason relying on which a bhikkhu declares the fruit of arahantship apart from faith, apart from personal preference, apart from tradition, apart from rational reflection, apart from acceptance of a view that has been pondered over, clearly knowing: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore’—that reason exists.\nFurthermore, the reason relying on which a bhikkhu declares the fruit of arahantship apart from faith and so on apart from acceptance of a view that has been pondered over, clearly knowing: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore’—what is that reason?\nThat is, in this Dhamma and Vinaya a bhikkhu having seen a form with the eye clearly knows lust, irritation, and delusion within, which exist, that ‘lust, irritation, and delusion within me exist,’ and clearly knows lust, irritation, and delusion within, which do not exist, that ‘lust, irritation, and delusion within me do not exist.’\nA bhikkhu having seen a form with the eye clearly knows lust, irritation, and delusion within, which exist, that ‘lust, irritation, and delusion within me exist,’ or clearly knows lust, irritation, and delusion within, which do not exist, that ‘lust, irritation, and delusion within me do not exist.’\nCan these dhammas be known by faith, be known by personal preference, be known by tradition, be known by rational reflection, or be known by acceptance of a view that has been pondered over?”\n“Not so, Blessed One.”\n“Can these dhammas be known through seeing with wisdom, can they not?”\n“So it is, \nBlessed One.”\n“Bhikkhus, the reason relying on which a bhikkhu declares the fruit of arahantship apart from faith, apart from personal preference, apart from tradition, apart from rational reflection, apart from acceptance of a view that has been pondered over, clearly knowing: ‘Birth is ended, the celibate life has been lived, what had to be done has been done, there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป’ เหตุนั้นมีอยู่",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 307,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘หลุดพ้นแล้ว’ รู้ชัดว่า ‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 311,
+      "old": "odours",
+      "new": "odors",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "เธอทั้งหลายจงมนสิการสัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... เธอทั้งหลาย",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 322,
+      "old": "no further work for this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์เป็นอนัตตา เธอ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 329,
+      "old": "no further duty for the sake of this state.’”\n\nThe Forty-ninth to Fifty-first Bāhirātītādiyaṁdukkhasuttas are finished.\n\n52–54. Bāhirātītādiyadanattasutta\nOn External Bases of the Past and So On Being Nonself\n[219–221] “Bhikkhus, forms of the past, of the future, and of the present are nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nsounds ... odors ... tastes ... tangible objects ... mental phenomena of the past, of the future, and of the present are nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state.’”\n\nThe Fifty-second to Fifty-fourth Bāhirātītādiyadanattasuttas are finished.\n\n55. Ajjhattāyatananiccasutta\nOn Internal Bases Being Impermanent\n[222]\n“Bhikkhus, the eye is impermanent and so on the tongue is impermanent and so on the mind is impermanent. Bhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no further duty for the sake of this state",
+      "new": "no other task for the sake of this state anymore.’”\n\nThe Forty-ninth to Fifty-first Bāhirātītādiyaṁdukkhasuttas are finished.\n\n52–54. Bāhirātītādiyadanattasutta\nOn External Bases of the Past and So On Being Nonself\n[219–221] “Bhikkhus, forms of the past, of the future, and of the present are nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nsounds ... odors ... tastes ... tangible objects ... mental phenomena of the past, of the future, and of the present are nonself. Whatever is nonself, that should be seen as it actually is with right wisdom thus: ‘That is not mine, I am not that, that is not my self.’\n\nBhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no other task for the sake of this state anymore.’”\n\nThe Fifty-second to Fifty-fourth Bāhirātītādiyadanattasuttas are finished.\n\n55. Ajjhattāyatananiccasutta\nOn Internal Bases Being Impermanent\n[222]\n“Bhikkhus, the eye is impermanent and so on the tongue is impermanent and so on the mind is impermanent. Bhikkhus, seeing thus, an instructed noble disciple and so on knows clearly: ‘... there is no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "สัททะ ... คันธะ ... รส ... โผฏฐัพพะ ... ธรรมารมณ์ที่เป็นอดีต ที่เป็นอนาคต",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 346,
+      "old": "no further work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "‘ชาติสิ้นแล้ว อยู่จบพรหมจรรย์แล้ว ทำกิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 613,
+      "old": "Odour",
+      "new": "Odor",
+      "defect": "British spelling odour in an American-spelling book",
+      "thai_evidence": "กลิ่น",
+      "basis": "the book spells odor everywhere else. Standardised across Volumes 11 to 18 as the user asked."
+    },
+    {
+      "pdf_page": 94,
+      "old": "t Hāliddikāni the householder\n4. Nakulapitusutta\nAbout Nakulapitā the householder\n9. Lohicc",
+      "new": "t Hāliddikāni the householder\n8. Nakulapitusutta\nAbout Nakulapitā the householder\n9. Lohicc",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 101,
+      "old": "ta\nOn the States of Suffering\n4. Kiṃsukopamasutta\nOn the Simile of the Flame-of-the-Forest ",
+      "new": "ta\nOn the States of Suffering\n8. Kiṃsukopamasutta\nOn the Simile of the Flame-of-the-Forest ",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 106,
+      "old": "On a woman who has heard much\n4. Āraddhavīriyasutta\nOn a woman who arouses energy\n9. Upaṭṭh",
+      "new": "On a woman who has heard much\n8. Āraddhavīriyasutta\nOn a woman who arouses energy\n9. Upaṭṭh",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 107,
+      "old": "Rebirth in a Good Destination\n4. Ṭhānasutta\nOn the Conditions That a Woman Obtains with Dif",
+      "new": "Rebirth in a Good Destination\n8. Ṭhānasutta\nOn the Conditions That a Woman Obtains with Dif",
+      "defect": "List number copied from a misread scan digit (the Thai text layer reads ๘ as ๔)",
+      "thai_evidence": "list numbered ๗, ๔ (a misread ๘), ๙",
+      "basis": "the list runs 7, then this item, then 9, so the item is 8; the same title is 8 in the volume's contents"
+    },
+    {
+      "pdf_page": 33,
+      "old": "[26]\nthe 6 internal sen",
+      "new": "[29]\nthe 6 internal sen",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "",
+      "basis": "the paragraph numbers run 28, [29], 30; the number printed in the scan layer (26) is a misread"
+    },
+    {
+      "pdf_page": 50,
+      "old": "[86]\n10. Dussīlasutta r",
+      "new": "[46]\n10. Dussīlasutta r",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๘๖]",
+      "basis": "the paragraph numbers run 45, [46], 47; the number printed in the scan layer (86) is a misread"
+    },
+    {
+      "pdf_page": 192,
+      "old": "a Asking Questions\n[43]\nThen indeed, the V",
+      "new": "a Asking Questions\n[83]\nThen indeed, the V",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๓] ครั้งนั้นแล ท่านพระผัคคุนะ ฯลฯ นั่ง ณ ที่สมควร ได้ทูลถาม",
+      "basis": "the paragraph numbers run 82, [83], 84; the number printed in the scan layer (43) is a misread"
+    },
+    {
+      "pdf_page": 237,
+      "old": "rigin of the World\n[117]\n“Bhikkhus, I will ",
+      "new": "rigin of the World\n[107]\n“Bhikkhus, I will ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๑๗] “ภิกษุทั้งหลาย เราจักแสดงความเกิดและความดับแห่งโลก๑ เธอ",
+      "basis": "the paragraph numbers run 106, [107], 108; the number printed in the scan layer (117) is a misread"
+    },
+    {
+      "pdf_page": 357,
+      "old": "le of the Tortoise\n[640] “Bhikkhus, formerl",
+      "new": "le of the Tortoise\n[240] “Bhikkhus, formerl",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๔๐] “ภิกษุทั้งหลาย เรื่องเคยมีมาแล้ว มีเต่าตัวหนึ่ง เวลาเย็นเที่ยว",
+      "basis": "the paragraph numbers run 239, [240], 241; the number printed in the scan layer (640) is a misread"
+    },
+    {
+      "pdf_page": 434,
+      "old": " the Immoral Woman\n[689]\n“Anuruddha, posses",
+      "new": " the Immoral Woman\n[289]\n“Anuruddha, posses",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๘๘] “อนุรุทธะ มาตุคามประกอบด้วยธรรม ๕ ประการ หลังจากตาย",
+      "basis": "the paragraph numbers run 288, [289], 290; the number printed in the scan layer (689) is a misread"
+    },
+    {
+      "pdf_page": 11,
+      "old": "yutta has 16 suttas\n4. Sāmaṇḍakasaṃyutta ",
+      "new": "yutta has 16 suttas\n5. Sāmaṇḍakasaṃyutta ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "ก. แบ่งเป็นสังยุต",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 109,
+      "old": "ut the Second Jhāna\n1. Tatiyajjhānapañhās",
+      "new": "ut the Second Jhāna\n3. Tatiyajjhānapañhās",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๕. สักกายปัญหาสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 114,
+      "old": "ṭṭhita, Discourse 2\n4. Tatiyasāriputtikoṭ",
+      "new": "ṭṭhita, Discourse 2\n5. Tatiyasāriputtikoṭ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๐. อัพยากตสังยุต",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 158,
+      "old": "Second Sutta Ends\n\n[44]\n“Bhikkhus, all thi",
+      "new": "Second Sutta Ends\n\n[45]\n“Bhikkhus, all thi",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๔] “ภิกษุทั้งหลาย สิ่งทั้งปวงเป็นทุกข์ ฯลฯ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 168,
+      "old": ". Āsavapahāna Sutta\n4. Āsavasamugghāta Su",
+      "new": ". Āsavapahāna Sutta\n5. Āsavasamugghāta Su",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "กำหนัด จิตย่อมหลุดพ้น เมื่อจิตหลุดพ้นแล้ว ก็รู้ว่า ‘หลุดพ้นแล้ว’ รู้ชัดว่า ...",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 330,
+      "old": " Being Impermanent\n[224]\n“Bhikkhus, sights ",
+      "new": " Being Impermanent\n[225]\n“Bhikkhus, sights ",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "พระสุตตันตปิฎก สังยุตตนิกาย สฬายตนวรรค [๑. สฬายตน",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 445,
+      "old": "The power of wealth\n1. The power of relat",
+      "new": "The power of wealth\n3. The power of relat",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. กำลังรูป",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 463,
+      "old": "4. Dukkhapañhāsutta\n16. Dukkarapañhāsutta\n",
+      "new": "4. Dukkhapañhāsutta\n15. Dukkarapañhāsutta\n",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑. นิพพานปัญหาสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 581,
+      "old": "sutta\n17. Sivasutta\n14. Khemasutta\n19. Taṇ",
+      "new": "sutta\n17. Sivasutta\n18. Khemasutta\n19. Taṇ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓๓. ปรายนสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 662,
+      "old": "14",
+      "new": "18",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๖. ผศ.ดร.จิรพัฒน์ ประพันธ์วิทยา Ph.D.",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    }
+  ]
+}

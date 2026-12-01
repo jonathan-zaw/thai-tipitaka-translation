@@ -1,0 +1,38 @@
+{
+  "note": "Reviewed readings of Volume 16 contents pages, read against the Thai text layer of data/input/16.*.",
+  "page_numbers": [
+    {
+      "pdf_page": 86,
+      "numbers": [
+        "138",
+        "142",
+        "143",
+        "155",
+        "155",
+        "156",
+        "157",
+        "157",
+        "157",
+        "159"
+      ],
+      "evidence": "Each entry's page, in the order the text layer prints them: โกสัมพิสูตร 138, อุปยันติสูตร 142, สูสิมปริพพาชกสูตร 143, สมณพราหมณวรรค 155, ชรามรณสูตร 155, ชาติสูตตาทิทสกะ 156, อันตรเปยยาล 157, สัตถุสูตร 157, ทุติยสัตถุสูตตาทิทสกะ 157, สิกขาสูตตาทิเปยยาลเอกาทสกะ 159."
+    },
+    {
+      "pdf_page": 87,
+      "numbers": [
+        "161",
+        "162",
+        "163",
+        "163",
+        "164",
+        "165",
+        "164",
+        "166",
+        "166",
+        "167",
+        "168"
+      ],
+      "evidence": "Each entry's page, in the order the text layer prints them (the list number of two entries is lost in the scan): นขสิขาสูตร 161 … ตติยปัพพตสูตร 168; the ๗. สมุททสูตร page is printed ๑๖๔."
+    }
+  ]
+}

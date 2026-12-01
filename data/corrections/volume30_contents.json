@@ -1,0 +1,18 @@
+{
+ "note": "Reviewed settings for Volume 30's contents pages: unnumbered group headings and the first row, whose page numbers the text layer printed together.",
+ "heading_endings": [
+  "วรรค",
+  "นิทเทส"
+ ],
+ "thai_fixes": [
+  {
+   "pdf_page": 85,
+   "old": "เรื่องพราหมณ์พาวรีส่งศิษย์ไปทูลถามปัญหา\n๑\n๑\n",
+   "new": "๑\nเรื่องพราหมณ์พาวรีส่งศิษย์ไปทูลถามปัญหา\n๑\n",
+   "basis": "page image order: the row's page number stands after its title and again after its subtitle; the text layer printed both numbers after the subtitle"
+  }
+ ],
+ "figure_pages": [
+  18
+ ]
+}

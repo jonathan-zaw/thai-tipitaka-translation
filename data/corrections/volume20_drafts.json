@@ -1,0 +1,1933 @@
+{
+  "note": "Reviewed corrections to Volume 20 drafts. Each old text occurs once on its page; the Thai evidence is the page's own text layer.",
+  "corrections": [
+    {
+      "pdf_page": 15,
+      "old": "se not yet inspired\n4. For increasing the",
+      "new": "se not yet inspired\n8. For increasing the",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๓. เพื่อข่มบุคคลผู้เก้อยาก",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 52,
+      "old": "ry\n12. Stubbornness\n11. Impetuosity\n14. Co",
+      "new": "ry\n12. Stubbornness\n13. Impetuosity\n14. Co",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๙. บัญญัติปฏิสารณียกรรม",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 58,
+      "old": "7. Tatiyakhatasutta\n4. Catutthakhatasutta",
+      "new": "7. Tatiyakhatasutta\n8. Catutthakhatasutta",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. โยธาชีววรรค มี ๑๓ สูตร คือ",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 96,
+      "old": " afflicting oneself\n4. Devaloka Sutta\nOn ",
+      "new": " afflicting oneself\n8. Devaloka Sutta\nOn ",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. จักกวัตรสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 112,
+      "old": "tactile object (bodily contact) that can obsess the mind of a man like this tactile object of a woman. The tactile object of a woman obsesses the mind of a man. (5)\n[6]\nI do not see even one other form that can obsess the mind of a woman like this form of a man. The form of a man obsesses the mind of a woman. (6)\n[7]\nI do not see even one other sound that can obsess the mind of a woman like this sound of a man. The sound of a man obsesses the mind of a woman. (7)\n[8]\nI do not see even one other odor that can obsess the mind of a woman like this odor of a man. The odor of a man obsesses the mind of a woman. (8)\n[9]\nI do not see even one other taste that can obsess the mind of a woman like this taste of a man. The taste of a man obsesses the mind of a woman. (9)\n[10]\nI do not see even one other tactile object that can obsess the mind of a woman like this tactile object of a man. The tactile object",
+      "new": "tangible object (bodily contact) that can obsess the mind of a man like this tangible object of a woman. The tangible object of a woman obsesses the mind of a man. (5)\n[6]\nI do not see even one other form that can obsess the mind of a woman like this form of a man. The form of a man obsesses the mind of a woman. (6)\n[7]\nI do not see even one other sound that can obsess the mind of a woman like this sound of a man. The sound of a man obsesses the mind of a woman. (7)\n[8]\nI do not see even one other odor that can obsess the mind of a woman like this odor of a man. The odor of a man obsesses the mind of a woman. (8)\n[9]\nI do not see even one other taste that can obsess the mind of a woman like this taste of a man. The taste of a man obsesses the mind of a woman. (9)\n[10]\nI do not see even one other tangible object that can obsess the mind of a woman like this tangible object of a man. The tangible object",
+      "defect": "The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "[๕] เราไม่เห็นโผฏฐัพพะ(การสัมผัสทางกาย)อื่นแม้อย่างหนึ่งที่จะครอบงำจิต",
+      "basis": "tangible object matches tangible objects. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 122,
+      "old": "ties decline. (4)\n\n[64]\nWe do not see even",
+      "new": "ties decline. (4)\n\n[65]\nWe do not see even",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๖๔] เราไม่เห็นธรรมอื่นแม้อย่างหนึ่งที่เป็นเหตุให้อกุศลธรรมที่ยังไม่เกิดขึ้น",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 139,
+      "old": "210",
+      "new": "230",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒๑๙] อานนท์เลิศกว่าภิกษุสาวกทั้งหลายของเรา ผู้เป็นพหูสูต๑ (๑)",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 149,
+      "old": "103",
+      "new": "303",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๐๓] เราไม่เห็นธรรมอื่นแม้อย่างหนึ่งที่เป็นเหตุให้สัมมาทิฏฐิที่ยังไม่เกิดขึ้น",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 220,
+      "old": "wise persons. (6)\n\n[104]\nThese two kinds of",
+      "new": "wise persons. (6)\n\n[105]\nThese two kinds of",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๒. ทุติย",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 269,
+      "old": "mind-object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ลิ้มรสด้วยลิ้น ฯลฯ ถูกต้องโผฏฐัพพะด้วยกาย ฯลฯ รู้แจ้งธรรมารมณ์ด้วยใจแล้ว",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 275,
+      "old": " Yattabyābādhasutta\n4. Devalokasutta\n9. P",
+      "new": " Yattabyābādhasutta\n8. Devalokasutta\n9. P",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๒. รถการวรรค ๑๐. ทุติยปาปณิกสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 293,
+      "old": " Jigucchitabbasutta\n4. Gūthabhāṇīsutta\n9.",
+      "new": " Jigucchitabbasutta\n8. Gūthabhāṇīsutta\n9.",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๔. เทวทูตวรรค ๑. สพรหมกสูตร",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 294,
+      "old": "sounds, smells, tastes, tangibles",
+      "new": "sounds, odors, tastes, tangible objects",
+      "defect": "The smell sense-object (กลิ่น) is worded two ways; The touch sense-object (โผฏฐัพพะ) is worded several ways",
+      "thai_evidence": "๓ นิมิตภายนอกทั้งปวง ในที่นี้หมายถึงรูป เสียง กลิ่น รส โผฏฐัพพะ (องฺ..ติก.อ. ๒/๓๒/๑๑๓)",
+      "basis": "odors is the form used in most places; tangible objects is the one wording used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 341,
+      "old": "nothing further for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป” เธอได้บรรลุวิชชาที่ ๓ นี้ ความมืดมิดคือ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 351,
+      "old": "mental object",
+      "new": "mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "รู้แจ้งธรรมารมณ์ด้วยใจแล้วย่อมเข้าไปไตร่ตรองธรรมอันเป็นที่ตั้งแห่งโสมนัส เข้าไป",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 421,
+      "old": "46",
+      "new": "86",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๔๖] ครั้งนั้น ภิกษุรูปหนึ่งเข้าไปเฝ้าพระผู้มีพระภาคถึงที่ประทับ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 469,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "เหตุทำให้ต่างกัน ระหว่างอริยสาวกผู้ได้สดับกับปุถุชนผู้ไม่ได้สดับ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 470,
+      "old": "an educated noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "กันระหว่างอริยสาวกผู้ได้สดับกับปุถุชนผู้ไม่ได้สดับ เมื่อคติและอุบัติ",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 471,
+      "old": "a learned noble disciple",
+      "new": "an instructed noble disciple",
+      "defect": "Inconsistent rendering of อริยสาวกผู้ได้สดับ",
+      "thai_evidence": "อริยสาวกผู้ได้สดับกับปุถุชนผู้ไม่ได้สดับ เมื่อคติและอุบัติยังมีอยู่",
+      "basis": "the hearer-disciple is the instructed noble disciple in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 490,
+      "old": "no other work for the sake of this state",
+      "new": "no other task for the sake of this state anymore",
+      "defect": "The closing formula is worded several ways across the volumes",
+      "thai_evidence": "กิจที่ควรทำเสร็จแล้ว ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป” ท่านพระอนุรุทธะ",
+      "basis": "the Thai ไม่มีกิจอื่นเพื่อความเป็นอย่างนี้อีกต่อไป names an other task; one wording is used in every volume. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 501,
+      "old": "141",
+      "new": "143",
+      "defect": "Paragraph number copied from a misread scan digit",
+      "thai_evidence": "[๑๔๑] ภิกษุทั้งหลาย เราจักแสดงม้าอาชาไนยพันธุ์ดี ๓ จำพวก และบุรุษ",
+      "basis": "the paragraph numbers on both sides run a, a+2 and this one is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 536,
+      "old": "Mental object",
+      "new": "Mental phenomenon",
+      "defect": "Inconsistent rendering of ธรรมารมณ์",
+      "thai_evidence": "ธรรมารมณ์",
+      "basis": "mental phenomena is the form chosen for the books. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 580,
+      "old": "Buddh., M.A.\nEditor\n17. Phra Rājapariyatti",
+      "new": "Buddh., M.A.\nEditor\n18. Phra Rājapariyatti",
+      "defect": "List number copied from a misread scan digit",
+      "thai_evidence": "๑๖. ผศ.ดร.จิรพัฒน์ ประพันธ์วิทยา Ph.D.",
+      "basis": "the list runs a, a+2 around this item, which is one digit from a+1. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 90,
+      "old": "1. Paṭhamavagga, the first section\n2. Dutiyavagga, the second section\n3. Tatiyavagga, the third section\n4. Catutthavagga, the fourth section\n5. Pañcamavagga, the fifth section\n6. Chaṭṭhavagga, the sixth section\n7. Sattamavagga, the seventh section\n15. Aṭṭhānapāḷi\nThe Pāḷi text on the possible and the impossible\n1. Paṭhamavagga, the first section\n2. Dutiyavagga, the second section\n3. Tatiyavagga, the third section\n16. Ekadhammapāḷi\nThe Pāḷi text on the single Dhamma\n1. Paṭhamavagga, the first section\n2. Dutiyavagga, the second section\n3. Tatiyavagga, the third section\n4. Catutthavagga, the fourth section",
+      "new": "1. Paṭhamavagga\nSection 1\n2. Dutiyavagga\nSection 2\n3. Tatiyavagga\nSection 3\n4. Catutthavagga Section 4\n5. Pañcamavagga Section 5\n6. Chaṭṭhavagga\nSection 6\n7. Sattamavagga Section 7\n15. Aṭṭhānapāḷi\nThe Pāḷi text on the possible and the impossible\n1. Paṭhamavagga\nSection 1\n2. Dutiyavagga\nSection 2\n3. Tatiyavagga\nSection 3\n16. Ekadhammapāḷi\nThe Pāḷi text on the single Dhamma\n1. Paṭhamavagga\nSection 1\n2. Dutiyavagga\nSection 2\n3. Tatiyavagga\nSection 3\n4. Catutthavagga\nSection 4",
+      "defect": "Each vagga title and its section line were merged into one line; the Thai keeps them on two lines (three share a line)",
+      "thai_evidence": "๑. ปฐมวรรค / หมวดที่ ๑ / ๒๕ ... ๔. จตุตถวรรค หมวดที่ ๔ / ๒๙",
+      "basis": "the contents reader pairs the English lines with the Thai lines one to one, so the page can be drawn as a contents page with its page numbers"
+    },
+    {
+      "pdf_page": 21,
+      "old": "20\n21\n22\n23\n24\n",
+      "new": "",
+      "defect": "Page numbers listed at the start of a page that is not a contents page",
+      "thai_evidence": "[๑๗]",
+      "basis": "the Thai prints them after the titles they belong to; the text already holds them. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 111,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 112,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 114,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 116,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 118,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 120,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 122,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 124,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 126,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 128,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 130,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 132,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 134,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 136,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 138,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 140,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 142,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 144,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 146,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 148,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 150,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 152,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 154,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 156,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 158,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 160,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 162,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 164,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 166,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Ekakanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย เอกกนิบาต",
+      "basis": "the Thai header line names เอกกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 168,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 170,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 172,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 174,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 176,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 178,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 180,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 182,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 184,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 186,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 188,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 190,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 192,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 194,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 196,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 198,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 200,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 202,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 204,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 208,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 210,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 212,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 214,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 216,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 218,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 220,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 222,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 226,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 228,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 230,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 232,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 234,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 236,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 238,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 240,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 242,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 244,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 246,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 248,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Dukanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ทุกนิบาต",
+      "basis": "the Thai header line names ทุกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 250,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 252,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 254,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 256,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 258,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 260,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 262,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 264,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 266,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 268,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 270,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 272,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 274,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 276,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 278,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 280,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 282,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 284,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 286,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 288,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 290,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 292,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 294,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 296,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 298,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 300,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 302,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 304,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 306,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 308,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 310,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 312,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 314,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 316,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 318,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 320,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 322,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 326,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 328,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 330,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 332,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 334,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 336,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 338,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 340,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 342,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 344,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 346,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 348,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 350,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 352,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 354,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 356,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 358,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 360,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 362,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 364,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 366,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 370,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 372,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 374,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 376,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 378,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 380,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 382,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 384,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 386,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 388,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 390,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 392,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 394,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 396,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 398,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 402,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 404,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 406,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 408,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 410,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 412,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 414,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 416,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 418,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 420,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 422,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 424,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 426,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 428,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 430,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 432,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 434,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 436,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 438,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 440,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 442,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 444,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 446,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 448,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 450,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 452,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 454,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 460,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 462,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 464,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 466,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 468,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 470,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 472,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 474,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 476,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 478,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 480,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 482,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 484,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 486,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 488,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 490,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 492,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 494,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 496,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 498,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตต้นตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 500,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 502,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 504,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 506,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 508,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 510,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 512,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 514,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 516,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 518,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 520,
+      "old": "Ekaka-Duka-Tikanipāta",
+      "new": "Tikanipāta",
+      "defect": "The running header names the whole volume, not the nipāta the page is in",
+      "thai_evidence": "พระสุตตันตปิฎก อังคุตตรนิกาย ติกนิบาต",
+      "basis": "the Thai header line names ติกนิบาต. Found by src/book_qa.py."
+    },
+    {
+      "pdf_page": 279,
+      "old": "Pukkalavagga",
+      "new": "Puggalavagga",
+      "defect": "Vagga name misspelled",
+      "thai_evidence": "๓. ปุคคลวรรค ๒. คิลานสูตร",
+      "basis": "ปุคคล is puggala; the volume spells Puggalavagga 22 times. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 445,
+      "old": "her example, that associating and so on leads to welfare and to happiness for those people for a long time. We speak in this way because that bhikkhu's contact causes happiness to arise. We call such a person one like cloth from the Kāsī country that is pleasant to the touch. Furthermore, whichever people's robes, almsfood, lodgings, and requisites of medicines for the sick that bhikkhu accepts, that acceptance of hers has great fruit, great benefit for those people. We speak in this way because that bhikkhu is of great worth. We call such a person one like cloth from the Kāsī country that is expensive.\n\nIf a bhikkhu who is of middle standing, and so on, if a bhikkhu even who is an elder, but possesses virtue and has admirable qualities, we speak in this way because that bhikkhu has a good reputation. We call such a person one like cloth from the Kāsī country that has a beautiful color. Furthermore, whichever people associate with, draw near to, and follow her example",
+      "new": "his example, that associating and so on leads to welfare and to happiness for those people for a long time. We speak in this way because that bhikkhu's contact causes happiness to arise. We call such a person one like cloth from the Kāsī country that is pleasant to the touch. Furthermore, whichever people's robes, almsfood, lodgings, and requisites of medicines for the sick that bhikkhu accepts, that acceptance of hers has great fruit, great benefit for those people. We speak in this way because that bhikkhu is of great worth. We call such a person one like cloth from the Kāsī country that is expensive.\n\nIf a bhikkhu who is of middle standing, and so on, if a bhikkhu even who is an elder, but possesses virtue and has admirable qualities, we speak in this way because that bhikkhu has a good reputation. We call such a person one like cloth from the Kāsī country that has a beautiful color. Furthermore, whichever people associate with, draw near to, and follow his example",
+      "defect": "A bhikkhu referred to as her",
+      "thai_evidence": "กาสีที่มีสีสวย ก็คนเหล่าใดคบหาใกล้ชิดพากันตามอย่างเธอ การคบหาเป็นต้นนั้น",
+      "basis": "the person in the simile is a bhikkhu; เธอ has no gender and the page says he. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 445,
+      "old": "acceptance of hers has great fruit, great benefit for those people. We speak in this way because that bhikkhu is of great worth. We call such a person one like cloth from the Kāsī country that is expensive.\n\nIf a bhikkhu who is of middle standing, and so on, if a bhikkhu even who is an elder, but possesses virtue and has admirable qualities, we speak in this way because that bhikkhu has a good reputation. We call such a person one like cloth from the Kāsī country that has a beautiful color. Furthermore, whichever people associate with, draw near to, and follow her example, that associating and so on leads to welfare and to happiness for those people for a long time. We speak in this way because that bhikkhu's contact causes happiness to arise. We call such a person one like cloth from the Kāsī country that is pleasant to the touch. Furthermore, whichever people's robes, almsfood, lodgings, and requisites of medicines for the sick that bhikkhu accepts, that acceptance of hers",
+      "new": "acceptance of his has great fruit, great benefit for those people. We speak in this way because that bhikkhu is of great worth. We call such a person one like cloth from the Kāsī country that is expensive.\n\nIf a bhikkhu who is of middle standing, and so on, if a bhikkhu even who is an elder, but possesses virtue and has admirable qualities, we speak in this way because that bhikkhu has a good reputation. We call such a person one like cloth from the Kāsī country that has a beautiful color. Furthermore, whichever people associate with, draw near to, and follow her example, that associating and so on leads to welfare and to happiness for those people for a long time. We speak in this way because that bhikkhu's contact causes happiness to arise. We call such a person one like cloth from the Kāsī country that is pleasant to the touch. Furthermore, whichever people's robes, almsfood, lodgings, and requisites of medicines for the sick that bhikkhu accepts, that acceptance of his",
+      "defect": "A bhikkhu referred to as hers",
+      "thai_evidence": "เภสัชชบริขารของคนเหล่าใด การรับของเธอนั้นย่อมมีผลมาก มีอานิสงส์มากแก่คน",
+      "basis": "the person in the simile is a bhikkhu. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 445,
+      "old": "Even you yourself do not understand what should be said",
+      "new": "Even you yourself understand what should be said",
+      "defect": "A negation added that the Thai does not have",
+      "thai_evidence": "",
+      "basis": "the scan reads แม้ตัวท่านก็เข้าใจคำที่ควรกล่าว with no ไม่ (checked on the page image); the remark is sarcastic. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 321,
+      "old": "pillages an isolated house",
+      "new": "surrounds and plunders a single house",
+      "defect": "ล้อมปล้นเรือนหลังเดียว rendered as an isolated house",
+      "thai_evidence": "ทำการปล้นบ้าง ล้อมปล้นเรือนหลังเดียวบ้าง ดักปล้นในทางเปลี่ยวบ้าง",
+      "basis": "the Thai says surrounding and plundering a single house. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 241,
+      "old": "Non-ill will ...\n1. Non-disparaging\n2. Non-contentiousness ...\n1. Non-envy\n2. Non-stinginess ...\n1. Non-deceit\n2. Non-treachery ...\n1. Moral shame\n2. Moral dread ...\nBhikkhus, an individual endowed with these 2 qualities lives happily. (16–20)\n[185]\nThese 2 qualities lead to the decline of a bhikkhu who is still a trainee. What are the 2 qualities? They are:\n1. Anger\n2. Ill will ...\n1. Disparaging\n2. Contentiousness ...\n1. Envy\n2. Stinginess ...\n1. Deceit\n2. Treachery ...\n1. Lack of moral shame\n2. Lack of moral dread ...\nBhikkhus, these 2 qualities lead to the decline of a bhikkhu who is still a trainee. (21–25)\n[186]\nThese 2 qualities lead to the non-decline of a bhikkhu who is still a trainee. What are the 2 qualities? They are:\n1. Non-anger\n2. Non-ill will",
+      "new": "Non-hostility ...\n1. Non-disparaging\n2. Non-contentiousness ...\n1. Non-envy\n2. Non-stinginess ...\n1. Non-deceit\n2. Non-treachery ...\n1. Moral shame\n2. Moral dread ...\nBhikkhus, an individual endowed with these 2 qualities lives happily. (16–20)\n[185]\nThese 2 qualities lead to the decline of a bhikkhu who is still a trainee. What are the 2 qualities? They are:\n1. Anger\n2. Ill will ...\n1. Disparaging\n2. Contentiousness ...\n1. Envy\n2. Stinginess ...\n1. Deceit\n2. Treachery ...\n1. Lack of moral shame\n2. Lack of moral dread ...\nBhikkhus, these 2 qualities lead to the decline of a bhikkhu who is still a trainee. (21–25)\n[186]\nThese 2 qualities lead to the non-decline of a bhikkhu who is still a trainee. What are the 2 qualities? They are:\n1. Non-anger\n2. Non-hostility",
+      "defect": "อุปนาหะ rendered as ill will, which is another term",
+      "thai_evidence": "๒. อุปนาหะ ...",
+      "basis": "the volume renders อุปนาหะ as hostility (the lists on pages 242 and 247); ill will is พยาบาท. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 241,
+      "old": "Ill will",
+      "new": "Hostility",
+      "defect": "อุปนาหะ rendered as ill will, which is another term",
+      "thai_evidence": "๒. อุปนาหะ ...",
+      "basis": "the volume renders อุปนาหะ as hostility. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 92,
+      "old": "disciplinary issues\nTwo forms of Dhamma teaching of the Tathāgata\nCauses for disciplinary issue",
+      "new": "legal issues\nTwo forms of Dhamma teaching of the Tathāgata\nCauses for legal issue",
+      "defect": "One vagga is called legal issues and disciplinary issues",
+      "thai_evidence": "หมวดว่าด้วยอธิกรณ์",
+      "basis": "legal issue is used about 40 times in the volume; disciplinary issue 3 times. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 562,
+      "old": "Disciplinary issue",
+      "new": "Legal issue",
+      "defect": "One vagga is called legal issues and disciplinary issues",
+      "thai_evidence": "อธิกรณ์",
+      "basis": "legal issue is used about 40 times in the volume. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 44,
+      "old": "āpattivvuṭṭhāna",
+      "new": "āpattivuṭṭhāna",
+      "defect": "A doubled v in a Pali word",
+      "thai_evidence": "",
+      "basis": "the Pali is āpattivuṭṭhāna. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 316,
+      "old": "Tithāna",
+      "new": "Tiṭhāna",
+      "defect": "Sutta name without its retroflex ṭ",
+      "thai_evidence": "ติฐานสูตรที่ ๒ จบ",
+      "basis": "ฐ is ṭh; the same name is Tiṭhānasutta six times in the volume. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 445,
+      "old": "hers has great fruit, great benefit for those people. We speak in this way because that bhikkhu is of great worth. We call such a person one like cloth from the Kāsī country that is expensive.\n\nIf a bhikkhu who is of middle standing, and so on, if a bhikkhu even who is an elder, but possesses virtue and has admirable qualities, we speak in this way because that bhikkhu has a good reputation. We call such a person one like cloth from the Kāsī country that has a beautiful color. Furthermore, whichever people associate with, draw near to, and follow his example, that associating and so on leads to welfare and to happiness for those people for a long time. We speak in this way because that bhikkhu's contact causes happiness to arise. We call such a person one like cloth from the Kāsī country that is pleasant to the touch. Furthermore, whichever people's robes, almsfood, lodgings, and requisites of medicines for the sick that bhikkhu accepts, that acceptance of hers",
+      "new": "his has great fruit, great benefit for those people. We speak in this way because that bhikkhu is of great worth. We call such a person one like cloth from the Kāsī country that is expensive.\n\nIf a bhikkhu who is of middle standing, and so on, if a bhikkhu even who is an elder, but possesses virtue and has admirable qualities, we speak in this way because that bhikkhu has a good reputation. We call such a person one like cloth from the Kāsī country that has a beautiful color. Furthermore, whichever people associate with, draw near to, and follow his example, that associating and so on leads to welfare and to happiness for those people for a long time. We speak in this way because that bhikkhu's contact causes happiness to arise. We call such a person one like cloth from the Kāsī country that is pleasant to the touch. Furthermore, whichever people's robes, almsfood, lodgings, and requisites of medicines for the sick that bhikkhu accepts, that acceptance of his",
+      "defect": "A bhikkhu referred to as hers",
+      "thai_evidence": "กาสีที่มีสัมผัสสบาย ก็ภิกษุนั้นรับจีวร บิณฑบาต เสนาสนะ และคิลานปัจจัย-",
+      "basis": "the person in the simile is a bhikkhu; เธอ has no gender and the page says he. Found in the independent sample review of Volume 20 and checked against the Thai."
+    },
+    {
+      "pdf_page": 56,
+      "old": "The second fifty has 5 vagSupport:",
+      "new": "The second paṇṇāsaka has 5 vaggas:",
+      "defect": "Two words run together ('vagSupport') in a heading",
+      "thai_evidence": "ทุติยปัณณาสก์ มี ๕ วรรค",
+      "basis": "the Thai heading is ทุติยปัณณาสก์ มี ๕ วรรค; page 50 words the first one 'The first paṇṇāsaka has 5 vaggas'"
+    },
+    {
+      "pdf_page": 58,
+      "old": "6. Sampadāsutta\n8. Assakhaluṅkasutta",
+      "new": "6. Sampadāsutta\n7. Vuḍḍhisutta\n8. Assakhaluṅkasutta",
+      "defect": "A numbered item the Thai prints was left out of the English list",
+      "thai_evidence": "๗.วุฑฒิสูตร",
+      "basis": "the Thai list runs ๖. สัมปทาสูตร, ๗. วุฑฒิสูตร, ๘. อัสสขลุงกสูตร; Vuḍḍhisutta is the spelling used elsewhere in the volume"
+    },
+    {
+      "pdf_page": 58,
+      "old": "5. Maṅgalavagga has 10 suttas, namely:\n2. Sāvajjhasutta",
+      "new": "5. Maṅgalavagga has 10 suttas, namely:\n1. Akusalasutta\n2. Sāvajjhasutta",
+      "defect": "A numbered item the Thai prints was left out of the English list",
+      "thai_evidence": "๕. มังคลวรรค มี ๑๐ สูตร คือ / ๑.อกุสลสูตร",
+      "basis": "the Thai list starts ๑. อกุสลสูตร, ๒. สาวัชชสูตร"
+    },
+    {
+      "pdf_page": 55,
+      "old": "7. Yamarājasutta 8. Catumahārājasutta and Dutiyacatumahārājasutta\n9.",
+      "new": "7. Yamarājasutta\n8. Catumahārājasutta and Dutiyacatumahārājasutta\n9.",
+      "defect": "Two list items share one line",
+      "thai_evidence": "๗. ยมราชสูตร ๘. จตุมหาราชสูตร และทุติยจตุมหาราชสูตร",
+      "basis": "the Thai prints both items on one line; each is one numbered item, so each gets its own line like the rest of the list"
+    },
+    {
+      "pdf_page": 52,
+      "old": "21. Laid down training rules not yet laid down 22. Laid down additions",
+      "new": "21. Laid down training rules not yet laid down\n22. Laid down additions",
+      "defect": "Two list items share one line",
+      "thai_evidence": "๒๑. บัญญัติสิกขาบทที่ยังไม่ได้บัญญัติ ๒๒. บัญญัติเพิ่มเติมสิกขาบทที่บัญญัติไว้แล้ว",
+      "basis": "the Thai prints both numbered items on one line; each gets its own line like the rest of the list"
+    }
+  ]
+}

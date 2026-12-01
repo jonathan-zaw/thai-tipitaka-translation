@@ -1,0 +1,31 @@
+{
+  "note": "Reviewed readings of Volume 13 contents pages, read against the page image of data/input/13.*.",
+  "page_numbers": [
+    {
+      "pdf_page": 138,
+      "numbers": [
+        "490",
+        "491",
+        "492",
+        "494",
+        "495",
+        "499",
+        "501",
+        "503",
+        "512",
+        "515",
+        "517",
+        "518",
+        "520",
+        "522",
+        "523",
+        "525",
+        "526",
+        "526",
+        "527",
+        "528"
+      ],
+      "evidence": "The page image prints ๕๐๑ for the Assalāyana Sutta heading; the text layer lost it."
+    }
+  ]
+}

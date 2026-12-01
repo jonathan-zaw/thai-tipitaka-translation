@@ -1,0 +1,74 @@
+{
+ "note": "Reviewed settings for Volume 33's contents pages: the Thai lines are read in page order.",
+ "geometry_pages": [
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153
+ ],
+ "subtitle_starts": [
+  "ประวัติในอดีตชาติของ",
+  "ประวัติ",
+  "พระประวัติ",
+  "ประวัตใน",
+  "กัณฑ์ว่าด้วย"
+ ],
+ "heading_endings": [
+  "บารมี",
+  "พุทธวงศ์",
+  "บารมีมีเนกขัมมะเป็นต้น"
+ ],
+ "first_contents_page": 127,
+ "contents_pages": [
+  127
+ ],
+ "thai_fixes": [
+  {
+   "pdf_page": 127,
+   "old": "สารบาญ",
+   "new": "สารบัญ",
+   "basis": "the scan misread the title สารบัญ"
+  }
+ ],
+ "buddha_table_pages": [
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112
+ ],
+ "buddha_table_stars": [
+  {
+   "pdf_page": 105,
+   "row": 20,
+   "col": 1
+  }
+ ]
+}

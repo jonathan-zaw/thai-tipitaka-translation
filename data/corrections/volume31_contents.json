@@ -1,0 +1,141 @@
+{
+ "note": "Reviewed settings for Volume 31's contents pages (Paṭisambhidāmagga): the Thai lines are read in page order; subtitles begin with แสดง or วาระว่าด้วย.",
+ "geometry_pages": [
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282
+ ],
+ "subtitle_starts": [
+  "แสดง",
+  "วาระว่าด้วย",
+  "พระบาลี",
+  "ปฐมฉักกะ",
+  "ทุติยฉักกะ",
+  "ตติยฉักกะ"
+ ],
+ "thai_fixes": [
+  {
+   "pdf_page": 270,
+   "old": "๑๑. วิมุตติญาณนิทเทส",
+   "new": "๑๓. วิมุตติญาณนิทเทส",
+   "basis": "page image shows ๑๓"
+  },
+  {
+   "pdf_page": 270,
+   "old": "๒๐-๖๔. ญาณปัญจกนิทเทส",
+   "new": "๒๐-๒๔. ญาณปัญจกนิทเทส",
+   "basis": "page image shows ๒๐-๒๔"
+  }
+ ],
+ "scripture_pages": [
+  627,
+  628
+ ],
+ "diagrams": [
+  {
+   "pdf_page": 15,
+   "drop": [
+    "Content",
+    "Mahāvagga",
+    "Yuganaddhavagga",
+    "Paññāvagga",
+    "10 discourses",
+    "Method of procedure",
+    "Mātikā/Uddesa",
+    "Niddesa",
+    "Pucchā",
+    "Vissajjanā"
+   ],
+   "nodes": {
+    "a": [
+     "เนื้อหา",
+     "Content"
+    ],
+    "b1": [
+     "มหาวรรค",
+     "Mahāvagga"
+    ],
+    "b2": [
+     "ยุคนัทธวรรค",
+     "Yuganaddhavagga"
+    ],
+    "b3": [
+     "ปัญญาวรรค",
+     "Paññāvagga"
+    ],
+    "c": [
+     "๑๐ กถา",
+     "10 discourses"
+    ],
+    "d": [
+     "วิธีดำเนินการ",
+     "Method of procedure"
+    ],
+    "e1": [
+     "มาติกา/อุทเทส",
+     "Mātikā/Uddesa"
+    ],
+    "e2": [
+     "นิทเทส",
+     "Niddesa"
+    ],
+    "f1": [
+     "ปุจฉา",
+     "Pucchā"
+    ],
+    "f2": [
+     "วิสัชนา",
+     "Vissajjanā"
+    ]
+   },
+   "edges": [
+    [
+     "a",
+     [
+      "b1",
+      "b2",
+      "b3"
+     ]
+    ],
+    [
+     [
+      "b1",
+      "b2",
+      "b3"
+     ],
+     "c"
+    ],
+    [
+     "c",
+     "d"
+    ],
+    [
+     "d",
+     [
+      "e1",
+      "e2"
+     ]
+    ],
+    [
+     "e2",
+     [
+      "f1",
+      "f2"
+     ]
+    ]
+   ],
+   "anchor": "Diagram of the Structure of the Paṭisambhidāmagga"
+  }
+ ]
+}
